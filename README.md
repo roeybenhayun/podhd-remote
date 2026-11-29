@@ -46,6 +46,22 @@ the bridge's user access to the device.
 `devices/hd500/protocol.py` is also a command-line client:
 `.venv/bin/python devices/hd500/protocol.py info`.
 
+## Using a desktop or laptop as the bridge
+
+The bridge does not need a dedicated board. With the POD on the computer's USB
+port, `bridge/server.py --ble` makes that computer the bridge, and the Android
+app finds it over Bluetooth LE by itself.
+
+| Computer | Bluetooth for the app | Notes |
+|---|---|---|
+| macOS | yes (`bridge/ble/macos.py`) | Detach the Line 6 driver first (above). The first run asks to allow Bluetooth for the terminal. **No pairing and no encryption:** it is meant for development, and anything in Bluetooth range that knows the protocol can send commands. It has had far less use than the Linux bridge. |
+| Linux | should work (`bridge/ble/bluez.py`) | The same code as on the board: needs BlueZ and the `python3-dbus` and `python3-gi` packages, the udev rule for USB access, and pairing as on the board. Not tried on a desktop. |
+| Windows | no | There is no Bluetooth code for Windows. The UI in a browser is the only option there, and USB access is untested. |
+
+The POD has one USB port, so it is connected to either the computer or the
+board. To switch, move the cable; the app connects to whichever bridge is
+running.
+
 ## The bridge on a small Linux board
 
     bridge/boards/linux/deploy.sh USER@HOST
