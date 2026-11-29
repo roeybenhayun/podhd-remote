@@ -48,7 +48,7 @@ PACE_BYTES_PER_S = 40000         # upper bound for what is handed to bluetoothd,
 BOOT_PAIR_S = 180                # pairing is open this long after the bridge box is switched on
 PAIR_S = 180                     # ... and this long after it is opened by hand
 UNPAIRED_S, UNPAIRED_OPEN_S = 20, 90   # an unpaired device may stay connected this long (pairing closed / open): there is one connection
-PAIR_FLAG = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "pair-now")   # touched by `bridge.sh pair`
+PAIR_FLAG = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "pair-now")   # touched by `bridge.sh pair`
 
 
 class Rejected(dbus.DBusException):
