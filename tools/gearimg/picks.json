@@ -1,0 +1,296 @@
+{
+ "twin_reverb": {
+  "title": "File:Jon Hammond's 1965 Fender Twin Reverb Amp with Factory JBL Speakers.jpg",
+  "mode": "grab",
+  "note": ""
+ },
+ "deluxe_reverb": {
+  "title": "File:Fender1965DeluxeRev.jpg",
+  "mode": "white"
+ },
+ "vox_ac15": {
+  "title": "File:Vox ac15.JPG",
+  "mode": "grab"
+ },
+ "vox_ac30": {
+  "title": "File:VOX AC30 CC2 .jpg",
+  "mode": "grab",
+  "crop": [
+   0,
+   0,
+   0.9,
+   1
+  ]
+ },
+ "marshall_jtm45": {
+  "title": "File:JTM 45 MK II Reissue 1997.jpg",
+  "mode": "grab",
+  "crop": [
+   0.05,
+   0.22,
+   0.95,
+   0.74
+  ],
+  "note": "photo shows the 1997 reissue"
+ },
+ "marshall_plexi": {
+  "title": "File:Marshall 1959 Super Lead 100 Reissue Front.jpg",
+  "mode": "grab",
+  "crop": [
+   0.02,
+   0.1,
+   0.98,
+   0.7
+  ],
+  "note": "photo shows the 1959 reissue"
+ },
+ "marshall_jcm800": {
+  "title": "File:Marshall JCM800 amplifier.jpg",
+  "mode": "rect",
+  "crop": [
+   0.09,
+   0.12,
+   0.93,
+   0.37
+  ]
+ },
+ "bogner_shiva": {
+  "title": "File:Bogner Shiva Amp by MusicTales 02.jpg",
+  "mode": "rect"
+ },
+ "mesa_rectifier": {
+  "title": "File:Triple Rectifier Solo Head.jpg",
+  "mode": "grab",
+  "crop": [
+   0,
+   0,
+   1,
+   0.64
+  ],
+  "note": "photo shows the Triple Rectifier head (same enclosure)"
+ },
+ "ampeg_b15": {
+  "title": "File:Ampeg Portaflex B-15N (front).jpg",
+  "mode": "grab"
+ },
+ "fender_champ": {
+  "title": "File:1953 Fender Champ model 5C1.jpg",
+  "mode": "rect",
+  "crop": [
+   0.13,
+   0.03,
+   0.93,
+   0.97
+  ],
+  "note": "photo shows a 1953 5C1"
+ },
+ "roland_jc120": {
+  "title": "File:JC-120UT.jpg",
+  "mode": "white"
+ },
+ "la2a": {
+  "title": "File:Teletronix LA-2A Leveling Amplifier - PatchWerk Recording Studios, 2007 (edit & clip).jpg",
+  "mode": "rect",
+  "crop": [
+   0,
+   0,
+   1,
+   0.5
+  ]
+ },
+ "ampeg_svt": {
+  "title": "File:AMPEG SVT VR (2).JPG",
+  "mode": "grab",
+  "crop": [
+   0.17,
+   0.2,
+   0.92,
+   0.66
+  ],
+  "note": "photo shows the SVT-VR reissue"
+ },
+ "dyna_comp": {
+  "title": "File:MXR M-102 Dyna Comp.jpg",
+  "mode": "grab"
+ },
+ "boss_cs1": {
+  "title": "File:Boss CS-1 Compression Sustainer.jpg",
+  "mode": "grab",
+  "crop": [
+   0,
+   0,
+   1,
+   0.965
+  ]
+ },
+ "ts808": {
+  "title": "File:Ibanez TS808 Tube Screamer (48588080527) (cropped).jpg",
+  "mode": "grab"
+ },
+ "rat": {
+  "title": "File:ProCo RAT Distortion Pedal (2015-04-21 by David Hilowitz).jpg",
+  "mode": "grab",
+  "crop": [
+   0.2,
+   0.12,
+   0.85,
+   0.92
+  ]
+ },
+ "mt2": {
+  "title": "File:Boss MT-2-3A.png",
+  "mode": "grab"
+ },
+ "overdriver": {
+  "title": "File:Pink Floyd Their Mortal Remains - 2017-10-13 - Andy Mabbett - 28 (cropped 1).jpg",
+  "mode": "grab",
+  "note": "photo shows the Colorsound Power Boost, the earlier name of the same pedal"
+ },
+ "fz1": {
+  "title": "File:Gibson maestro fuzz tone 1 752.jpg",
+  "mode": "white",
+  "crop": [
+   0.6,
+   0,
+   1,
+   1
+  ]
+ },
+ "fuzz_face": {
+  "title": "File:Fuzzfacewiki1.jpg",
+  "mode": "white"
+ },
+ "tone_bender": {
+  "title": "File:1966 VOX TONE BENDER FUZZ.jpg",
+  "mode": "grab"
+ },
+ "big_muff": {
+  "title": "File:TwoBigMuffsoriginal.jpg",
+  "mode": "rect",
+  "crop": [
+   0.04,
+   0.045,
+   0.49,
+   0.9
+  ]
+ },
+ "jet_phaser": {
+  "title": "File:Roland AP-7 Jet Phaser.jpg",
+  "mode": "grab",
+  "crop": [
+   0.06,
+   0.06,
+   0.94,
+   0.8
+  ]
+ },
+ "phase90": {
+  "title": "File:MXR M-101 Phase 90 modified.jpg",
+  "mode": "grab"
+ },
+ "biphase": {
+  "title": "File:Mu-Tron Bi-Phase.jpg",
+  "mode": "grab"
+ },
+ "univibe": {
+  "title": "File:Shin-ei Uni-Vibe (1968), Jimi Hendrix, EMP Museum (clean).jpg",
+  "mode": "rect",
+  "crop": [
+   0.35,
+   0.23,
+   0.91,
+   0.68
+  ]
+ },
+ "ce1": {
+  "title": "File:Boss CE-1 (screenshot).png",
+  "mode": "grab"
+ },
+ "ada_flanger": {
+  "title": "File:ADA Flanger (Reissue).jpg",
+  "mode": "grab",
+  "note": "photo shows the reissue"
+ },
+ "whammy": {
+  "title": "File:Digitech Whammy V (cropped).jpg",
+  "mode": "grab",
+  "note": "photo shows the Whammy V"
+ },
+ "h3000": {
+  "title": "File:Eventide H3000-D SE Dynamic Ultra-Harmonizer - My new best friend. KayoDot album \"Hubardo\" recording, 2013-04-21.jpg",
+  "mode": "rect"
+ },
+ "ep1": {
+  "title": "File:Maestro Echoplex EP-2 (edit1).jpg",
+  "mode": "grab",
+  "note": "photo shows the EP-2, the later tube Echoplex"
+ },
+ "ep3": {
+  "title": "File:Maestro Echoplex EP-4 with analog meter (edit1).jpg",
+  "mode": "grab",
+  "note": "photo shows the EP-4, the later solid-state Echoplex"
+ },
+ "echorec": {
+  "title": "File:Pink Floyd Their Mortal Remains - 2017-10-13 - Andy Mabbett - 30.jpg",
+  "mode": "rect",
+  "crop": [
+   0.04,
+   0.04,
+   0.96,
+   0.92
+  ]
+ },
+ "memory_man": {
+  "title": "File:Deluxe Memory Man.jpg",
+  "mode": "grab"
+ },
+ "re101": {
+  "title": "File:RE201 Face.JPG",
+  "mode": "grab",
+  "crop": [
+   0,
+   0,
+   1,
+   0.74
+  ],
+  "note": "photo shows the RE-201"
+ },
+ "crybaby": {
+  "title": "File:Cry Baby wah-wah.png",
+  "mode": "grab"
+ },
+ "vox_v847": {
+  "title": "File:1968 King Vox Wah pedal.JPG",
+  "mode": "grab",
+  "note": "photo shows a vintage King Vox-Wah"
+ },
+ "arbiter_crybaby": {
+  "title": "File:Thomas Organ Cry Baby & Boss DF-2 Super Feedbacker & Distortion.jpg",
+  "mode": "grab",
+  "crop": [
+   0.45,
+   0.12,
+   0.97,
+   0.95
+  ],
+  "note": "photo shows the Thomas Organ Cry Baby of the same period"
+ },
+ "sm57": {
+  "title": "File:Shure SM57 -- 2023 -- 0021.jpg",
+  "mode": "white"
+ },
+ "md421": {
+  "title": "File:Sennheiser MD 421 ks01.jpg",
+  "mode": "grab"
+ },
+ "u67": {
+  "title": "File:Microphone Neumann U-67 (1953).jpg",
+  "mode": "grab",
+  "crop": [
+   0.25,
+   0.08,
+   0.8,
+   0.74
+  ]
+ }
+}

@@ -1,0 +1,482 @@
+{
+ "setlist": 1,
+ "setlist_name": "FX Heavy",
+ "preset": 36,
+ "slot": "10A",
+ "name": "Brass Section",
+ "tempo_bpm": 240.0,
+ "inputs": {
+  "input1": {
+   "value": 7,
+   "label": "Guit+Aux+Varx"
+  },
+  "input2": {
+   "value": 0,
+   "label": "Same"
+  },
+  "guitar_in_z": {
+   "value": 7,
+   "label": "1M"
+  }
+ },
+ "mixer": {
+  "a": {
+   "level_db": -1.0,
+   "pan": -1.0
+  },
+  "b": {
+   "level_db": -1.0,
+   "pan": 1.0
+  }
+ },
+ "amps": [
+  {
+   "path": "A",
+   "slot": 0,
+   "model_id": 524287,
+   "empty": true,
+   "name": "(none)",
+   "enabled": false,
+   "params": [],
+   "cab": {
+    "slot": 1,
+    "model_id": 17235974,
+    "name": "2x12 Blackface Dbl",
+    "mic": {
+     "value": 0,
+     "label": "57 On Axis"
+    },
+    "er": 0.12,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 87,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 89,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 91,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 93,
+      "raw": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "path": "B",
+   "slot": 2,
+   "model_id": 524287,
+   "empty": true,
+   "name": "(none)",
+   "enabled": false,
+   "params": [],
+   "cab": {
+    "slot": 3,
+    "model_id": 17235973,
+    "name": "1x12 Blue Bell",
+    "mic": {
+     "value": 0,
+     "label": "57 On Axis"
+    },
+    "er": 0.4,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 88,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 90,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 92,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 94,
+      "raw": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "amp_position": "pre",
+ "fx": [
+  {
+   "fx": 1,
+   "slot": 4,
+   "model_id": 33882124,
+   "empty": false,
+   "name": "Octave Fuzz",
+   "category": "Distortion",
+   "category_key": "distortion",
+   "enabled": true,
+   "zone": "pre",
+   "order": 1,
+   "footswitch": "FS1",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "DRIVE",
+     "kind": "knob",
+     "raw": 0.1406,
+     "display": "14%"
+    },
+    {
+     "id": 1058013186,
+     "name": "BASS",
+     "kind": "knob",
+     "raw": 0.5312,
+     "display": "53%"
+    },
+    {
+     "id": 1058013187,
+     "name": "MID",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013188,
+     "name": "TREBLE",
+     "kind": "knob",
+     "raw": 0.6094,
+     "display": "61%"
+    },
+    {
+     "id": 1058013189,
+     "name": "OUTPUT",
+     "kind": "knob",
+     "raw": 0.3554,
+     "display": "36%"
+    }
+   ]
+  },
+  {
+   "fx": 2,
+   "slot": 5,
+   "model_id": 34144258,
+   "empty": false,
+   "name": "Pitch Glide",
+   "category": "Pitch",
+   "category_key": "pitch",
+   "enabled": true,
+   "zone": "a_pre",
+   "order": 2,
+   "footswitch": "FS2",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "PITCH",
+     "kind": "knob",
+     "raw": 0.75,
+     "display": "12 st"
+    },
+    {
+     "id": 1057030145,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.56,
+     "display": "56%"
+    }
+   ]
+  },
+  {
+   "fx": 3,
+   "slot": 6,
+   "model_id": 34209819,
+   "empty": false,
+   "name": "Attack Synth",
+   "category": "Filter",
+   "category_key": "filter",
+   "enabled": true,
+   "zone": "pre",
+   "order": 0,
+   "footswitch": "FS1",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "FREQ",
+     "kind": "knob",
+     "raw": 0.53,
+     "display": "53%"
+    },
+    {
+     "id": 1058013186,
+     "name": "WAVE",
+     "kind": "menu",
+     "raw": 1.0,
+     "display": "Ramp",
+     "controller": "EXP-3",
+     "heel": 0.0,
+     "toe": 1.0
+    },
+    {
+     "id": 1058013187,
+     "name": "SPEED",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013188,
+     "name": "PITCH",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%",
+     "controller": "EXP-1",
+     "heel": 0.0,
+     "toe": 1.0
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    }
+   ]
+  },
+  {
+   "fx": 4,
+   "slot": 7,
+   "model_id": 34144258,
+   "empty": false,
+   "name": "Pitch Glide",
+   "category": "Pitch",
+   "category_key": "pitch",
+   "enabled": true,
+   "zone": "b_pre",
+   "order": 4,
+   "footswitch": "FS2",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "PITCH",
+     "kind": "knob",
+     "raw": 0.2479,
+     "display": "-12 st"
+    },
+    {
+     "id": 1057030145,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    }
+   ]
+  },
+  {
+   "fx": 5,
+   "slot": 8,
+   "model_id": 33816612,
+   "empty": false,
+   "name": "Cave",
+   "category": "Reverb",
+   "category_key": "reverb",
+   "enabled": true,
+   "zone": "post",
+   "order": 6,
+   "footswitch": "FS4",
+   "tempo_sync": 3,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "DECAY",
+     "kind": "knob",
+     "raw": 0.75,
+     "display": "75%"
+    },
+    {
+     "id": 1058013186,
+     "name": "PRE DELAY",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0 ms"
+    },
+    {
+     "id": 1058013187,
+     "name": "TONE",
+     "kind": "knob",
+     "raw": 0.79,
+     "display": "79%"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    }
+   ],
+   "tempo_sync_label": "1/2 (dot)"
+  },
+  {
+   "fx": 6,
+   "slot": 9,
+   "model_id": 34013188,
+   "empty": false,
+   "name": "Volume Pedal",
+   "category": "Volume / Pan",
+   "category_key": "volume",
+   "enabled": true,
+   "zone": "post",
+   "order": 3,
+   "footswitch": "EXP toe switch",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "VOLUME",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%",
+     "controller": "EXP-2",
+     "heel": 0.0,
+     "toe": 1.0
+    }
+   ]
+  },
+  {
+   "fx": 7,
+   "slot": 10,
+   "model_id": 33685536,
+   "empty": false,
+   "name": "Ping Pong",
+   "category": "Delay",
+   "category_key": "delay",
+   "enabled": true,
+   "zone": "post",
+   "order": 5,
+   "footswitch": "FS3",
+   "tempo_sync": 6,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "TIME",
+     "kind": "knob",
+     "raw": 0.4813,
+     "display": "973 ms"
+    },
+    {
+     "id": 1058013185,
+     "name": "FDBACK",
+     "kind": "knob",
+     "raw": 0.67,
+     "display": "67%"
+    },
+    {
+     "id": 1058013186,
+     "name": "OFFSET",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013187,
+     "name": "SPREAD",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013188,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.82,
+     "display": "82%"
+    }
+   ],
+   "tempo_sync_label": "1/4 (dot)"
+  },
+  {
+   "fx": 8,
+   "slot": 11,
+   "model_id": 33751082,
+   "empty": false,
+   "name": "Analog Chorus",
+   "category": "Modulation",
+   "category_key": "modulation",
+   "enabled": true,
+   "zone": "post",
+   "order": 7,
+   "footswitch": "FS2",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "SPEED",
+     "kind": "knob",
+     "raw": 0.1,
+     "display": "1.6 Hz"
+    },
+    {
+     "id": 1058013185,
+     "name": "DEPTH",
+     "kind": "knob",
+     "raw": 0.7031,
+     "display": "70%"
+    },
+    {
+     "id": 1058013186,
+     "name": "CH/VIB",
+     "kind": "menu",
+     "raw": 0.0,
+     "display": "Chorus"
+    },
+    {
+     "id": 1058013187,
+     "name": "TONE",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    }
+   ]
+  }
+ ],
+ "path": {
+  "pre": [
+   3,
+   1
+  ],
+  "a_pre": [
+   2
+  ],
+  "b_pre": [
+   4
+  ],
+  "a_post": [],
+  "b_post": [],
+  "post": [
+   6,
+   7,
+   5,
+   8
+  ]
+ },
+ "path_text": "Attack Synth > Octave Fuzz > { A: Pitch Glide | B: Pitch Glide } > Mixer > Volume Pedal > Ping Pong > Cave > Analog Chorus"
+}

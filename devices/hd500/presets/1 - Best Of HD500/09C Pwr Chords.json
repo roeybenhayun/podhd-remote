@@ -1,0 +1,579 @@
+{
+ "setlist": 0,
+ "setlist_name": "Best Of HD500",
+ "preset": 34,
+ "slot": "09C",
+ "name": "Pwr Chords",
+ "tempo_bpm": 230.97,
+ "inputs": {
+  "input1": {
+   "value": 7,
+   "label": "Guit+Aux+Varx"
+  },
+  "input2": {
+   "value": 0,
+   "label": "Same"
+  },
+  "guitar_in_z": {
+   "value": 7,
+   "label": "1M"
+  }
+ },
+ "mixer": {
+  "a": {
+   "level_db": 6.0,
+   "pan": 0.0
+  },
+  "b": {
+   "level_db": 0.0,
+   "pan": 0.0
+  }
+ },
+ "amps": [
+  {
+   "path": "A",
+   "slot": 0,
+   "model_id": 458779,
+   "empty": false,
+   "name": "PhD Motorway Pre",
+   "enabled": true,
+   "params": [
+    {
+     "id": 1058013187,
+     "name": "DRIVE",
+     "raw": 0.2,
+     "display": "20%"
+    },
+    {
+     "id": 1058013184,
+     "name": "BASS",
+     "raw": 0.79,
+     "display": "79%"
+    },
+    {
+     "id": 1058013185,
+     "name": "MID",
+     "raw": 0.43,
+     "display": "43%"
+    },
+    {
+     "id": 1058013186,
+     "name": "TREBLE",
+     "raw": 0.23,
+     "display": "23%"
+    },
+    {
+     "id": 1058013188,
+     "name": "PRESENCE",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013189,
+     "name": "CH VOL",
+     "raw": 1.0,
+     "display": "100%"
+    }
+   ],
+   "cab": {
+    "slot": 1,
+    "model_id": 17235974,
+    "name": "2x12 Blackface Dbl",
+    "mic": {
+     "value": 4,
+     "label": "4038 Ribbon"
+    },
+    "er": 0.1,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 87,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 89,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 91,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 93,
+      "raw": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "path": "B",
+   "slot": 2,
+   "model_id": 524287,
+   "empty": true,
+   "name": "(none)",
+   "enabled": false,
+   "params": [],
+   "cab": {
+    "slot": 3,
+    "model_id": 17235973,
+    "name": "1x12 Blue Bell",
+    "mic": {
+     "value": 0,
+     "label": "57 On Axis"
+    },
+    "er": 0.4,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 88,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 90,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 92,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 94,
+      "raw": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "amp_position": "paths",
+ "fx": [
+  {
+   "fx": 1,
+   "slot": 4,
+   "model_id": 33816604,
+   "empty": false,
+   "name": "'63 Spring",
+   "category": "Reverb",
+   "category_key": "reverb",
+   "enabled": true,
+   "zone": "post",
+   "order": 7,
+   "footswitch": "FS4",
+   "tempo_sync": 8,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "DECAY",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013186,
+     "name": "PRE DELAY",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "100 ms"
+    },
+    {
+     "id": 1058013187,
+     "name": "TONE",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    }
+   ],
+   "tempo_sync_label": "1/4 (3)"
+  },
+  {
+   "fx": 2,
+   "slot": 5,
+   "model_id": 34209820,
+   "empty": false,
+   "name": "Synth String",
+   "category": "Filter",
+   "category_key": "filter",
+   "enabled": true,
+   "zone": "b_pre",
+   "order": 0,
+   "footswitch": "FS5",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "SPEED",
+     "kind": "knob",
+     "raw": 0.0396,
+     "display": "0.7 Hz"
+    },
+    {
+     "id": 1058013185,
+     "name": "FREQ",
+     "kind": "knob",
+     "raw": 0.89,
+     "display": "89%"
+    },
+    {
+     "id": 1058013186,
+     "name": "ATTACK",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013187,
+     "name": "PITCH",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    }
+   ]
+  },
+  {
+   "fx": 3,
+   "slot": 6,
+   "model_id": 33685539,
+   "empty": false,
+   "name": "Auto-Volume",
+   "category": "Delay",
+   "category_key": "delay",
+   "enabled": true,
+   "zone": "a_pre",
+   "order": 2,
+   "footswitch": "FS3",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "TIME",
+     "kind": "knob",
+     "raw": 0.1883,
+     "display": "393 ms"
+    },
+    {
+     "id": 1058013185,
+     "name": "FDBACK",
+     "kind": "knob",
+     "raw": 0.625,
+     "display": "62%"
+    },
+    {
+     "id": 1058013186,
+     "name": "DEPTH",
+     "kind": "knob",
+     "raw": 0.23,
+     "display": "23%"
+    },
+    {
+     "id": 1058013187,
+     "name": "SWELL",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013188,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    }
+   ]
+  },
+  {
+   "fx": 4,
+   "slot": 7,
+   "model_id": 34209816,
+   "empty": false,
+   "name": "Octisynth",
+   "category": "Filter",
+   "category_key": "filter",
+   "enabled": true,
+   "zone": "a_pre",
+   "order": 3,
+   "footswitch": "FS5",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "SPEED",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0.1 Hz"
+    },
+    {
+     "id": 1058013185,
+     "name": "FREQ",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013186,
+     "name": "Q",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013187,
+     "name": "DEPTH",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    }
+   ]
+  },
+  {
+   "fx": 5,
+   "slot": 8,
+   "model_id": 33751087,
+   "empty": false,
+   "name": "Panner",
+   "category": "Modulation",
+   "category_key": "modulation",
+   "enabled": true,
+   "zone": "a_post",
+   "order": 6,
+   "footswitch": "FS7",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "SPEED",
+     "kind": "knob",
+     "raw": 0.2,
+     "display": "3.1 Hz"
+    },
+    {
+     "id": 1058013185,
+     "name": "DEPTH",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013186,
+     "name": "SHAPE",
+     "kind": "menu",
+     "raw": 0.0,
+     "display": "Triangle"
+    },
+    {
+     "id": 1058013187,
+     "name": "VOLSNS",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    }
+   ]
+  },
+  {
+   "fx": 6,
+   "slot": 9,
+   "model_id": 33882129,
+   "empty": false,
+   "name": "Facial Fuzz",
+   "category": "Distortion",
+   "category_key": "distortion",
+   "enabled": true,
+   "zone": "a_pre",
+   "order": 5,
+   "footswitch": "FS1",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "DRIVE",
+     "kind": "knob",
+     "raw": 0.9219,
+     "display": "92%"
+    },
+    {
+     "id": 1058013186,
+     "name": "BASS",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013187,
+     "name": "MID",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013188,
+     "name": "TREBLE",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013189,
+     "name": "OUTPUT",
+     "kind": "knob",
+     "raw": 0.7487,
+     "display": "75%"
+    }
+   ]
+  },
+  {
+   "fx": 7,
+   "slot": 10,
+   "model_id": 33751072,
+   "empty": false,
+   "name": "Opto Tremolo",
+   "category": "Modulation",
+   "category_key": "modulation",
+   "enabled": true,
+   "zone": "a_pre",
+   "order": 4,
+   "footswitch": "FS2",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "SPEED",
+     "kind": "knob",
+     "raw": 0.1442,
+     "display": "2.2 Hz"
+    },
+    {
+     "id": 1058013185,
+     "name": "DEPTH",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013186,
+     "name": "SHAPE",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013187,
+     "name": "VOLSNS",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    }
+   ]
+  },
+  {
+   "fx": 8,
+   "slot": 11,
+   "model_id": 33882134,
+   "empty": false,
+   "name": "Heavy Distortion",
+   "category": "Distortion",
+   "category_key": "distortion",
+   "enabled": true,
+   "zone": "b_pre",
+   "order": 1,
+   "footswitch": "FS6",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "DRIVE",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013186,
+     "name": "BASS",
+     "kind": "knob",
+     "raw": 0.7344,
+     "display": "73%"
+    },
+    {
+     "id": 1058013187,
+     "name": "MID",
+     "kind": "knob",
+     "raw": 0.3125,
+     "display": "31%"
+    },
+    {
+     "id": 1058013188,
+     "name": "TREBLE",
+     "kind": "knob",
+     "raw": 0.5938,
+     "display": "59%"
+    },
+    {
+     "id": 1058013189,
+     "name": "OUTPUT",
+     "kind": "knob",
+     "raw": 0.7327,
+     "display": "73%"
+    }
+   ]
+  }
+ ],
+ "path": {
+  "pre": [],
+  "a_pre": [
+   3,
+   4,
+   7,
+   6
+  ],
+  "b_pre": [
+   2,
+   8
+  ],
+  "a_post": [
+   5
+  ],
+  "b_post": [],
+  "post": [
+   1
+  ]
+ },
+ "path_text": "{ A: Auto-Volume > Octisynth > Opto Tremolo > Facial Fuzz > [Amp A: PhD Motorway Pre + 2x12 Blackface Dbl] > Panner | B: Synth String > Heavy Distortion } > Mixer > '63 Spring"
+}

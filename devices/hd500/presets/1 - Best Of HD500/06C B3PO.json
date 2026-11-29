@@ -1,0 +1,485 @@
+{
+ "setlist": 0,
+ "setlist_name": "Best Of HD500",
+ "preset": 22,
+ "slot": "06C",
+ "name": "B3PO",
+ "tempo_bpm": 120.0,
+ "inputs": {
+  "input1": {
+   "value": 7,
+   "label": "Guit+Aux+Varx"
+  },
+  "input2": {
+   "value": 0,
+   "label": "Same"
+  },
+  "guitar_in_z": {
+   "value": 7,
+   "label": "1M"
+  }
+ },
+ "mixer": {
+  "a": {
+   "level_db": -8.0,
+   "pan": 0.0
+  },
+  "b": {
+   "level_db": -8.0,
+   "pan": 0.0
+  }
+ },
+ "amps": [
+  {
+   "path": "A",
+   "slot": 0,
+   "model_id": 524287,
+   "empty": true,
+   "name": "(none)",
+   "enabled": false,
+   "params": [],
+   "cab": {
+    "slot": 1,
+    "model_id": 17235974,
+    "name": "2x12 Blackface Dbl",
+    "mic": {
+     "value": 0,
+     "label": "57 On Axis"
+    },
+    "er": 0.05,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 87,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 89,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 91,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 93,
+      "raw": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "path": "B",
+   "slot": 2,
+   "model_id": 524287,
+   "empty": true,
+   "name": "(none)",
+   "enabled": false,
+   "params": [],
+   "cab": {
+    "slot": 3,
+    "model_id": 17235976,
+    "name": "2x12 Silver Bell",
+    "mic": {
+     "value": 0,
+     "label": "57 On Axis"
+    },
+    "er": 0.4,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 88,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 90,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 92,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 94,
+      "raw": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "amp_position": "paths",
+ "fx": [
+  {
+   "fx": 1,
+   "slot": 4,
+   "model_id": 33882125,
+   "empty": false,
+   "name": "Tube Drive",
+   "category": "Distortion",
+   "category_key": "distortion",
+   "enabled": true,
+   "zone": "post",
+   "order": 3,
+   "footswitch": "FS1",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "DRIVE",
+     "kind": "knob",
+     "raw": 0.5938,
+     "display": "59%"
+    },
+    {
+     "id": 1058013186,
+     "name": "BASS",
+     "kind": "knob",
+     "raw": 0.5312,
+     "display": "53%"
+    },
+    {
+     "id": 1058013187,
+     "name": "MID",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013188,
+     "name": "TREBLE",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013189,
+     "name": "OUTPUT",
+     "kind": "knob",
+     "raw": 0.7338,
+     "display": "73%"
+    }
+   ]
+  },
+  {
+   "fx": 2,
+   "slot": 5,
+   "model_id": 34144260,
+   "empty": false,
+   "name": "Bass Octaver",
+   "category": "Pitch",
+   "category_key": "pitch",
+   "enabled": true,
+   "zone": "a_pre",
+   "order": 1,
+   "footswitch": "FS7",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "TONE",
+     "kind": "knob",
+     "raw": 0.77,
+     "display": "77%"
+    },
+    {
+     "id": 1058013186,
+     "name": "NORMAL",
+     "kind": "knob",
+     "raw": 0.4,
+     "display": "40%"
+    },
+    {
+     "id": 1058013187,
+     "name": "OCTAVE",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    }
+   ]
+  },
+  {
+   "fx": 3,
+   "slot": 6,
+   "model_id": 34340875,
+   "empty": false,
+   "name": "Parametric EQ",
+   "category": "Preamp + EQ",
+   "category_key": "eq",
+   "enabled": true,
+   "zone": "post",
+   "order": 4,
+   "footswitch": "FS5",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "LOWS",
+     "kind": "knob",
+     "raw": 0.66,
+     "display": "66%"
+    },
+    {
+     "id": 1058013186,
+     "name": "HIGHS",
+     "kind": "knob",
+     "raw": 0.69,
+     "display": "69%"
+    },
+    {
+     "id": 1058013187,
+     "name": "FREQ",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013188,
+     "name": "Q",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013189,
+     "name": "GAIN",
+     "kind": "knob",
+     "raw": 0.3,
+     "display": "30%"
+    }
+   ]
+  },
+  {
+   "fx": 4,
+   "slot": 7,
+   "model_id": 34144258,
+   "empty": false,
+   "name": "Pitch Glide",
+   "category": "Pitch",
+   "category_key": "pitch",
+   "enabled": true,
+   "zone": "b_pre",
+   "order": 5,
+   "footswitch": "FS8",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "PITCH",
+     "kind": "knob",
+     "raw": 0.75,
+     "display": "12 st"
+    },
+    {
+     "id": 1057030145,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.54,
+     "display": "54%"
+    }
+   ]
+  },
+  {
+   "fx": 5,
+   "slot": 8,
+   "model_id": 34144258,
+   "empty": false,
+   "name": "Pitch Glide",
+   "category": "Pitch",
+   "category_key": "pitch",
+   "enabled": true,
+   "zone": "pre",
+   "order": 0,
+   "footswitch": "FS6",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "PITCH",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "24 st"
+    },
+    {
+     "id": 1057030145,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.43,
+     "display": "43%"
+    }
+   ]
+  },
+  {
+   "fx": 6,
+   "slot": 9,
+   "model_id": 33751085,
+   "empty": false,
+   "name": "Pitch Vibrato",
+   "category": "Modulation",
+   "category_key": "modulation",
+   "enabled": true,
+   "zone": "post",
+   "order": 2,
+   "footswitch": "FS3",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "SPEED",
+     "kind": "knob",
+     "raw": 0.44,
+     "display": "6.7 Hz"
+    },
+    {
+     "id": 1058013185,
+     "name": "DEPTH",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013186,
+     "name": "RISE",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013187,
+     "name": "VOLSNS",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.66,
+     "display": "66%"
+    }
+   ]
+  },
+  {
+   "fx": 7,
+   "slot": 10,
+   "model_id": 33751078,
+   "empty": false,
+   "name": "Rotary Drum",
+   "category": "Modulation",
+   "category_key": "modulation",
+   "enabled": true,
+   "zone": "post",
+   "order": 6,
+   "footswitch": "FS2",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "SPEED",
+     "kind": "menu",
+     "raw": 1.0,
+     "display": "Fast"
+    },
+    {
+     "id": 1058013185,
+     "name": "DEPTH",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013186,
+     "name": "TONE",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013187,
+     "name": "DRIVE",
+     "kind": "knob",
+     "raw": 0.125,
+     "display": "12%"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    }
+   ]
+  },
+  {
+   "fx": 8,
+   "slot": 11,
+   "model_id": 33816608,
+   "empty": false,
+   "name": "Chamber",
+   "category": "Reverb",
+   "category_key": "reverb",
+   "enabled": true,
+   "zone": "post",
+   "order": 7,
+   "footswitch": "FS4",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "DECAY",
+     "kind": "knob",
+     "raw": 0.26,
+     "display": "26%"
+    },
+    {
+     "id": 1058013186,
+     "name": "PRE DELAY",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0 ms"
+    },
+    {
+     "id": 1058013187,
+     "name": "TONE",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    }
+   ]
+  }
+ ],
+ "path": {
+  "pre": [
+   5
+  ],
+  "a_pre": [
+   2
+  ],
+  "b_pre": [
+   4
+  ],
+  "a_post": [],
+  "b_post": [],
+  "post": [
+   6,
+   1,
+   3,
+   7,
+   8
+  ]
+ },
+ "path_text": "Pitch Glide > { A: Bass Octaver | B: Pitch Glide } > Mixer > Pitch Vibrato > Tube Drive > Parametric EQ > Rotary Drum > Chamber"
+}

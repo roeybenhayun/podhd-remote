@@ -1,0 +1,484 @@
+{
+ "setlist": 5,
+ "setlist_name": "LIKE SHOW",
+ "preset": 0,
+ "slot": "01A",
+ "name": "Black Dog",
+ "tempo_bpm": 158.01,
+ "inputs": {
+  "input1": {
+   "value": 7,
+   "label": "Guit+Aux+Varx"
+  },
+  "input2": {
+   "value": 0,
+   "label": "Same"
+  },
+  "guitar_in_z": {
+   "value": 0,
+   "label": "Auto"
+  }
+ },
+ "mixer": {
+  "a": {
+   "level_db": 0.0,
+   "pan": 0.0
+  },
+  "b": {
+   "level_db": 0.0,
+   "pan": 0.0
+  }
+ },
+ "amps": [
+  {
+   "path": "A",
+   "slot": 0,
+   "model_id": 458765,
+   "empty": false,
+   "name": "Brit P-75 Brt",
+   "enabled": true,
+   "params": [
+    {
+     "id": 1058013187,
+     "name": "DRIVE",
+     "raw": 0.6296,
+     "display": "63%"
+    },
+    {
+     "id": 1058013184,
+     "name": "BASS",
+     "raw": 0.5134,
+     "display": "51%"
+    },
+    {
+     "id": 1058013185,
+     "name": "MID",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013186,
+     "name": "TREBLE",
+     "raw": 0.8,
+     "display": "80%"
+    },
+    {
+     "id": 1058013188,
+     "name": "PRESENCE",
+     "raw": 0.0933,
+     "display": "9%"
+    },
+    {
+     "id": 1058013189,
+     "name": "CH VOL",
+     "raw": 0.4,
+     "display": "40%"
+    },
+    {
+     "id": 1058013195,
+     "name": "MASTER",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013192,
+     "name": "SAG",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013191,
+     "name": "HUM",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013193,
+     "name": "BIAS",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013194,
+     "name": "BIAS X",
+     "raw": 0.5,
+     "display": "50%"
+    }
+   ],
+   "cab": {
+    "slot": 1,
+    "model_id": 17235985,
+    "name": "4x12 Blackback 30",
+    "mic": {
+     "value": 0,
+     "label": "57 On Axis"
+    },
+    "er": 0.1,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 87,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 89,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 91,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 93,
+      "raw": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "path": "B",
+   "slot": 2,
+   "model_id": 524287,
+   "empty": true,
+   "name": "(none)",
+   "enabled": false,
+   "params": [],
+   "cab": {
+    "slot": 3,
+    "model_id": 17235976,
+    "name": "2x12 Silver Bell",
+    "mic": {
+     "value": 0,
+     "label": "57 On Axis"
+    },
+    "er": 0.4,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 88,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 90,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 92,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 94,
+      "raw": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "amp_position": "pre",
+ "fx": [
+  {
+   "fx": 1,
+   "slot": 4,
+   "model_id": 34013188,
+   "empty": false,
+   "name": "Volume Pedal",
+   "category": "Volume / Pan",
+   "category_key": "volume",
+   "enabled": true,
+   "zone": "pre",
+   "order": 0,
+   "footswitch": "EXP toe switch",
+   "tempo_sync": 10,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "VOLUME",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%",
+     "controller": "EXP-2",
+     "heel": 0.0,
+     "toe": 1.0
+    }
+   ],
+   "tempo_sync_label": "8th"
+  },
+  {
+   "fx": 2,
+   "slot": 5,
+   "model_id": 34471935,
+   "empty": true,
+   "name": "(empty)",
+   "category": null,
+   "category_key": null,
+   "enabled": false,
+   "zone": "pre",
+   "order": 1,
+   "footswitch": "EXP toe switch",
+   "tempo_sync": 0,
+   "params": []
+  },
+  {
+   "fx": 3,
+   "slot": 6,
+   "model_id": 34471935,
+   "empty": true,
+   "name": "(empty)",
+   "category": null,
+   "category_key": null,
+   "enabled": false,
+   "zone": "pre",
+   "order": 2,
+   "footswitch": "FS2",
+   "tempo_sync": 0,
+   "params": []
+  },
+  {
+   "fx": 4,
+   "slot": 7,
+   "model_id": 33685548,
+   "empty": false,
+   "name": "Tape Echo",
+   "category": "Delay",
+   "category_key": "delay",
+   "enabled": false,
+   "zone": "pre",
+   "order": 3,
+   "footswitch": "FS3",
+   "tempo_sync": 12,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "TIME",
+     "kind": "knob",
+     "raw": 0.0616,
+     "display": "142 ms"
+    },
+    {
+     "id": 1058013185,
+     "name": "FDBACK",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013186,
+     "name": "BASS",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013187,
+     "name": "TREBLE",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013188,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.25,
+     "display": "25%"
+    }
+   ],
+   "tempo_sync_label": "16 (dot)"
+  },
+  {
+   "fx": 5,
+   "slot": 8,
+   "model_id": 33554449,
+   "empty": false,
+   "name": "Noise Gate",
+   "category": "Dynamics",
+   "category_key": "dynamics",
+   "enabled": true,
+   "zone": "post",
+   "order": 4,
+   "footswitch": null,
+   "tempo_sync": 7,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "THRESH",
+     "kind": "knob",
+     "raw": 0.4,
+     "display": "40%"
+    },
+    {
+     "id": 1058013186,
+     "name": "DECAY",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    }
+   ],
+   "tempo_sync_label": "1/4"
+  },
+  {
+   "fx": 6,
+   "slot": 9,
+   "model_id": 34144259,
+   "empty": false,
+   "name": "Smart Harmony",
+   "category": "Pitch",
+   "category_key": "pitch",
+   "enabled": false,
+   "zone": "post",
+   "order": 5,
+   "footswitch": "FS1",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1056970753,
+     "name": "KEY",
+     "kind": "menu",
+     "raw": 0,
+     "display": "A"
+    },
+    {
+     "id": 1056970754,
+     "name": "SHIFT",
+     "kind": "menu",
+     "raw": 2,
+     "display": "2"
+    },
+    {
+     "id": 1056970755,
+     "name": "SCALE",
+     "kind": "menu",
+     "raw": 0,
+     "display": "Major"
+    },
+    {
+     "id": 1057030145,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.34,
+     "display": "34%"
+    }
+   ]
+  },
+  {
+   "fx": 7,
+   "slot": 10,
+   "model_id": 33751079,
+   "empty": false,
+   "name": "Rotary Drum & Horn",
+   "category": "Modulation",
+   "category_key": "modulation",
+   "enabled": false,
+   "zone": "post",
+   "order": 6,
+   "footswitch": "FS2",
+   "tempo_sync": 13,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "SPEED",
+     "kind": "menu",
+     "raw": 1.0,
+     "display": "Fast"
+    },
+    {
+     "id": 1058013185,
+     "name": "DEPTH",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013186,
+     "name": "HDEPTH",
+     "kind": "knob",
+     "raw": 0.625,
+     "display": "62%"
+    },
+    {
+     "id": 1058013187,
+     "name": "DRIVE",
+     "kind": "knob",
+     "raw": 0.67,
+     "display": "67%"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    }
+   ],
+   "tempo_sync_label": "16"
+  },
+  {
+   "fx": 8,
+   "slot": 11,
+   "model_id": 33816609,
+   "empty": false,
+   "name": "Hall",
+   "category": "Reverb",
+   "category_key": "reverb",
+   "enabled": true,
+   "zone": "post",
+   "order": 7,
+   "footswitch": "FS4",
+   "tempo_sync": 7,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "DECAY",
+     "kind": "knob",
+     "raw": 0.05,
+     "display": "5%"
+    },
+    {
+     "id": 1058013186,
+     "name": "PRE DELAY",
+     "kind": "knob",
+     "raw": 0.63,
+     "display": "126 ms"
+    },
+    {
+     "id": 1058013187,
+     "name": "TONE",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.06,
+     "display": "6%"
+    }
+   ],
+   "tempo_sync_label": "1/4"
+  }
+ ],
+ "path": {
+  "pre": [
+   1,
+   4
+  ],
+  "a_pre": [],
+  "b_pre": [],
+  "a_post": [],
+  "b_post": [],
+  "post": [
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ "path_text": "Volume Pedal > Tape Echo (off) > [Amp A: Brit P-75 Brt + 4x12 Blackback 30] > Mixer > Noise Gate > Smart Harmony (off) > Rotary Drum & Horn (off) > Hall"
+}

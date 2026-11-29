@@ -1,0 +1,433 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>POD HD500 UI self-test</title>
+<style>
+  body { margin: 0; font: 13px/1.5 ui-monospace, Menlo, monospace; background: #111; color: #ddd; display: flex; height: 100vh; }
+  iframe { border: 0; width: 1200px; height: 100%; flex: none; }
+  pre { margin: 0; padding: 12px; overflow: auto; flex: 1; white-space: pre-wrap; }
+  .ok { color: #3ddc84; } .bad { color: #ff5d5d; }
+</style>
+<iframe id="app"></iframe>
+<pre id="log">POD HD500 UI self-test (drives the real page; demo mode only)
+</pre>
+<script>
+/* Drives the UI the way a user would (taps, swipes, knob turns, selects) and checks the
+ * result in the server state. Refuses to run unless the server is in --demo mode,
+ * because every step edits the current preset.
+ * Run:  bridge/server.py --demo   then open  http://localhost:8765/selftest.html
+ * Headless: tools/apptest.sh
+ */
+const log = document.getElementById('log'), frame = document.getElementById('app');
+
+/* ?native : run the page on its native transport (what the phone app uses) instead of HTTP.
+ * This stand-in for the phone shell's PodBridge forwards to the HTTP API and feeds the page
+ * the same message stream the Bluetooth bridge produces (link, names, state, reply).
+ * ?offline : the same stand-in, but it stays unconnected until the test says so (runOffline). */
+const OFFLINE_TEST = location.search.includes('offline');
+const NATIVE_TEST = OFFLINE_TEST || location.search.includes('native');
+let goOnline = null, goOffline = null;
+try { localStorage.removeItem('podhd.snapshot.1'); } catch (e) { /* storage off */ }      // every run starts as a first start
+if (NATIVE_TEST) {
+  let names = '', timer = null;
+  const emit = m => frame.contentWindow.podOnMessage(JSON.stringify(m));
+  const push = force => fetch('/api/state').then(r => r.json()).then(s => {
+    const n = JSON.stringify([s.setlists, s.names]);
+    if (force || n !== names) { names = n; emit({ t: 'names', setlists: s.setlists, names: s.names }); }
+    delete s.setlists; delete s.names; s.t = 'state'; emit(s);
+  });
+  let podState = 'on';             // what the stand-in bridge reports about the POD (window.podIs, for the test)
+  window.podIs = v => { podState = v; if (v !== 'on') emit({ t: 'state', pod: v, ready: false, mode: 'usb' }); };
+  goOnline = () => { emit({ t: 'link', state: 'connected' }); timer = setInterval(() => { if (podState === 'on') push(); }, 200); };
+  goOffline = () => { clearInterval(timer); emit({ t: 'link', state: 'disconnected' }); };
+  window.linkState = state => emit({ t: 'link', state });
+  window.pairTaps = 0;
+  window.PodBridgeForTest = {
+    pair() { window.pairTaps++; emit({ t: 'link', state: 'pairing' }); },
+    disconnect() { clearInterval(timer); emit({ t: 'link', state: 'released' }); },
+    connect() { emit({ t: 'link', state: 'scanning' }); setTimeout(goOnline, 150); },
+    version() { return '0.1.test'; },
+    start() { emit({ t: 'link', state: 'scanning' }); if (!OFFLINE_TEST) setTimeout(goOnline, 150); },
+    asset(name) { const x = new XMLHttpRequest(); x.open('GET', '/' + name, false); x.send(); return x.responseText; },
+    send(json) {
+      const c = JSON.parse(json), rid = c.rid; delete c.rid;
+      if (c.op === 'hello' || c.op === 'sync') return void push(true);
+      if (c.op === 'pairing') return void emit({ t: 'reply', rid, ok: true, seconds: 180 });
+      fetch('/api/cmd', { method: 'POST', body: JSON.stringify(c) }).then(r => r.json())
+        .then(r => { if (rid != null || !r.ok) emit(Object.assign(r, { t: 'reply', rid })); });
+    },
+  };
+  log.append(OFFLINE_TEST ? '(native transport, starting without a bridge)\n' : '(native transport)\n');
+}
+frame.src = NATIVE_TEST ? '/#tone' : '/?poll#tone';
+let pass = 0, fail = 0;
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const state = () => fetch('/api/state').then(r => r.json());
+const doc = () => frame.contentDocument;
+const q = sel => doc().querySelector(sel);
+const qa = sel => [...doc().querySelectorAll(sel)];
+function say(ok, text) { ok ? pass++ : fail++; const s = document.createElement('span'); s.className = ok ? 'ok' : 'bad'; s.textContent = (ok ? 'PASS ' : 'FAIL ') + text + '\n'; log.append(s); }
+async function until(fn, what, ms = 2500) {
+  const end = Date.now() + ms; let v, err = '';
+  while (Date.now() < end) { try { v = await fn(); if (v) break; } catch (e) { err = ' (' + e.message + ')'; } await sleep(60); }
+  say(!!v, what + (v ? '' : err)); return v;
+}
+const byText = (sel, text) => qa(sel).find(e => e.textContent.trim().includes(text));
+const fieldSelect = label => { const f = qa('[data-field]').find(e => e.dataset.field === label); return f && f.querySelector('select'); };
+function choose(sel, value) { sel.focus(); sel.value = String(value); sel.dispatchEvent(new Event('change', { bubbles: true })); }
+function slide(input, value) {
+  input.dispatchEvent(new Event('pointerdown', { bubbles: true }));
+  input.value = String(value); input.dispatchEvent(new Event('input', { bubbles: true }));
+  input.dispatchEvent(new Event('change', { bubbles: true }));
+}
+const knob = (name, root = '.stage') => qa(root + ' .knob').find(k => k.dataset.param === name);
+const turn = (name, v, root) => knob(name, root)._set(v);            // same path as dragging the knob
+const item = key => q('.chain .citem[data-block="' + key + '"]');
+const stageName = () => (q('.stage .pedal-name') || q('.stage .amp-logo') || q('.stage .socket span:nth-child(2)') || {}).textContent;
+const sheet = kind => q('.sheet.sheet-' + kind);
+const closeSheet = () => q('.sheet [data-act="close"]').click();
+function swipe(el) {
+  el.dispatchEvent(new PointerEvent('pointerdown', { bubbles: true, clientX: 100, clientY: 100 }));
+  el.dispatchEvent(new PointerEvent('pointerup', { bubbles: true, clientX: 103, clientY: 150 }));
+}
+const fxNamed = (s, name) => s.patch.fx.find(f => f.name === name);
+const near = (a, b, tol = 1e-3) => Math.abs(a - b) < tol;
+
+async function run() {
+  let s = await state();
+  if (s.mode !== 'demo') { say(false, 'server is not in demo mode: refusing to run (this test edits the current preset)'); return; }
+  await fetch('/api/cmd', { method: 'POST', body: JSON.stringify({ op: 'select', setlist: 0, preset: 13 }) });
+  await until(() => q('#pname') && q('#pname').textContent === 'Little Man' && q('.chain .citem') && q('#status').className.includes('demo'), 'page shows 04B Little Man with a signal chain');
+  say(q('#slot').textContent === '04B' && !q('#editbar').hidden && q('#save-btn').disabled && q('#revert-btn').disabled && q('#edit-text').textContent === 'No changes', 'slot label 04B; Save and Revert are at the top, greyed (no changes)');
+  say(qa('.chain .citem').length === 8 + 1 + 1, 'chain shows 8 FX slots + amp + mixer (' + qa('.chain .citem').length + ' items)');
+  say(qa('.chain .citem .pedal.mini').length === 6 && qa('.chain .citem .amp.mini').length === 1, 'chain items are drawn gear (6 pedals, 1 amp head)');
+  q('#preset-title').click();
+  await until(() => qa('.pgrid button').length === 64 && q('.pgrid .cur .n').textContent === 'Little Man', 'tapping the preset name lists 64 presets, current highlighted');
+  q('#preset-title').click();
+  await until(() => q('.chain .citem'), 'tapping it again returns to the tone view');
+
+  // --- FX pedal: select, knob, stomp, swipe, tempo sync, settings sheet, pedal assignment, model picker
+  item('fx7').click();
+  await until(() => stageName() === 'Digital Delay' && item('fx7').classList.contains('sel'), 'tapping a chain item shows that pedal on the stage');
+  turn('TIME', 0.5);
+  await until(async () => near(fxNamed(await state(), 'Digital Delay').params[0].raw, 0.5), 'turning the TIME knob reaches the device (raw 0.5)');
+  await until(() => knob('TIME').querySelector('.knob-value').textContent === '1010 ms', 'TIME reads 1010 ms');
+  await until(() => !q('#save-btn').disabled && !q('#revert-btn').disabled && q('#editbar').classList.contains('dirty'), 'Save and Revert light up with the first change');
+  q('.stage .pedal [data-act=toggle]').click();
+  await until(async () => fxNamed(await state(), 'Digital Delay').enabled === false && item('fx7').classList.contains('off') && !q('.stage .pedal').classList.contains('on'), 'footswitch on the pedal bypasses it (LED off, chain item dimmed)');
+  q('.stage .pedal [data-act=toggle]').click();
+  await until(async () => fxNamed(await state(), 'Digital Delay').enabled === true && q('.stage .pedal').classList.contains('on'), 'footswitch enables it again');
+  swipe(item('fx7'));
+  await until(async () => fxNamed(await state(), 'Digital Delay').enabled === false, 'swiping a chain item down switches it off');
+  await until(() => item('fx7').classList.contains('off'), 'chain redrawn dimmed');
+  swipe(item('fx7'));
+  await until(async () => fxNamed(await state(), 'Digital Delay').enabled === true, 'swiping again switches it on');
+  choose(fieldSelect('SYNC'), 7);
+  await until(async () => fxNamed(await state(), 'Digital Delay').tempo_sync === 7, 'tempo sync set to 1/4 note');
+  q('.stage-bar [data-act="settings"]').click();
+  await until(() => sheet('block') && fieldSelect('Footswitch'), 'settings chip opens the block sheet');
+  choose(fieldSelect('Footswitch'), 5);
+  await until(async () => fxNamed(await state(), 'Digital Delay').footswitch === 'FS5', 'footswitch assignment FS5');
+  choose(fieldSelect('Position'), 'pre');
+  await until(async () => { const x = await state(); return fxNamed(x, 'Digital Delay').zone === 'pre' && x.layout.pre.includes(7); }, 'block moved to the Pre section');
+  await until(() => { const b = qa('.chain .citem'); return b.indexOf(item('fx7')) < b.indexOf(item('amp_a')) && q('.sheet [data-act="later"]').disabled; },
+    'chain redrawn with the pedal before the amp');
+  const before = (await state()).layout.pre.indexOf(7);
+  q('.sheet [data-act="earlier"]').click();
+  await until(async () => (await state()).layout.pre.indexOf(7) === before - 1, 'moved one step earlier');
+  closeSheet();
+  await until(() => !q('.sheet'), 'sheet closes');
+  knob('MIX').querySelector('.knob-label').click();
+  await until(() => sheet('param') && fieldSelect('Expression pedal'), 'tapping a knob name opens its parameter sheet');
+  choose(fieldSelect('Expression pedal'), 1);
+  await until(async () => fxNamed(await state(), 'Digital Delay').params.find(p => p.name === 'MIX').controller === 'EXP-1', 'MIX assigned to EXP-1');
+  await until(() => qa('.sheet input[type=range]').length === 3, 'value, heel and toe sliders shown');
+  slide(qa('.sheet input[type=range]')[2], 0.9);
+  await until(async () => near(fxNamed(await state(), 'Digital Delay').params.find(p => p.name === 'MIX').toe, 0.9), 'toe value set to 90%');
+  closeSheet();
+  await until(() => knob('MIX').querySelector('.knob-tag') && knob('MIX').querySelector('.knob-tag').textContent === 'E1', 'MIX knob carries an E1 badge');
+  q('.stage-bar [data-act="model"]').click();
+  await until(() => sheet('picker') && q('.sheet .chip.active').dataset.cat === 'delay' && q('.sheet .pick.cur .pick-name').textContent === 'Digital Delay', 'model chip opens the picker on Delay with the current model marked');
+  let pick = qa('.sheet .pick')[2]; const newName = pick.querySelector('.pick-name').textContent;
+  pick.click();
+  await until(async () => (await state()).patch.fx[6].name === newName && stageName() === newName && !q('.sheet'), 'model changed to ' + newName);
+  item('fx7').click(); await sleep(80); item('fx7').click();
+  await until(() => sheet('picker'), 'tapping the selected chain item again opens the picker');
+  q('.sheet .chip[data-cat="reverb"]').click();
+  await until(() => byText('.sheet .pick-name', 'Plate'), 'category chips switch the list');
+  qa('.sheet .pick')[0].click();
+  await until(async () => (await state()).patch.fx[6].category_key === 'reverb', 'effect type changed to Reverb');
+  q('.stage-bar [data-act="model"]').click();
+  await until(() => sheet('picker'), 'picker opens again');
+  q('.sheet .chip[data-cat="modulation"]').click();
+  await until(() => byText('.sheet .pick', 'Panner'), 'modulation list shown');
+  byText('.sheet .pick', 'Panner').click();
+  await until(() => stageName() === 'Panner' && fieldSelect('SHAPE'), 'Panner shows SHAPE as a selector on the pedal');
+  choose(fieldSelect('SHAPE'), [...fieldSelect('SHAPE').options].find(o => o.textContent === 'Square').value);
+  await until(async () => (await state()).patch.fx[6].params.find(p => p.name === 'SHAPE').display === 'Square', 'menu parameter SHAPE → Square');
+  q('.stage-bar [data-act="settings"]').click();
+  await until(() => sheet('block'), 'block sheet opens');
+  q('.sheet [data-act="remove"]').click();
+  await until(async () => (await state()).patch.fx[6].empty && q('.stage .socket') && item('fx7').classList.contains('empty'), 'Remove empties the slot');
+  q('.stage .socket').click();
+  await until(() => sheet('picker'), 'empty slot opens the picker');
+  q('.sheet .chip[data-cat="delay"]').click();
+  await until(() => byText('.sheet .pick-name', 'Ping Pong'), 'delay list shown');
+  qa('.sheet .pick')[0].click();
+  await until(async () => (await state()).patch.fx[6].category_key === 'delay', 'empty slot filled again');
+
+  // --- amp, cab, mic
+  item('amp_a').click();
+  await until(() => q('.stage .amp') && q('.stage .cab') && q('.stage .rack'), 'amp stage shows head, cabinet and power-amp rack');
+  turn('DRIVE', 0.8);
+  await until(async () => near((await state()).patch.amps[0].params.find(p => p.name === 'DRIVE').raw, 0.8), 'amp DRIVE 80%');
+  turn('SAG', 0.3);
+  await until(async () => near((await state()).patch.amps[0].params.find(p => p.name === 'SAG').raw, 0.3), 'power-amp SAG 30%');
+  q('.stage .power').click();
+  await until(async () => (await state()).patch.amps[0].enabled === false && !q('.stage .amp').classList.contains('on'), 'power switch bypasses the amp');
+  q('.stage .power').click();
+  await until(async () => (await state()).patch.amps[0].enabled === true, 'power switch turns it on again');
+  q('.stage .cab').click();
+  await until(() => sheet('cab') && fieldSelect('Microphone'), 'tapping the cabinet opens cab and mic settings');
+  choose(fieldSelect('Microphone'), 2);
+  await until(async () => (await state()).patch.amps[0].cab.mic.value === 2, 'microphone changed');
+  turn('E.R.', 0.4, '.sheet');
+  await until(async () => near((await state()).patch.amps[0].cab.er, 0.4), 'early reflections 40%');
+  turn('THUMP', 0.7, '.sheet');
+  await until(async () => near((await state()).patch.amps[0].cab.params.find(p => p.name === 'THUMP').raw, 0.7), 'cab THUMP 70%');
+  choose(fieldSelect('Cab model'), fieldSelect('Cab model').options[3].value);
+  await until(async () => (await state()).patch.amps[0].cab.name === fieldSelect('Cab model').options[3].textContent, 'cab model changed');
+  closeSheet();
+  q('.stage-bar [data-act="model"]').click();
+  await until(() => sheet('amppicker') && qa('.sheet .pick').length === 50, 'amp picker lists 50 full amps');
+  if (qa('.sheet .pick .photo img').length)          // only when photos are installed (gearimg.json)
+    await until(() => qa('.sheet .pick .photo img').every(i => i.complete && i.naturalWidth > 0), 'photos of the original amps load in the picker (' + qa('.sheet .pick .photo img').length + ')');
+  pick = qa('.sheet .pick')[5]; const ampName = pick.querySelector('.pick-name').textContent;
+  pick.click();
+  await until(async () => (await state()).patch.amps[0].name === ampName && stageName() === ampName, 'amp model changed to ' + ampName);
+  q('.stage-bar [data-act="settings"]').click();
+  await until(() => sheet('ampset') && fieldSelect('Amp position'), 'amp settings sheet opens');
+  choose(fieldSelect('Amp position'), 'paths');
+  await until(async () => (await state()).patch.amp_position === 'paths' && q('.split .citem[data-block="amp_a"]') && item('amp_b'), 'amp moved into path A (dual layout drawn)');
+  closeSheet();
+  item('amp_b').click();
+  await until(() => q('.stage .socket.wide'), 'empty amp B slot selectable');
+  q('.stage .socket').click();
+  await until(() => sheet('amppicker'), 'amp picker opens for path B');
+  qa('.sheet .pick')[9].click();
+  await until(async () => !(await state()).patch.amps[1].empty && q('.stage .amp'), 'amp B loaded');
+
+  // --- mixer
+  item('mixer').click();
+  await until(() => q('.stage .console') && qa('.stage .strip').length === 2, 'mixer console opens');
+  qa('.stage .strip')[0].querySelector('.knob')._set(54 / 72);
+  qa('.stage .strip')[1].querySelectorAll('.knob')[1]._set(0.75);
+  await until(async () => { const m = (await state()).patch.mixer; return near(m.a.level_db, -6, 0.01) && near(m.b.pan, 0.5, 0.01); }, 'mixer level A −6 dB, pan B 50% R');
+
+  // --- tempo, rename
+  q('#tempo-pill').click();
+  await until(() => sheet('tempo') && q('#bpm'), 'tempo pill opens the tempo sheet');
+  const bpm = q('#bpm'); bpm.focus(); bpm.value = '100'; bpm.dispatchEvent(new Event('change', { bubbles: true }));
+  await until(async () => near((await state()).patch.tempo_bpm, 100, 0.01) && q('#bpm-text').textContent === '100', 'tempo 100 BPM');
+  q('.sheet [data-act="plus"]').click();
+  await until(async () => near((await state()).patch.tempo_bpm, 101, 0.01), '+ steps to 101 BPM');
+  closeSheet();
+  q('#more').click();
+  await until(() => sheet('more') && q('#rename'), 'menu opens the preset sheet');
+  q('#rename').value = 'Self Test'; q('.sheet [data-act="rename"]').click();
+  await until(async () => (await state()).patch.name === 'Self Test' && q('#pname').textContent === 'Self Test', 'preset renamed');
+
+  // --- controllers, setup
+  byText('#tabs button', 'Controllers').click();
+  await until(() => qa('.card h2').some(e => e.textContent === 'Footswitches') && qa('.card .table tr').length > 9, 'controllers view lists footswitches and assignments');
+  byText('#tabs button', 'Setup').click();
+  await until(() => fieldSelect('Guitar in-Z'), 'setup view opens');
+  { const about = q('.page .card'), st = await state(), ver = /^0\.\d+\.\d+\+?$/, text = [...about.querySelectorAll('p')].map(p => p.textContent).join(' | ');
+    say(about.dataset.act === 'about' && ver.test(st.bridge_version) && ver.test(st.ui_version) && text.includes('Bridge ' + st.bridge_version)
+      && text.includes(NATIVE_TEST ? 'App 0.1.test' : 'App ' + st.ui_version) && text.includes('Protocol ' + st.protocol) && !q('.about .warn'),
+      'setup starts with the versions: ' + text);
+    say(frame.contentWindow.eval('PROTOCOL') === st.protocol, 'UI and bridge speak the same protocol version (' + st.protocol + ')'); }
+  choose(fieldSelect('Guitar in-Z'), 3);
+  await until(async () => (await state()).patch.inputs.guitar_in_z.value === 3, 'guitar in-Z 70K');
+  choose(fieldSelect('Input 1 source'), 1);
+  await until(async () => (await state()).patch.inputs.input1.label === 'Guitar', 'input 1 source Guitar');
+  say([...fieldSelect('Input 1 source').options].filter(o => o.disabled).length >= 5, 'other input sources present as disabled placeholders');
+  say(q('[data-act=open-source]') && q('[data-act=open-source]').textContent.includes('MIT licence'), 'setup says the project is open source: "' + q('[data-act=open-source] p').textContent + '"');
+  if (q('[data-act=credits]')) {                     // only when photos are installed (gearimg.json)
+    const fold = () => q('[data-act=credits]'), n = frame.contentWindow.eval('Object.keys(Gear.photos().images).length');
+    say(!q('.credits ul') && fold().getAttribute('aria-expanded') === 'false' && fold().textContent.includes(n + ' photo'), 'photo credits start folded: "' + fold().textContent + '"');
+    fold().click();
+    await until(() => qa('.credits li').length === n && fold().getAttribute('aria-expanded') === 'true', 'pressing the row opens the list of ' + n + ' credits');
+    fold().click();
+    await until(() => !q('.credits ul') && fold().getAttribute('aria-expanded') === 'false', 'pressing it again folds the list');
+  }
+  if (NATIVE_TEST) {
+    say(q('#status-text').textContent === 'BT' && q('#status').className.includes('demo') && q('#pod-text').textContent === 'Demo' && q('#pod').className.includes('demo'), 'two lights in the header: the link ("BT", up) and the POD ("Demo")');
+    // the POD is switched off while the link stays up: the stand-in sends what the bridge would
+    const before = q('#pname').textContent;
+    podIs('off');
+    await until(() => q('#status-text').textContent === 'BT' && !q('#status').className.includes('down') && q('#pod').className.includes('off') && q('#pod-text').textContent === 'POD off', 'POD switched off: the link light stays up, the POD light says "POD off"');
+    say(!q('#offline-note').hidden && q('#offline-note').textContent.includes('PODHD Link is connected') && q('#offline-note').textContent.includes('switched off') && q('#editbar').hidden && q('#pname').textContent === before, 'the note says which of the two is missing; the last preset stays on screen, Save / Revert are away');
+    say(q('[data-act=link-state]').textContent.includes('Connected to PODHD Link') && !q('[data-act=disconnect]').disabled && !q('[data-act=pairing]').disabled, 'Setup still shows the Bluetooth link as connected');
+    podIs('starting');
+    await until(() => q('#pod').className.includes('starting') && q('#pod-text').textContent === 'POD starting' && q('#offline-note').textContent.includes('starting'), 'POD switched on: "POD starting" until it answers');
+    podIs('on');
+    await until(() => q('#pod').className.includes('demo') && q('#offline-note').hidden && !q('#editbar').hidden, 'POD answers: both lights up again, note gone');
+    q('[data-act=pairing]').click();
+    await until(() => !q('#toast').hidden && q('#toast').textContent.includes('takes a new device for the next 3 minutes'), 'Setup · Pair another device: the bridge opens pairing');
+    say(q('[data-act=pair-hint]') && q('[data-act=pair-hint]').textContent.includes('tap Disconnect here'), 'pairing open: told to disconnect this device so the other one can reach the bridge');
+    say(q('[data-act=link-state]').textContent.includes('Connected to PODHD Link') && !!q('[data-act=disconnect]') && !q('[data-act=connect]'), 'Setup · Bluetooth: "Connected to PODHD Link" with a Disconnect button');
+    q('[data-act=disconnect]').click();
+    await until(() => q('[data-act=connect]') && !q('[data-act=disconnect]') && q('#status-text').textContent === 'Disconnected' && q('#offline-note').textContent.includes('Disconnected from PODHD Link')
+      && q('#offline-note button').textContent === 'Connect' && q('[data-act=pairing]').disabled, 'Disconnect: the link is let go, status "Disconnected", Connect offered under the header and in Setup');
+    await sleep(600);
+    say(q('#status-text').textContent === 'Disconnected' && q('[data-act=link-state]').textContent.includes('Disconnected from'), 'it stays disconnected (no search for the bridge)');
+    q('#offline-note button').click();
+    await until(() => q('[data-act=disconnect]') && q('#offline-note').hidden && q('[data-act=link-state]').textContent.includes('Connected to'), 'Connect: linked again, Disconnect is back');
+    {
+      const html = frame.contentDocument.documentElement, wide = frame.style.width;
+      say(html.dataset.form === 'tablet', 'a 1200 px wide window on a large screen gets the tablet layout');
+      const rail = () => { const t = q('#tabs').getBoundingClientRect(); return t.height > t.width; };
+      say(rail() === (frame.contentWindow.innerWidth > frame.contentWindow.innerHeight), 'tablet on its side: tabs are a rail on the left (upright: a bar at the bottom)');
+      frame.style.width = '420px';
+      await until(() => html.dataset.form === 'phone' && !rail(), 'narrowed to 420 px: phone layout, tabs at the bottom');
+      frame.style.width = wide;
+      await until(() => html.dataset.form === 'tablet', 'widened again: tablet layout');
+    }
+  } else {
+    say(!q('[data-act=pairing]'), 'no Bluetooth card in the browser');
+  }
+
+  // --- unsaved changes: Revert, Save to the POD (here and in another slot), My tones, restore from the safety backup
+  const post = c => fetch('/api/cmd', { method: 'POST', body: JSON.stringify(c) });
+  const mix = x => fxNamed(x, 'Digital Delay').params[4].raw, toastHas = t => !q('#toast').hidden && q('#toast').textContent.includes(t);
+  say(!q('#save-btn').disabled && (q('#editbar').parentNode === q('.top')) === (doc().documentElement.dataset.form === 'tablet'), 'the bar is in the header on a tablet, under it on a phone');
+  q('#revert-btn').click();
+  await until(() => sheet('revert'), 'Revert asks first');
+  q('.sheet [data-act="cancel"]').click();
+  await sleep(150);
+  say((await state()).dirty && !sheet('revert'), '"Keep editing" leaves the changes alone');
+  q('#more').click();
+  await until(() => sheet('more') && !q('.sheet [data-act="revert"]') && q('.sheet [data-act="save"]').textContent.includes('copy'), 'the ⋮ sheet has no Save / Revert of its own, only "Save a copy"');
+  closeSheet();
+  q('#revert-btn').click();
+  await until(() => sheet('revert'), 'Revert again');
+  q('.sheet [data-act="revert-yes"]').click();
+  await until(async () => { const x = await state(); return !x.dirty && x.patch.name === 'Little Man' && q('#save-btn').disabled && q('#revert-btn').disabled && q('#edited').hidden; }, 'Revert restores the stored preset; Save and Revert are greyed again');
+  byText('#tabs button', 'Tone').click();
+  item('fx7').click();
+  await until(() => stageName() === 'Digital Delay', 'back on the delay');
+  turn('MIX', 0.9);
+  await until(() => !q('#save-btn').disabled, 'a new change lights them up again');
+  q('#save-btn').click();
+  await until(() => sheet('save') && q('#save-name').value === 'Little Man', 'Save opens the save sheet with the preset name');
+  say(fieldSelect('Set list').value === '0' && fieldSelect('Slot').value === '13' && q('.sheet [data-act="save-pod"]').textContent.includes('04B'), 'it offers the current slot (Best Of HD500 04B)');
+  q('.sheet [data-act="save-pod"]').click();
+  await until(async () => { const x = await state(); return !x.dirty && q('#save-btn').disabled && !sheet('save') && toastHas('Saved to the POD'); }, 'Save to the POD: saved, Save is greyed again');
+  await post({ op: 'select', setlist: 0, preset: 14 });
+  await until(async () => (await state()).preset === 14, 'left the preset');
+  await post({ op: 'select', setlist: 0, preset: 13 });
+  await until(async () => { const x = await state(); return x.preset === 13 && near(mix(x), 0.9) && !x.dirty; }, 'the saved change is there when coming back (MIX 90%)');
+  q('#more').click();
+  await until(() => sheet('more'), 'preset sheet again');
+  q('.sheet [data-act="save"]').click();
+  await until(() => sheet('save'), '"Save a copy" opens the save sheet without unsaved changes');
+  const nameBox = q('#save-name');
+  nameBox.focus(); nameBox.value = 'Test Save'; nameBox.dispatchEvent(new Event('input', { bubbles: true })); nameBox.blur();
+  choose(fieldSelect('Set list'), 7);
+  await until(() => q('.sheet [data-act="save-note"]').textContent.includes('User 4') && q('#save-name').value === 'Test Save', 'another set list: the note says what is replaced, the typed name stays');
+  choose(fieldSelect('Slot'), 5);
+  await until(() => q('.sheet [data-act="save-pod"]').textContent.includes('02B') && q('.sheet [data-act="save-note"]').textContent.includes('New Tone'), 'the button names the slot (02B, holding New Tone)');
+  q('.sheet [data-act="save-pod"]').click();
+  await until(async () => { const x = await state(); return x.setlist === 7 && x.preset === 5 && x.patch.name === 'Test Save' && !x.dirty && x.names[7][5] === 'Test Save' && q('#slot').textContent === '02B'; }, 'saved to User 4 02B under the new name; the POD is on that slot now');
+  q('#more').click();
+  await until(() => sheet('more'), 'preset sheet');
+  q('.sheet [data-act="save"]').click();
+  await until(() => sheet('save'), 'save sheet');
+  q('.sheet [data-act="save-app"]').click();
+  await until(async () => (await state()).tones.some(t => t.name === 'Test Save') && toastHas('My tones'), 'Save to My tones keeps a copy on the bridge');
+  await post({ op: 'select', setlist: 0, preset: 13 });
+  byText('#tabs button', 'Presets').click();
+  await until(() => byText('.chip', 'My tones'), 'presets tab has a My tones chip');
+  byText('.chip', 'My tones').click();
+  const toneRow = () => qa('.trow').find(r => r.textContent.includes('Test Save'));
+  await until(() => toneRow(), 'My tones lists the saved tone');
+  await until(async () => (await state()).preset === 13, 'meanwhile on 04B');
+  toneRow().querySelector('.tload').click();
+  await until(async () => { const x = await state(); return x.patch.name === 'Test Save' && x.dirty && x.preset === 13 && q('.chain .citem') && !q('#save-btn').disabled; }, 'tapping it loads it into the current slot: tone view, marked unsaved');
+  await post({ op: 'reload' });
+  byText('#tabs button', 'Presets').click();
+  await until(() => toneRow(), 'back in My tones');
+  toneRow().querySelector('[data-act="tone-delete"]').click();
+  await until(() => sheet('tonedel'), 'deleting a tone asks first');
+  q('.sheet [data-act="tone-delete-yes"]').click();
+  await until(async () => !(await state()).tones.some(t => t.name === 'Test Save') && !toneRow(), 'deleted from My tones');
+  q('.chip[data-setlist="0"]').click();
+  byText('#tabs button', 'Setup').click();
+  await until(() => q('[data-act="safety"]') && q('[data-act="safety"]').textContent.includes('Safety backup'), 'Setup shows the safety backup');
+  await until(async () => { const x = await state(); return x.preset === 13 && !x.dirty; }, 'on 04B, nothing unsaved');
+  q('.card [data-act="restore"]').click();
+  await until(() => sheet('restore') && q('.sheet [data-act="restore-yes"]').textContent.includes('this slot'), 'Restore… offers the current slot first');
+  q('.sheet [data-act="restore-yes"]').click();
+  await until(async () => { const x = await state(); return !x.task && near(mix(x), 0.25) && !x.dirty && x.message.includes('04B'); }, 'Restore this slot: 04B is as in the safety backup again (MIX 25%)', 5000);
+  q('.card [data-act="restore"]').click();
+  await until(() => sheet('restore'), 'restore sheet again');
+  choose(fieldSelect('What to restore'), 'all');
+  await until(() => q('.sheet [data-act="restore-yes"]').textContent.includes('512'), 'everything: the button says 512 presets');
+  q('.sheet [data-act="restore-yes"]').click();
+  await until(async () => { const x = await state(); return !x.task && x.names[7][5] === 'New Tone' && x.message.includes('512 presets'); }, 'Restore everything: the slot saved in User 4 holds New Tone again', 20000);
+  byText('#tabs button', 'Tone').click();
+  q('#next').click();
+  await until(async () => (await state()).preset === 14 && q('#slot').textContent === '04C', 'next-preset button → 04C');
+  byText('#tabs button', 'Presets').click();
+  await until(() => byText('.pgrid button', 'Uber Wet'), 'presets tab opens on the set list');
+  byText('.pgrid button', 'Uber Wet').click();
+  await until(async () => (await state()).preset === 11 && q('#pname').textContent === 'Uber Wet', 'preset grid selects 03D Uber Wet');
+  await fetch('/api/cmd', { method: 'POST', body: JSON.stringify({ op: 'select', setlist: 0, preset: 13 }) });
+}
+/* The phone app with no bridge in reach: sample on a first start, the last state after that, nothing can be changed. */
+async function runOffline() {
+  const post = c => fetch('/api/cmd', { method: 'POST', body: JSON.stringify(c) });
+  const note = () => q('#offline-note'), snap = () => JSON.parse(frame.contentWindow.localStorage.getItem('podhd.snapshot.1') || 'null');
+  let s = await state();
+  if (s.mode !== 'demo') { say(false, 'server is not in demo mode: refusing to run'); return; }
+  await post({ op: 'select', setlist: 0, preset: 11 });
+  await until(() => q('#pname') && q('#pname').textContent === 'Little Man' && q('.chain .citem'), 'first start without a bridge: the sample preset is shown');
+  say(!note().hidden && note().textContent.includes('sample preset'), 'note: "' + note().textContent + '"');
+  say(q('#status').className.includes('down') && q('#status-text').textContent === 'Searching…', 'status pill: Searching…');
+  item('fx7').click();
+  await until(() => stageName() === 'Digital Delay', 'gear can be looked at: tapping a chain item shows the pedal');
+  q('.stage .pedal [data-act=toggle]').click();
+  await until(() => !q('#toast').hidden && q('#toast').textContent.includes('Not connected'), 'a change is refused: "Not connected to the bridge"');
+  q('#next').click();
+  await sleep(300);
+  say((await state()).preset === 11, 'nothing reached the bridge');
+  // a bridge that wants this phone paired first
+  linkState('unpaired');
+  await until(() => note().textContent.includes('not paired') && q('#offline-note button') && q('#offline-note button').textContent === 'Pair' && q('#status-text').textContent === 'Not paired',
+    'bridge found, phone not paired: note with a Pair button');
+  q('#offline-note button').click();
+  await until(() => pairTaps === 1 && note().textContent.includes('confirm it on this ' + frame.contentDocument.documentElement.dataset.form) && !q('#offline-note button') && q('#status-text').textContent === 'Pairing…', 'Pair: pairing starts, "confirm it on this phone"');
+  linkState('unpaired');
+  await until(() => !q('#toast').hidden && q('#toast').textContent.includes('did not complete') && q('#offline-note button'), 'pairing refused or cancelled: said so, Pair is offered again');
+  linkState('locked');
+  await until(() => note().textContent.includes('not open for pairing') && q('#offline-note button').textContent === 'Try again', 'bridge not open for pairing: explained, with "Try again"');
+  q('#offline-note button').click();
+  await until(() => pairTaps === 2, 'Try again asks the bridge again');
+  goOnline();
+  await until(() => q('#pname').textContent === 'Uber Wet' && note().hidden && q('#status').className.includes('demo'), 'bridge appears: its preset replaces the sample, note gone');
+  await until(() => snap() && snap().patch.name === 'Uber Wet' && snap().snapshot === 'last', 'the state is kept on the phone', 4000);
+  goOffline();
+  await until(() => !note().hidden && note().textContent.includes('last preset received') && q('#pname').textContent === 'Uber Wet' && q('#status').className.includes('down'),
+    'link lost: preset stays on screen, note: "' + note().textContent + '"');
+  frame.contentWindow.location.reload();
+  await sleep(300);
+  await until(() => q('#pname') && q('#pname').textContent === 'Uber Wet' && q('.chain .citem') && !note().hidden && note().textContent.includes('last preset received'),
+    'app restarted without a bridge: the last preset received is shown');
+  goOnline();
+  await post({ op: 'select', setlist: 0, preset: 13 });
+  await until(() => q('#pname').textContent === 'Little Man' && note().hidden, 'reconnect: live again');
+}
+(OFFLINE_TEST ? runOffline() : run()).catch(e => say(false, 'test crashed: ' + e.message)).then(() => {
+  const d = document.createElement('div'); d.id = 'result'; d.textContent = 'RESULT ' + pass + ' passed, ' + fail + ' failed'; log.append(d);
+});
+</script>

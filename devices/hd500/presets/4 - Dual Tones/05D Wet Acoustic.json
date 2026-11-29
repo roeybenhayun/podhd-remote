@@ -1,0 +1,461 @@
+{
+ "setlist": 3,
+ "setlist_name": "Dual Tones",
+ "preset": 19,
+ "slot": "05D",
+ "name": "Wet Acoustic",
+ "tempo_bpm": 120.01,
+ "inputs": {
+  "input1": {
+   "value": 7,
+   "label": "Guit+Aux+Varx"
+  },
+  "input2": {
+   "value": 0,
+   "label": "Same"
+  },
+  "guitar_in_z": {
+   "value": 7,
+   "label": "1M"
+  }
+ },
+ "mixer": {
+  "a": {
+   "level_db": 10.0,
+   "pan": -1.0
+  },
+  "b": {
+   "level_db": 10.0,
+   "pan": 1.0
+  }
+ },
+ "amps": [
+  {
+   "path": "A",
+   "slot": 0,
+   "model_id": 458782,
+   "empty": false,
+   "name": "Blackface 'Lux Nrm Pre",
+   "enabled": true,
+   "params": [
+    {
+     "id": 1058013187,
+     "name": "DRIVE",
+     "raw": 0.24,
+     "display": "24%"
+    },
+    {
+     "id": 1058013184,
+     "name": "BASS",
+     "raw": 0.8,
+     "display": "80%"
+    },
+    {
+     "id": 1058013185,
+     "name": "MID",
+     "raw": 0.7,
+     "display": "70%"
+    },
+    {
+     "id": 1058013186,
+     "name": "TREBLE",
+     "raw": 0.65,
+     "display": "65%"
+    },
+    {
+     "id": 1058013188,
+     "name": "PRESENCE",
+     "raw": 0.65,
+     "display": "65%"
+    },
+    {
+     "id": 1058013189,
+     "name": "CH VOL",
+     "raw": 1.0,
+     "display": "100%"
+    }
+   ],
+   "cab": {
+    "slot": 1,
+    "model_id": 17235971,
+    "name": "1x12 Blackface 'Lux",
+    "mic": {
+     "value": 0,
+     "label": "57 On Axis"
+    },
+    "er": 0.32,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 87,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 89,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 91,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 93,
+      "raw": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "path": "B",
+   "slot": 2,
+   "model_id": 524287,
+   "empty": true,
+   "name": "(none)",
+   "enabled": false,
+   "params": [],
+   "cab": {
+    "slot": 3,
+    "model_id": 17235973,
+    "name": "1x12 Blue Bell",
+    "mic": {
+     "value": 0,
+     "label": "57 On Axis"
+    },
+    "er": 0.4,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 88,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 90,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 92,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 94,
+      "raw": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "amp_position": "pre",
+ "fx": [
+  {
+   "fx": 1,
+   "slot": 4,
+   "model_id": 33816605,
+   "empty": false,
+   "name": "Spring",
+   "category": "Reverb",
+   "category_key": "reverb",
+   "enabled": true,
+   "zone": "post",
+   "order": 6,
+   "footswitch": "FS6",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "DECAY",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013186,
+     "name": "PRE DELAY",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "100 ms"
+    },
+    {
+     "id": 1058013187,
+     "name": "TONE",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.2453,
+     "display": "25%"
+    }
+   ]
+  },
+  {
+   "fx": 2,
+   "slot": 5,
+   "model_id": 33554446,
+   "empty": false,
+   "name": "Tube Comp",
+   "category": "Dynamics",
+   "category_key": "dynamics",
+   "enabled": true,
+   "zone": "pre",
+   "order": 2,
+   "footswitch": "FS4",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "THRESH",
+     "kind": "knob",
+     "raw": 0.7,
+     "display": "70%"
+    },
+    {
+     "id": 1058013186,
+     "name": "LEVEL",
+     "kind": "knob",
+     "raw": 0.25,
+     "display": "25%"
+    }
+   ]
+  },
+  {
+   "fx": 3,
+   "slot": 6,
+   "model_id": 34471935,
+   "empty": true,
+   "name": "(empty)",
+   "category": null,
+   "category_key": null,
+   "enabled": false,
+   "zone": "pre",
+   "order": 0,
+   "footswitch": "FS3",
+   "tempo_sync": 0,
+   "params": []
+  },
+  {
+   "fx": 4,
+   "slot": 7,
+   "model_id": 33751082,
+   "empty": false,
+   "name": "Analog Chorus",
+   "category": "Modulation",
+   "category_key": "modulation",
+   "enabled": true,
+   "zone": "pre",
+   "order": 3,
+   "footswitch": "FS2",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "SPEED",
+     "kind": "knob",
+     "raw": 0.0357,
+     "display": "0.6 Hz"
+    },
+    {
+     "id": 1058013185,
+     "name": "DEPTH",
+     "kind": "knob",
+     "raw": 0.61,
+     "display": "61%"
+    },
+    {
+     "id": 1058013186,
+     "name": "CH/VIB",
+     "kind": "menu",
+     "raw": 0.0,
+     "display": "Chorus"
+    },
+    {
+     "id": 1058013187,
+     "name": "TONE",
+     "kind": "knob",
+     "raw": 0.67,
+     "display": "67%"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.55,
+     "display": "55%"
+    }
+   ]
+  },
+  {
+   "fx": 5,
+   "slot": 8,
+   "model_id": 34340876,
+   "empty": false,
+   "name": "4 Band Shift EQ",
+   "category": "Preamp + EQ",
+   "category_key": "eq",
+   "enabled": true,
+   "zone": "post",
+   "order": 4,
+   "footswitch": "FS8",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "LO FREQ",
+     "kind": "knob",
+     "raw": 0.5833,
+     "display": "2.0 dB"
+    },
+    {
+     "id": 1058013186,
+     "name": "LO MID",
+     "kind": "knob",
+     "raw": 0.4167,
+     "display": "-2.0 dB"
+    },
+    {
+     "id": 1058013187,
+     "name": "HI MID",
+     "kind": "knob",
+     "raw": 0.5625,
+     "display": "1.5 dB"
+    },
+    {
+     "id": 1058013188,
+     "name": "HIGH",
+     "kind": "knob",
+     "raw": 0.475,
+     "display": "-0.6 dB"
+    },
+    {
+     "id": 1058013189,
+     "name": "SHIFT",
+     "kind": "knob",
+     "raw": 0.3,
+     "display": "30%"
+    }
+   ]
+  },
+  {
+   "fx": 6,
+   "slot": 9,
+   "model_id": 33554449,
+   "empty": false,
+   "name": "Noise Gate",
+   "category": "Dynamics",
+   "category_key": "dynamics",
+   "enabled": true,
+   "zone": "pre",
+   "order": 1,
+   "footswitch": "FS1",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "THRESH",
+     "kind": "knob",
+     "raw": 0.3,
+     "display": "30%"
+    },
+    {
+     "id": 1058013186,
+     "name": "DECAY",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    }
+   ]
+  },
+  {
+   "fx": 7,
+   "slot": 10,
+   "model_id": 34471935,
+   "empty": true,
+   "name": "(empty)",
+   "category": null,
+   "category_key": null,
+   "enabled": false,
+   "zone": "post",
+   "order": 7,
+   "footswitch": "FS7",
+   "tempo_sync": 6,
+   "params": [],
+   "tempo_sync_label": "1/4 (dot)"
+  },
+  {
+   "fx": 8,
+   "slot": 11,
+   "model_id": 33685525,
+   "empty": false,
+   "name": "Analog Dly w/Mod",
+   "category": "Delay",
+   "category_key": "delay",
+   "enabled": true,
+   "zone": "post",
+   "order": 5,
+   "footswitch": "FS5",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "TIME",
+     "kind": "knob",
+     "raw": 0.1917,
+     "display": "399 ms"
+    },
+    {
+     "id": 1058013185,
+     "name": "FDBACK",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013186,
+     "name": "MODSPD",
+     "kind": "knob",
+     "raw": 0.37,
+     "display": "37%"
+    },
+    {
+     "id": 1058013187,
+     "name": "DEPTH",
+     "kind": "knob",
+     "raw": 0.84,
+     "display": "84%"
+    },
+    {
+     "id": 1058013188,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.26,
+     "display": "26%"
+    }
+   ]
+  }
+ ],
+ "path": {
+  "pre": [
+   6,
+   2,
+   4
+  ],
+  "a_pre": [],
+  "b_pre": [],
+  "a_post": [],
+  "b_post": [],
+  "post": [
+   5,
+   8,
+   1
+  ]
+ },
+ "path_text": "Noise Gate > Tube Comp > Analog Chorus > [Amp A: Blackface 'Lux Nrm Pre + 1x12 Blackface 'Lux] > Mixer > 4 Band Shift EQ > Analog Dly w/Mod > Spring"
+}

@@ -1,0 +1,502 @@
+{
+ "setlist": 5,
+ "setlist_name": "LIKE SHOW",
+ "preset": 49,
+ "slot": "13B",
+ "name": "Shining Star",
+ "tempo_bpm": 100.0,
+ "inputs": {
+  "input1": {
+   "value": 7,
+   "label": "Guit+Aux+Varx"
+  },
+  "input2": {
+   "value": 0,
+   "label": "Same"
+  },
+  "guitar_in_z": {
+   "value": 0,
+   "label": "Auto"
+  }
+ },
+ "mixer": {
+  "a": {
+   "level_db": 0.0,
+   "pan": 0.0
+  },
+  "b": {
+   "level_db": 0.0,
+   "pan": 0.0
+  }
+ },
+ "amps": [
+  {
+   "path": "A",
+   "slot": 0,
+   "model_id": 458757,
+   "empty": false,
+   "name": "Blackface Dbl Nrm",
+   "enabled": true,
+   "params": [
+    {
+     "id": 1058013187,
+     "name": "DRIVE",
+     "raw": 0.4489,
+     "display": "45%"
+    },
+    {
+     "id": 1058013184,
+     "name": "BASS",
+     "raw": 0.6534,
+     "display": "65%"
+    },
+    {
+     "id": 1058013185,
+     "name": "MID",
+     "raw": 0.8034,
+     "display": "80%"
+    },
+    {
+     "id": 1058013186,
+     "name": "TREBLE",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013188,
+     "name": "PRESENCE",
+     "raw": 0.7,
+     "display": "70%"
+    },
+    {
+     "id": 1058013189,
+     "name": "CH VOL",
+     "raw": 0.67,
+     "display": "67%"
+    },
+    {
+     "id": 1058013195,
+     "name": "MASTER",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013192,
+     "name": "SAG",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013191,
+     "name": "HUM",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013193,
+     "name": "BIAS",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013194,
+     "name": "BIAS X",
+     "raw": 0.5,
+     "display": "50%"
+    }
+   ],
+   "cab": {
+    "slot": 1,
+    "model_id": 17235974,
+    "name": "2x12 Blackface Dbl",
+    "mic": {
+     "value": 4,
+     "label": "4038 Ribbon"
+    },
+    "er": 0.12,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 87,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 89,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 91,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 93,
+      "raw": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "path": "B",
+   "slot": 2,
+   "model_id": 524287,
+   "empty": true,
+   "name": "(none)",
+   "enabled": false,
+   "params": [],
+   "cab": {
+    "slot": 3,
+    "model_id": 17235973,
+    "name": "1x12 Blue Bell",
+    "mic": {
+     "value": 0,
+     "label": "57 On Axis"
+    },
+    "er": 0.4,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 88,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 90,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 92,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 94,
+      "raw": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "amp_position": "pre",
+ "fx": [
+  {
+   "fx": 1,
+   "slot": 4,
+   "model_id": 33947662,
+   "empty": false,
+   "name": "Chrome",
+   "category": "Wah",
+   "category_key": "wah",
+   "enabled": false,
+   "zone": "pre",
+   "order": 0,
+   "footswitch": "EXP toe switch",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "POSITION",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%",
+     "controller": "EXP-1",
+     "heel": 0.0,
+     "toe": 1.0
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    }
+   ]
+  },
+  {
+   "fx": 2,
+   "slot": 5,
+   "model_id": 34013188,
+   "empty": false,
+   "name": "Volume Pedal",
+   "category": "Volume / Pan",
+   "category_key": "volume",
+   "enabled": true,
+   "zone": "post",
+   "order": 6,
+   "footswitch": "EXP toe switch",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "VOLUME",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%",
+     "controller": "EXP-2",
+     "heel": 0.0,
+     "toe": 1.0
+    }
+   ]
+  },
+  {
+   "fx": 3,
+   "slot": 6,
+   "model_id": 33751109,
+   "empty": false,
+   "name": "Script Phase",
+   "category": "Modulation",
+   "category_key": "modulation",
+   "enabled": true,
+   "zone": "pre",
+   "order": 4,
+   "footswitch": "FS2",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "SPEED",
+     "kind": "knob",
+     "raw": 0.0286,
+     "display": "0.5 Hz"
+    }
+   ]
+  },
+  {
+   "fx": 4,
+   "slot": 7,
+   "model_id": 33882123,
+   "empty": false,
+   "name": "Classic Distortion",
+   "category": "Distortion",
+   "category_key": "distortion",
+   "enabled": false,
+   "zone": "pre",
+   "order": 2,
+   "footswitch": "FS1",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "DRIVE",
+     "kind": "knob",
+     "raw": 0.7812,
+     "display": "78%"
+    },
+    {
+     "id": 1058013186,
+     "name": "BASS",
+     "kind": "knob",
+     "raw": 0.4844,
+     "display": "48%"
+    },
+    {
+     "id": 1058013187,
+     "name": "FILTER",
+     "kind": "knob",
+     "raw": 0.4688,
+     "display": "47%"
+    },
+    {
+     "id": 1058013188,
+     "name": "TREBLE",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013189,
+     "name": "OUTPUT",
+     "kind": "knob",
+     "raw": 0.17,
+     "display": "17%"
+    }
+   ]
+  },
+  {
+   "fx": 5,
+   "slot": 8,
+   "model_id": 34144260,
+   "empty": false,
+   "name": "Bass Octaver",
+   "category": "Pitch",
+   "category_key": "pitch",
+   "enabled": false,
+   "zone": "pre",
+   "order": 3,
+   "footswitch": "FS5",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "TONE",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013186,
+     "name": "NORMAL",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013187,
+     "name": "OCTAVE",
+     "kind": "knob",
+     "raw": 0.23,
+     "display": "23%"
+    }
+   ]
+  },
+  {
+   "fx": 6,
+   "slot": 9,
+   "model_id": 33685521,
+   "empty": false,
+   "name": "Digital Delay",
+   "category": "Delay",
+   "category_key": "delay",
+   "enabled": false,
+   "zone": "pre",
+   "order": 5,
+   "footswitch": "FS3",
+   "tempo_sync": 15,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "TIME",
+     "kind": "knob",
+     "raw": 0.0465,
+     "display": "112 ms"
+    },
+    {
+     "id": 1058013185,
+     "name": "FDBACK",
+     "kind": "knob",
+     "raw": 0.3,
+     "display": "30%"
+    },
+    {
+     "id": 1058013186,
+     "name": "BASS",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013187,
+     "name": "TREBLE",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013188,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.6,
+     "display": "60%"
+    }
+   ],
+   "tempo_sync_label": "32 (dot)"
+  },
+  {
+   "fx": 7,
+   "slot": 10,
+   "model_id": 33816606,
+   "empty": false,
+   "name": "Plate",
+   "category": "Reverb",
+   "category_key": "reverb",
+   "enabled": true,
+   "zone": "post",
+   "order": 7,
+   "footswitch": "FS4",
+   "tempo_sync": 6,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "DECAY",
+     "kind": "knob",
+     "raw": 0.25,
+     "display": "25%"
+    },
+    {
+     "id": 1058013186,
+     "name": "PRE DELAY",
+     "kind": "knob",
+     "raw": 0.025,
+     "display": "5 ms"
+    },
+    {
+     "id": 1058013187,
+     "name": "TONE",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.2,
+     "display": "20%"
+    }
+   ],
+   "tempo_sync_label": "1/4 (dot)"
+  },
+  {
+   "fx": 8,
+   "slot": 11,
+   "model_id": 33554444,
+   "empty": false,
+   "name": "Blue Comp",
+   "category": "Dynamics",
+   "category_key": "dynamics",
+   "enabled": true,
+   "zone": "pre",
+   "order": 1,
+   "footswitch": null,
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "SUSTAIN",
+     "kind": "knob",
+     "raw": 0.2,
+     "display": "20%"
+    },
+    {
+     "id": 1058013186,
+     "name": "LEVEL",
+     "kind": "knob",
+     "raw": 0.74,
+     "display": "74%"
+    }
+   ]
+  }
+ ],
+ "path": {
+  "pre": [
+   1,
+   8,
+   4,
+   5,
+   3,
+   6
+  ],
+  "a_pre": [],
+  "b_pre": [],
+  "a_post": [],
+  "b_post": [],
+  "post": [
+   2,
+   7
+  ]
+ },
+ "path_text": "Chrome (off) > Blue Comp > Classic Distortion (off) > Bass Octaver (off) > Script Phase > Digital Delay (off) > [Amp A: Blackface Dbl Nrm + 2x12 Blackface Dbl] > Mixer > Volume Pedal > Plate"
+}

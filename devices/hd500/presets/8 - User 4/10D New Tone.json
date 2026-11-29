@@ -1,0 +1,252 @@
+{
+ "setlist": 7,
+ "setlist_name": "User 4",
+ "preset": 39,
+ "slot": "10D",
+ "name": "New Tone",
+ "tempo_bpm": 120.01,
+ "inputs": {
+  "input1": {
+   "value": 7,
+   "label": "Guit+Aux+Varx"
+  },
+  "input2": {
+   "value": 0,
+   "label": "Same"
+  },
+  "guitar_in_z": {
+   "value": 0,
+   "label": "Auto"
+  }
+ },
+ "mixer": {
+  "a": {
+   "level_db": 0.0,
+   "pan": -1.0
+  },
+  "b": {
+   "level_db": 0.0,
+   "pan": 1.0
+  }
+ },
+ "amps": [
+  {
+   "path": "A",
+   "slot": 0,
+   "model_id": 524287,
+   "empty": true,
+   "name": "(none)",
+   "enabled": false,
+   "params": [],
+   "cab": {
+    "slot": 1,
+    "model_id": 17301503,
+    "name": "(none)",
+    "mic": {
+     "value": 3,
+     "label": "421 Dynamic"
+    },
+    "er": 0.12,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 87,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 89,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 91,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 93,
+      "raw": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "path": "B",
+   "slot": 2,
+   "model_id": 524287,
+   "empty": true,
+   "name": "(none)",
+   "enabled": false,
+   "params": [],
+   "cab": {
+    "slot": 3,
+    "model_id": 17235976,
+    "name": "2x12 Silver Bell",
+    "mic": {
+     "value": 0,
+     "label": "57 On Axis"
+    },
+    "er": 0.4,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 88,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 90,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 92,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 94,
+      "raw": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "amp_position": "pre",
+ "fx": [
+  {
+   "fx": 1,
+   "slot": 4,
+   "model_id": 34471935,
+   "empty": true,
+   "name": "(empty)",
+   "category": null,
+   "category_key": null,
+   "enabled": false,
+   "zone": "pre",
+   "order": 0,
+   "footswitch": "FS1",
+   "tempo_sync": 10,
+   "params": [],
+   "tempo_sync_label": "8th"
+  },
+  {
+   "fx": 2,
+   "slot": 5,
+   "model_id": 34471935,
+   "empty": true,
+   "name": "(empty)",
+   "category": null,
+   "category_key": null,
+   "enabled": false,
+   "zone": "pre",
+   "order": 1,
+   "footswitch": "FS2",
+   "tempo_sync": 0,
+   "params": []
+  },
+  {
+   "fx": 3,
+   "slot": 6,
+   "model_id": 34471935,
+   "empty": true,
+   "name": "(empty)",
+   "category": null,
+   "category_key": null,
+   "enabled": false,
+   "zone": "pre",
+   "order": 2,
+   "footswitch": "FS3",
+   "tempo_sync": 0,
+   "params": []
+  },
+  {
+   "fx": 4,
+   "slot": 7,
+   "model_id": 34471935,
+   "empty": true,
+   "name": "(empty)",
+   "category": null,
+   "category_key": null,
+   "enabled": false,
+   "zone": "pre",
+   "order": 3,
+   "footswitch": "FS4",
+   "tempo_sync": 7,
+   "params": [],
+   "tempo_sync_label": "1/4"
+  },
+  {
+   "fx": 5,
+   "slot": 8,
+   "model_id": 34471935,
+   "empty": true,
+   "name": "(empty)",
+   "category": null,
+   "category_key": null,
+   "enabled": false,
+   "zone": "post",
+   "order": 4,
+   "footswitch": "FS5",
+   "tempo_sync": 7,
+   "params": [],
+   "tempo_sync_label": "1/4"
+  },
+  {
+   "fx": 6,
+   "slot": 9,
+   "model_id": 34471935,
+   "empty": true,
+   "name": "(empty)",
+   "category": null,
+   "category_key": null,
+   "enabled": false,
+   "zone": "post",
+   "order": 5,
+   "footswitch": "FS6",
+   "tempo_sync": 0,
+   "params": []
+  },
+  {
+   "fx": 7,
+   "slot": 10,
+   "model_id": 34471935,
+   "empty": true,
+   "name": "(empty)",
+   "category": null,
+   "category_key": null,
+   "enabled": false,
+   "zone": "post",
+   "order": 6,
+   "footswitch": "FS7",
+   "tempo_sync": 0,
+   "params": []
+  },
+  {
+   "fx": 8,
+   "slot": 11,
+   "model_id": 34471935,
+   "empty": true,
+   "name": "(empty)",
+   "category": null,
+   "category_key": null,
+   "enabled": false,
+   "zone": "post",
+   "order": 7,
+   "footswitch": "FS8",
+   "tempo_sync": 7,
+   "params": [],
+   "tempo_sync_label": "1/4"
+  }
+ ],
+ "path": {
+  "pre": [],
+  "a_pre": [],
+  "b_pre": [],
+  "a_post": [],
+  "b_post": [],
+  "post": []
+ },
+ "path_text": "Mixer"
+}

@@ -1,0 +1,643 @@
+{
+ "setlist": 0,
+ "setlist_name": "Best Of HD500",
+ "preset": 3,
+ "slot": "01D",
+ "name": "Stereo Grind",
+ "tempo_bpm": 68.97,
+ "inputs": {
+  "input1": {
+   "value": 7,
+   "label": "Guit+Aux+Varx"
+  },
+  "input2": {
+   "value": 0,
+   "label": "Same"
+  },
+  "guitar_in_z": {
+   "value": 7,
+   "label": "1M"
+  }
+ },
+ "mixer": {
+  "a": {
+   "level_db": -3.0,
+   "pan": -0.74
+  },
+  "b": {
+   "level_db": -3.0,
+   "pan": 0.75
+  }
+ },
+ "amps": [
+  {
+   "path": "A",
+   "slot": 0,
+   "model_id": 458757,
+   "empty": false,
+   "name": "Blackface Dbl Nrm",
+   "enabled": true,
+   "params": [
+    {
+     "id": 1058013187,
+     "name": "DRIVE",
+     "raw": 0.4042,
+     "display": "40%"
+    },
+    {
+     "id": 1058013184,
+     "name": "BASS",
+     "raw": 0.8183,
+     "display": "82%"
+    },
+    {
+     "id": 1058013185,
+     "name": "MID",
+     "raw": 0.715,
+     "display": "71%"
+    },
+    {
+     "id": 1058013186,
+     "name": "TREBLE",
+     "raw": 0.3982,
+     "display": "40%"
+    },
+    {
+     "id": 1058013188,
+     "name": "PRESENCE",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013189,
+     "name": "CH VOL",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013195,
+     "name": "MASTER",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013192,
+     "name": "SAG",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013191,
+     "name": "HUM",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013193,
+     "name": "BIAS",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013194,
+     "name": "BIAS X",
+     "raw": 0.5,
+     "display": "50%"
+    }
+   ],
+   "cab": {
+    "slot": 1,
+    "model_id": 17235970,
+    "name": "1x12 Celest 12-H",
+    "mic": {
+     "value": 6,
+     "label": "67 Condenser"
+    },
+    "er": 0.25,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 87,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 89,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 91,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 93,
+      "raw": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "path": "B",
+   "slot": 2,
+   "model_id": 458755,
+   "empty": false,
+   "name": "Blackface 'Lux Nrm",
+   "enabled": true,
+   "params": [
+    {
+     "id": 1058013187,
+     "name": "DRIVE",
+     "raw": 0.283,
+     "display": "28%"
+    },
+    {
+     "id": 1058013184,
+     "name": "BASS",
+     "raw": 0.7656,
+     "display": "77%"
+    },
+    {
+     "id": 1058013185,
+     "name": "MID",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013186,
+     "name": "TREBLE",
+     "raw": 0.6723,
+     "display": "67%"
+    },
+    {
+     "id": 1058013188,
+     "name": "PRESENCE",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013189,
+     "name": "CH VOL",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013195,
+     "name": "MASTER",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013192,
+     "name": "SAG",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013191,
+     "name": "HUM",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013193,
+     "name": "BIAS",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013194,
+     "name": "BIAS X",
+     "raw": 0.5,
+     "display": "50%"
+    }
+   ],
+   "cab": {
+    "slot": 3,
+    "model_id": 17235971,
+    "name": "1x12 Blackface 'Lux",
+    "mic": {
+     "value": 5,
+     "label": "121 Ribbon"
+    },
+    "er": 0.12,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 88,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 90,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 92,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 94,
+      "raw": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "amp_position": "paths",
+ "fx": [
+  {
+   "fx": 1,
+   "slot": 4,
+   "model_id": 33554449,
+   "empty": false,
+   "name": "Noise Gate",
+   "category": "Dynamics",
+   "category_key": "dynamics",
+   "enabled": true,
+   "zone": "pre",
+   "order": 0,
+   "footswitch": "FS5",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "THRESH",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013186,
+     "name": "DECAY",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    }
+   ]
+  },
+  {
+   "fx": 2,
+   "slot": 5,
+   "model_id": 34340874,
+   "empty": false,
+   "name": "Studio EQ",
+   "category": "Preamp + EQ",
+   "category_key": "eq",
+   "enabled": true,
+   "zone": "pre",
+   "order": 2,
+   "footswitch": "FS4",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "LO FREQ",
+     "kind": "menu",
+     "raw": 0.25,
+     "display": "180Hz"
+    },
+    {
+     "id": 1058013186,
+     "name": "LO GAIN",
+     "kind": "knob",
+     "raw": 0.5955,
+     "display": "2.1 dB"
+    },
+    {
+     "id": 1058013187,
+     "name": "HI FREQ",
+     "kind": "menu",
+     "raw": 0.5,
+     "display": "1500Hz"
+    },
+    {
+     "id": 1058013188,
+     "name": "HI GAIN",
+     "kind": "knob",
+     "raw": 0.5955,
+     "display": "2.1 dB"
+    },
+    {
+     "id": 1058013189,
+     "name": "GAIN",
+     "kind": "knob",
+     "raw": 0.4444,
+     "display": "-2.0 dB"
+    }
+   ]
+  },
+  {
+   "fx": 3,
+   "slot": 6,
+   "model_id": 33882123,
+   "empty": false,
+   "name": "Classic Distortion",
+   "category": "Distortion",
+   "category_key": "distortion",
+   "enabled": true,
+   "zone": "pre",
+   "order": 1,
+   "footswitch": "FS6",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "DRIVE",
+     "kind": "knob",
+     "raw": 0.7812,
+     "display": "78%"
+    },
+    {
+     "id": 1058013186,
+     "name": "BASS",
+     "kind": "knob",
+     "raw": 0.7044,
+     "display": "70%"
+    },
+    {
+     "id": 1058013187,
+     "name": "FILTER",
+     "kind": "knob",
+     "raw": 0.5987,
+     "display": "60%"
+    },
+    {
+     "id": 1058013188,
+     "name": "TREBLE",
+     "kind": "knob",
+     "raw": 0.9,
+     "display": "90%"
+    },
+    {
+     "id": 1058013189,
+     "name": "OUTPUT",
+     "kind": "knob",
+     "raw": 0.3424,
+     "display": "34%"
+    }
+   ]
+  },
+  {
+   "fx": 4,
+   "slot": 7,
+   "model_id": 33751087,
+   "empty": false,
+   "name": "Panner",
+   "category": "Modulation",
+   "category_key": "modulation",
+   "enabled": false,
+   "zone": "pre",
+   "order": 4,
+   "footswitch": "FS1",
+   "tempo_sync": 10,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "SPEED",
+     "kind": "knob",
+     "raw": 0.2565,
+     "display": "3.9 Hz"
+    },
+    {
+     "id": 1058013185,
+     "name": "DEPTH",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013186,
+     "name": "SHAPE",
+     "kind": "menu",
+     "raw": 1.0,
+     "display": "Square"
+    },
+    {
+     "id": 1058013187,
+     "name": "VOLSNS",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    }
+   ],
+   "tempo_sync_label": "8th"
+  },
+  {
+   "fx": 5,
+   "slot": 8,
+   "model_id": 34013188,
+   "empty": false,
+   "name": "Volume Pedal",
+   "category": "Volume / Pan",
+   "category_key": "volume",
+   "enabled": true,
+   "zone": "pre",
+   "order": 3,
+   "footswitch": "EXP toe switch",
+   "tempo_sync": 10,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "VOLUME",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%",
+     "controller": "EXP-2",
+     "heel": 0.0,
+     "toe": 1.0
+    }
+   ],
+   "tempo_sync_label": "8th"
+  },
+  {
+   "fx": 6,
+   "slot": 9,
+   "model_id": 34209809,
+   "empty": false,
+   "name": "Seeker",
+   "category": "Filter",
+   "category_key": "filter",
+   "enabled": false,
+   "zone": "post",
+   "order": 6,
+   "footswitch": "FS7",
+   "tempo_sync": 13,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "SPEED",
+     "kind": "knob",
+     "raw": 0.5197,
+     "display": "7.8 Hz"
+    },
+    {
+     "id": 1058013185,
+     "name": "FREQ",
+     "kind": "knob",
+     "raw": 0.09,
+     "display": "9%"
+    },
+    {
+     "id": 1058013186,
+     "name": "Q",
+     "kind": "knob",
+     "raw": 0.27,
+     "display": "27%"
+    },
+    {
+     "id": 1058013187,
+     "name": "STEPS",
+     "kind": "menu",
+     "raw": 0.75,
+     "display": "0.75"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    }
+   ],
+   "tempo_sync_label": "16"
+  },
+  {
+   "fx": 7,
+   "slot": 10,
+   "model_id": 34209822,
+   "empty": false,
+   "name": "V-Tron",
+   "category": "Filter",
+   "category_key": "filter",
+   "enabled": false,
+   "zone": "b_post",
+   "order": 5,
+   "footswitch": "FS2",
+   "tempo_sync": 6,
+   "params": [
+    {
+     "id": 1058013186,
+     "name": "START",
+     "kind": "menu",
+     "raw": 0.5,
+     "display": "I"
+    },
+    {
+     "id": 1058013187,
+     "name": "END",
+     "kind": "menu",
+     "raw": 0.0,
+     "display": "A"
+    },
+    {
+     "id": 1058013185,
+     "name": "SPEED",
+     "kind": "knob",
+     "raw": 0.75,
+     "display": "75%"
+    },
+    {
+     "id": 1058013188,
+     "name": "MODE",
+     "kind": "menu",
+     "raw": 0.0,
+     "display": "Up"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    }
+   ],
+   "tempo_sync_label": "1/4 (dot)"
+  },
+  {
+   "fx": 8,
+   "slot": 11,
+   "model_id": 33685536,
+   "empty": false,
+   "name": "Ping Pong",
+   "category": "Delay",
+   "category_key": "delay",
+   "enabled": true,
+   "zone": "post",
+   "order": 7,
+   "footswitch": "FS3",
+   "tempo_sync": 7,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "TIME",
+     "kind": "knob",
+     "raw": 0.2475,
+     "display": "510 ms"
+    },
+    {
+     "id": 1058013185,
+     "name": "FDBACK",
+     "kind": "knob",
+     "raw": 0.52,
+     "display": "52%"
+    },
+    {
+     "id": 1058013186,
+     "name": "OFFSET",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013187,
+     "name": "SPREAD",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013188,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.25,
+     "display": "25%",
+     "controller": "EXP-1",
+     "heel": 0.0,
+     "toe": 0.25
+    }
+   ],
+   "tempo_sync_label": "1/4"
+  }
+ ],
+ "path": {
+  "pre": [
+   1,
+   3,
+   2,
+   5,
+   4
+  ],
+  "a_pre": [],
+  "b_pre": [],
+  "a_post": [],
+  "b_post": [
+   7
+  ],
+  "post": [
+   6,
+   8
+  ]
+ },
+ "path_text": "Noise Gate > Classic Distortion > Studio EQ > Volume Pedal > Panner (off) > { A: [Amp A: Blackface Dbl Nrm + 1x12 Celest 12-H] | B: [Amp B: Blackface 'Lux Nrm + 1x12 Blackface 'Lux] > V-Tron (off) } > Mixer > Seeker (off) > Ping Pong"
+}

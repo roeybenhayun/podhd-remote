@@ -1,0 +1,486 @@
+{
+ "setlist": 1,
+ "setlist_name": "FX Heavy",
+ "preset": 12,
+ "slot": "04A",
+ "name": "Swampy Delay",
+ "tempo_bpm": 140.04,
+ "inputs": {
+  "input1": {
+   "value": 7,
+   "label": "Guit+Aux+Varx"
+  },
+  "input2": {
+   "value": 0,
+   "label": "Same"
+  },
+  "guitar_in_z": {
+   "value": 7,
+   "label": "1M"
+  }
+ },
+ "mixer": {
+  "a": {
+   "level_db": 3.0,
+   "pan": -1.0
+  },
+  "b": {
+   "level_db": 3.0,
+   "pan": 1.0
+  }
+ },
+ "amps": [
+  {
+   "path": "A",
+   "slot": 0,
+   "model_id": 458797,
+   "empty": false,
+   "name": "Divide 9/15 Pre",
+   "enabled": true,
+   "params": [
+    {
+     "id": 1058013187,
+     "name": "DRIVE",
+     "raw": 0.863,
+     "display": "86%"
+    },
+    {
+     "id": 1058013184,
+     "name": "BASS",
+     "raw": 0.6574,
+     "display": "66%"
+    },
+    {
+     "id": 1058013185,
+     "name": "MID",
+     "raw": 0.4906,
+     "display": "49%"
+    },
+    {
+     "id": 1058013186,
+     "name": "TREBLE",
+     "raw": 0.3486,
+     "display": "35%"
+    },
+    {
+     "id": 1058013188,
+     "name": "PRESENCE",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013189,
+     "name": "CH VOL",
+     "raw": 1.0,
+     "display": "100%"
+    }
+   ],
+   "cab": {
+    "slot": 1,
+    "model_id": 17301503,
+    "name": "(none)",
+    "mic": {
+     "value": 6,
+     "label": "67 Condenser"
+    },
+    "er": 0.1,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 87,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 89,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 91,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 93,
+      "raw": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "path": "B",
+   "slot": 2,
+   "model_id": 524287,
+   "empty": true,
+   "name": "(none)",
+   "enabled": false,
+   "params": [],
+   "cab": {
+    "slot": 3,
+    "model_id": 17235976,
+    "name": "2x12 Silver Bell",
+    "mic": {
+     "value": 0,
+     "label": "57 On Axis"
+    },
+    "er": 0.4,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 88,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 90,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 92,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 94,
+      "raw": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "amp_position": "pre",
+ "fx": [
+  {
+   "fx": 1,
+   "slot": 4,
+   "model_id": 33685533,
+   "empty": false,
+   "name": "Lo Res Delay",
+   "category": "Delay",
+   "category_key": "delay",
+   "enabled": true,
+   "zone": "a_pre",
+   "order": 4,
+   "footswitch": "FS3",
+   "tempo_sync": 7,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "TIME",
+     "kind": "knob",
+     "raw": 0.3177,
+     "display": "649 ms"
+    },
+    {
+     "id": 1058013185,
+     "name": "FDBACK",
+     "kind": "knob",
+     "raw": 0.42,
+     "display": "42%"
+    },
+    {
+     "id": 1058013186,
+     "name": "TONE",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013187,
+     "name": "RESO",
+     "kind": "knob",
+     "raw": 0.53,
+     "display": "53%"
+    },
+    {
+     "id": 1058013188,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.6038,
+     "display": "60%"
+    }
+   ],
+   "tempo_sync_label": "1/4"
+  },
+  {
+   "fx": 2,
+   "slot": 5,
+   "model_id": 34013188,
+   "empty": false,
+   "name": "Volume Pedal",
+   "category": "Volume / Pan",
+   "category_key": "volume",
+   "enabled": true,
+   "zone": "pre",
+   "order": 1,
+   "footswitch": "EXP toe switch",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "VOLUME",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%",
+     "controller": "EXP-2",
+     "heel": 0.0,
+     "toe": 1.0
+    }
+   ]
+  },
+  {
+   "fx": 3,
+   "slot": 6,
+   "model_id": 33685533,
+   "empty": false,
+   "name": "Lo Res Delay",
+   "category": "Delay",
+   "category_key": "delay",
+   "enabled": true,
+   "zone": "b_pre",
+   "order": 6,
+   "footswitch": "FS3",
+   "tempo_sync": 5,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "TIME",
+     "kind": "knob",
+     "raw": 0.4268,
+     "display": "865 ms"
+    },
+    {
+     "id": 1058013185,
+     "name": "FDBACK",
+     "kind": "knob",
+     "raw": 0.42,
+     "display": "42%"
+    },
+    {
+     "id": 1058013186,
+     "name": "TONE",
+     "kind": "knob",
+     "raw": 0.42,
+     "display": "42%"
+    },
+    {
+     "id": 1058013187,
+     "name": "RESO",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013188,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.6038,
+     "display": "60%"
+    }
+   ],
+   "tempo_sync_label": "1/2 (3)"
+  },
+  {
+   "fx": 4,
+   "slot": 7,
+   "model_id": 33947664,
+   "empty": false,
+   "name": "Throaty",
+   "category": "Wah",
+   "category_key": "wah",
+   "enabled": false,
+   "zone": "pre",
+   "order": 2,
+   "footswitch": "EXP toe switch",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "POSITION",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%",
+     "controller": "EXP-1",
+     "heel": 0.0,
+     "toe": 1.0
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    }
+   ]
+  },
+  {
+   "fx": 5,
+   "slot": 8,
+   "model_id": 34471935,
+   "empty": true,
+   "name": "(empty)",
+   "category": null,
+   "category_key": null,
+   "enabled": false,
+   "zone": "pre",
+   "order": 0,
+   "footswitch": null,
+   "tempo_sync": 0,
+   "params": []
+  },
+  {
+   "fx": 6,
+   "slot": 9,
+   "model_id": 33882129,
+   "empty": false,
+   "name": "Facial Fuzz",
+   "category": "Distortion",
+   "category_key": "distortion",
+   "enabled": true,
+   "zone": "pre",
+   "order": 3,
+   "footswitch": "FS1",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "DRIVE",
+     "kind": "knob",
+     "raw": 0.9819,
+     "display": "98%"
+    },
+    {
+     "id": 1058013186,
+     "name": "BASS",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013187,
+     "name": "MID",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013188,
+     "name": "TREBLE",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013189,
+     "name": "OUTPUT",
+     "kind": "knob",
+     "raw": 0.2787,
+     "display": "28%"
+    }
+   ]
+  },
+  {
+   "fx": 7,
+   "slot": 10,
+   "model_id": 33554446,
+   "empty": false,
+   "name": "Tube Comp",
+   "category": "Dynamics",
+   "category_key": "dynamics",
+   "enabled": true,
+   "zone": "post",
+   "order": 5,
+   "footswitch": "FS4",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "THRESH",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013186,
+     "name": "LEVEL",
+     "kind": "knob",
+     "raw": 0.1,
+     "display": "10%"
+    }
+   ]
+  },
+  {
+   "fx": 8,
+   "slot": 11,
+   "model_id": 33751074,
+   "empty": false,
+   "name": "Phaser",
+   "category": "Modulation",
+   "category_key": "modulation",
+   "enabled": true,
+   "zone": "post",
+   "order": 7,
+   "footswitch": "FS2",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "SPEED",
+     "kind": "knob",
+     "raw": 0.1,
+     "display": "1.6 Hz"
+    },
+    {
+     "id": 1058013185,
+     "name": "DEPTH",
+     "kind": "knob",
+     "raw": 0.64,
+     "display": "64%"
+    },
+    {
+     "id": 1058013186,
+     "name": "FDBACK",
+     "kind": "knob",
+     "raw": 0.54,
+     "display": "54%"
+    },
+    {
+     "id": 1058013187,
+     "name": "STAGE",
+     "kind": "menu",
+     "raw": 0.0,
+     "display": "4"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.82,
+     "display": "82%"
+    }
+   ]
+  }
+ ],
+ "path": {
+  "pre": [
+   2,
+   4,
+   6
+  ],
+  "a_pre": [
+   1
+  ],
+  "b_pre": [
+   3
+  ],
+  "a_post": [],
+  "b_post": [],
+  "post": [
+   7,
+   8
+  ]
+ },
+ "path_text": "Volume Pedal > Throaty (off) > Facial Fuzz > [Amp A: Divide 9/15 Pre + (none)] > { A: Lo Res Delay | B: Lo Res Delay } > Mixer > Tube Comp > Phaser"
+}

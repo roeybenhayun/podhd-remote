@@ -1,0 +1,484 @@
+{
+ "setlist": 5,
+ "setlist_name": "LIKE SHOW",
+ "preset": 28,
+ "slot": "08A",
+ "name": "Little Lamb",
+ "tempo_bpm": 108.0,
+ "inputs": {
+  "input1": {
+   "value": 7,
+   "label": "Guit+Aux+Varx"
+  },
+  "input2": {
+   "value": 0,
+   "label": "Same"
+  },
+  "guitar_in_z": {
+   "value": 0,
+   "label": "Auto"
+  }
+ },
+ "mixer": {
+  "a": {
+   "level_db": 0.0,
+   "pan": 0.0
+  },
+  "b": {
+   "level_db": 0.0,
+   "pan": 0.0
+  }
+ },
+ "amps": [
+  {
+   "path": "A",
+   "slot": 0,
+   "model_id": 458840,
+   "empty": false,
+   "name": "Plexi Lead 100 Brt",
+   "enabled": true,
+   "params": [
+    {
+     "id": 1058013187,
+     "name": "DRIVE",
+     "raw": 0.6336,
+     "display": "63%"
+    },
+    {
+     "id": 1058013184,
+     "name": "BASS",
+     "raw": 0.3386,
+     "display": "34%"
+    },
+    {
+     "id": 1058013185,
+     "name": "MID",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013186,
+     "name": "TREBLE",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013188,
+     "name": "PRESENCE",
+     "raw": 0.57,
+     "display": "57%"
+    },
+    {
+     "id": 1058013189,
+     "name": "CH VOL",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013195,
+     "name": "MASTER",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013192,
+     "name": "SAG",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013191,
+     "name": "HUM",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013193,
+     "name": "BIAS",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013194,
+     "name": "BIAS X",
+     "raw": 0.5,
+     "display": "50%"
+    }
+   ],
+   "cab": {
+    "slot": 1,
+    "model_id": 17235983,
+    "name": "4x12 Brit T-75",
+    "mic": {
+     "value": 1,
+     "label": "57 Off Axis"
+    },
+    "er": 0.2,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 87,
+      "raw": 0.2708
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 89,
+      "raw": 0.0
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 91,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 93,
+      "raw": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "path": "B",
+   "slot": 2,
+   "model_id": 458757,
+   "empty": false,
+   "name": "Blackface Dbl Nrm",
+   "enabled": true,
+   "params": [
+    {
+     "id": 1058013187,
+     "name": "DRIVE",
+     "raw": 0.4,
+     "display": "40%"
+    },
+    {
+     "id": 1058013184,
+     "name": "BASS",
+     "raw": 0.3823,
+     "display": "38%"
+    },
+    {
+     "id": 1058013185,
+     "name": "MID",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013186,
+     "name": "TREBLE",
+     "raw": 0.4955,
+     "display": "50%"
+    },
+    {
+     "id": 1058013188,
+     "name": "PRESENCE",
+     "raw": 0.5293,
+     "display": "53%"
+    },
+    {
+     "id": 1058013189,
+     "name": "CH VOL",
+     "raw": 0.82,
+     "display": "82%"
+    },
+    {
+     "id": 1058013195,
+     "name": "MASTER",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013192,
+     "name": "SAG",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013191,
+     "name": "HUM",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013193,
+     "name": "BIAS",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013194,
+     "name": "BIAS X",
+     "raw": 0.5,
+     "display": "50%"
+    }
+   ],
+   "cab": {
+    "slot": 3,
+    "model_id": 17235974,
+    "name": "2x12 Blackface Dbl",
+    "mic": {
+     "value": 1,
+     "label": "57 Off Axis"
+    },
+    "er": 0.12,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 88,
+      "raw": 0.2292
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 90,
+      "raw": 0.0
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 92,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 94,
+      "raw": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "amp_position": "paths",
+ "fx": [
+  {
+   "fx": 1,
+   "slot": 4,
+   "model_id": 34013188,
+   "empty": false,
+   "name": "Volume Pedal",
+   "category": "Volume / Pan",
+   "category_key": "volume",
+   "enabled": true,
+   "zone": "pre",
+   "order": 2,
+   "footswitch": "EXP toe switch",
+   "tempo_sync": 10,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "VOLUME",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%",
+     "controller": "EXP-2",
+     "heel": 0.0,
+     "toe": 1.0
+    }
+   ],
+   "tempo_sync_label": "8th"
+  },
+  {
+   "fx": 2,
+   "slot": 5,
+   "model_id": 34471935,
+   "empty": true,
+   "name": "(empty)",
+   "category": null,
+   "category_key": null,
+   "enabled": false,
+   "zone": "pre",
+   "order": 3,
+   "footswitch": "EXP toe switch",
+   "tempo_sync": 0,
+   "params": []
+  },
+  {
+   "fx": 3,
+   "slot": 6,
+   "model_id": 34471935,
+   "empty": true,
+   "name": "(empty)",
+   "category": null,
+   "category_key": null,
+   "enabled": false,
+   "zone": "pre",
+   "order": 4,
+   "footswitch": "FS1",
+   "tempo_sync": 0,
+   "params": []
+  },
+  {
+   "fx": 4,
+   "slot": 7,
+   "model_id": 33751072,
+   "empty": false,
+   "name": "Opto Tremolo",
+   "category": "Modulation",
+   "category_key": "modulation",
+   "enabled": false,
+   "zone": "b_post",
+   "order": 0,
+   "footswitch": "FS2",
+   "tempo_sync": 13,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "SPEED",
+     "kind": "knob",
+     "raw": 0.477,
+     "display": "7.2 Hz"
+    },
+    {
+     "id": 1058013185,
+     "name": "DEPTH",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013186,
+     "name": "SHAPE",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013187,
+     "name": "VOLSNS",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    }
+   ],
+   "tempo_sync_label": "16"
+  },
+  {
+   "fx": 5,
+   "slot": 8,
+   "model_id": 33816604,
+   "empty": false,
+   "name": "'63 Spring",
+   "category": "Reverb",
+   "category_key": "reverb",
+   "enabled": true,
+   "zone": "b_post",
+   "order": 1,
+   "footswitch": "FS4",
+   "tempo_sync": 7,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "DECAY",
+     "kind": "knob",
+     "raw": 0.25,
+     "display": "25%"
+    },
+    {
+     "id": 1058013186,
+     "name": "PRE DELAY",
+     "kind": "knob",
+     "raw": 0.51,
+     "display": "102 ms"
+    },
+    {
+     "id": 1058013187,
+     "name": "TONE",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.51,
+     "display": "51%"
+    }
+   ],
+   "tempo_sync_label": "1/4"
+  },
+  {
+   "fx": 6,
+   "slot": 9,
+   "model_id": 33685536,
+   "empty": false,
+   "name": "Ping Pong",
+   "category": "Delay",
+   "category_key": "delay",
+   "enabled": true,
+   "zone": "post",
+   "order": 6,
+   "footswitch": "FS6",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "FDBACK",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013186,
+     "name": "OFFSET",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    }
+   ]
+  },
+  {
+   "fx": 7,
+   "slot": 10,
+   "model_id": 34471935,
+   "empty": true,
+   "name": "(empty)",
+   "category": null,
+   "category_key": null,
+   "enabled": false,
+   "zone": "post",
+   "order": 7,
+   "footswitch": "FS7",
+   "tempo_sync": 0,
+   "params": []
+  },
+  {
+   "fx": 8,
+   "slot": 11,
+   "model_id": 34471935,
+   "empty": true,
+   "name": "(empty)",
+   "category": null,
+   "category_key": null,
+   "enabled": false,
+   "zone": "post",
+   "order": 5,
+   "footswitch": "FS4",
+   "tempo_sync": 7,
+   "params": [],
+   "tempo_sync_label": "1/4"
+  }
+ ],
+ "path": {
+  "pre": [
+   1
+  ],
+  "a_pre": [],
+  "b_pre": [],
+  "a_post": [],
+  "b_post": [
+   4,
+   5
+  ],
+  "post": [
+   6
+  ]
+ },
+ "path_text": "Volume Pedal > { A: [Amp A: Plexi Lead 100 Brt + 4x12 Brit T-75] | B: [Amp B: Blackface Dbl Nrm + 2x12 Blackface Dbl] > Opto Tremolo (off) > '63 Spring } > Mixer > Ping Pong"
+}

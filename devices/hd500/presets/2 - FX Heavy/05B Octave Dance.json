@@ -1,0 +1,536 @@
+{
+ "setlist": 1,
+ "setlist_name": "FX Heavy",
+ "preset": 17,
+ "slot": "05B",
+ "name": "Octave Dance",
+ "tempo_bpm": 108.99,
+ "inputs": {
+  "input1": {
+   "value": 7,
+   "label": "Guit+Aux+Varx"
+  },
+  "input2": {
+   "value": 0,
+   "label": "Same"
+  },
+  "guitar_in_z": {
+   "value": 7,
+   "label": "1M"
+  }
+ },
+ "mixer": {
+  "a": {
+   "level_db": -16.0,
+   "pan": 0.0
+  },
+  "b": {
+   "level_db": -5.0,
+   "pan": 0.0
+  }
+ },
+ "amps": [
+  {
+   "path": "A",
+   "slot": 0,
+   "model_id": 458770,
+   "empty": false,
+   "name": "Divide 9/15",
+   "enabled": true,
+   "params": [
+    {
+     "id": 1058013187,
+     "name": "DRIVE",
+     "raw": 0.4826,
+     "display": "48%"
+    },
+    {
+     "id": 1058013184,
+     "name": "BASS",
+     "raw": 0.1907,
+     "display": "19%"
+    },
+    {
+     "id": 1058013185,
+     "name": "MID",
+     "raw": 0.7696,
+     "display": "77%"
+    },
+    {
+     "id": 1058013186,
+     "name": "TREBLE",
+     "raw": 0.5581,
+     "display": "56%"
+    },
+    {
+     "id": 1058013188,
+     "name": "PRESENCE",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013189,
+     "name": "CH VOL",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013195,
+     "name": "MASTER",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013192,
+     "name": "SAG",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013191,
+     "name": "HUM",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013193,
+     "name": "BIAS",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013194,
+     "name": "BIAS X",
+     "raw": 0.5,
+     "display": "50%"
+    }
+   ],
+   "cab": {
+    "slot": 1,
+    "model_id": 17235970,
+    "name": "1x12 Celest 12-H",
+    "mic": {
+     "value": 4,
+     "label": "4038 Ribbon"
+    },
+    "er": 0.1,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 87,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 89,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 91,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 93,
+      "raw": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "path": "B",
+   "slot": 2,
+   "model_id": 524287,
+   "empty": true,
+   "name": "(none)",
+   "enabled": false,
+   "params": [],
+   "cab": {
+    "slot": 3,
+    "model_id": 17235974,
+    "name": "2x12 Blackface Dbl",
+    "mic": {
+     "value": 0,
+     "label": "57 On Axis"
+    },
+    "er": 0.05,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 88,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 90,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 92,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 94,
+      "raw": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "amp_position": "post",
+ "fx": [
+  {
+   "fx": 1,
+   "slot": 4,
+   "model_id": 33685521,
+   "empty": false,
+   "name": "Digital Delay",
+   "category": "Delay",
+   "category_key": "delay",
+   "enabled": true,
+   "zone": "a_pre",
+   "order": 6,
+   "footswitch": "FS4",
+   "tempo_sync": 9,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "TIME",
+     "kind": "knob",
+     "raw": 0.2354,
+     "display": "486 ms"
+    },
+    {
+     "id": 1058013185,
+     "name": "FDBACK",
+     "kind": "knob",
+     "raw": 0.6485,
+     "display": "65%"
+    },
+    {
+     "id": 1058013186,
+     "name": "BASS",
+     "kind": "knob",
+     "raw": 0.469,
+     "display": "47%"
+    },
+    {
+     "id": 1058013187,
+     "name": "TREBLE",
+     "kind": "knob",
+     "raw": 0.73,
+     "display": "73%"
+    },
+    {
+     "id": 1058013188,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.53,
+     "display": "53%"
+    }
+   ],
+   "tempo_sync_label": "8th (dot)"
+  },
+  {
+   "fx": 2,
+   "slot": 5,
+   "model_id": 34144258,
+   "empty": false,
+   "name": "Pitch Glide",
+   "category": "Pitch",
+   "category_key": "pitch",
+   "enabled": true,
+   "zone": "a_pre",
+   "order": 1,
+   "footswitch": "FS1",
+   "tempo_sync": 13,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "PITCH",
+     "kind": "knob",
+     "raw": 0.75,
+     "display": "12 st"
+    },
+    {
+     "id": 1057030145,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    }
+   ],
+   "tempo_sync_label": "16"
+  },
+  {
+   "fx": 3,
+   "slot": 6,
+   "model_id": 34013188,
+   "empty": false,
+   "name": "Volume Pedal",
+   "category": "Volume / Pan",
+   "category_key": "volume",
+   "enabled": true,
+   "zone": "a_pre",
+   "order": 0,
+   "footswitch": "EXP toe switch",
+   "tempo_sync": 4,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "VOLUME",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%",
+     "controller": "EXP-2",
+     "heel": 0.0,
+     "toe": 1.0
+    }
+   ],
+   "tempo_sync_label": "1/2"
+  },
+  {
+   "fx": 4,
+   "slot": 7,
+   "model_id": 33685525,
+   "empty": false,
+   "name": "Analog Dly w/Mod",
+   "category": "Delay",
+   "category_key": "delay",
+   "enabled": true,
+   "zone": "b_pre",
+   "order": 3,
+   "footswitch": "FS2",
+   "tempo_sync": 9,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "TIME",
+     "kind": "knob",
+     "raw": 0.2354,
+     "display": "486 ms"
+    },
+    {
+     "id": 1058013185,
+     "name": "FDBACK",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013186,
+     "name": "MODSPD",
+     "kind": "knob",
+     "raw": 0.91,
+     "display": "91%"
+    },
+    {
+     "id": 1058013187,
+     "name": "DEPTH",
+     "kind": "knob",
+     "raw": 0.12,
+     "display": "12%"
+    },
+    {
+     "id": 1058013188,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    }
+   ],
+   "tempo_sync_label": "8th (dot)"
+  },
+  {
+   "fx": 5,
+   "slot": 8,
+   "model_id": 33554446,
+   "empty": false,
+   "name": "Tube Comp",
+   "category": "Dynamics",
+   "category_key": "dynamics",
+   "enabled": true,
+   "zone": "post",
+   "order": 7,
+   "footswitch": "FS1",
+   "tempo_sync": 10,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "THRESH",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013186,
+     "name": "LEVEL",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    }
+   ],
+   "tempo_sync_label": "8th"
+  },
+  {
+   "fx": 6,
+   "slot": 9,
+   "model_id": 33685521,
+   "empty": false,
+   "name": "Digital Delay",
+   "category": "Delay",
+   "category_key": "delay",
+   "enabled": true,
+   "zone": "b_pre",
+   "order": 2,
+   "footswitch": "FS2",
+   "tempo_sync": 10,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "TIME",
+     "kind": "knob",
+     "raw": 0.1535,
+     "display": "324 ms"
+    },
+    {
+     "id": 1058013185,
+     "name": "FDBACK",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013186,
+     "name": "BASS",
+     "kind": "knob",
+     "raw": 0.469,
+     "display": "47%"
+    },
+    {
+     "id": 1058013187,
+     "name": "TREBLE",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013188,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.55,
+     "display": "55%"
+    }
+   ],
+   "tempo_sync_label": "8th"
+  },
+  {
+   "fx": 7,
+   "slot": 10,
+   "model_id": 33947661,
+   "empty": false,
+   "name": "Weeper",
+   "category": "Wah",
+   "category_key": "wah",
+   "enabled": false,
+   "zone": "a_pre",
+   "order": 5,
+   "footswitch": "EXP toe switch",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "POSITION",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%",
+     "controller": "EXP-1",
+     "heel": 0.0,
+     "toe": 1.0
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.31,
+     "display": "31%"
+    }
+   ]
+  },
+  {
+   "fx": 8,
+   "slot": 11,
+   "model_id": 33685522,
+   "empty": false,
+   "name": "Digital Dly w/Mod",
+   "category": "Delay",
+   "category_key": "delay",
+   "enabled": true,
+   "zone": "a_pre",
+   "order": 4,
+   "footswitch": "FS3",
+   "tempo_sync": 10,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "TIME",
+     "kind": "knob",
+     "raw": 0.1535,
+     "display": "324 ms"
+    },
+    {
+     "id": 1058013185,
+     "name": "FDBACK",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013186,
+     "name": "MODSPD",
+     "kind": "knob",
+     "raw": 0.93,
+     "display": "93%"
+    },
+    {
+     "id": 1058013187,
+     "name": "DEPTH",
+     "kind": "knob",
+     "raw": 0.22,
+     "display": "22%"
+    },
+    {
+     "id": 1058013188,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    }
+   ],
+   "tempo_sync_label": "8th"
+  }
+ ],
+ "path": {
+  "pre": [],
+  "a_pre": [
+   3,
+   2,
+   8,
+   7,
+   1
+  ],
+  "b_pre": [
+   6,
+   4
+  ],
+  "a_post": [],
+  "b_post": [],
+  "post": [
+   5
+  ]
+ },
+ "path_text": "{ A: Volume Pedal > Pitch Glide > Digital Dly w/Mod > Weeper (off) > Digital Delay | B: Digital Delay > Analog Dly w/Mod } > Mixer > [Amp A: Divide 9/15 + 1x12 Celest 12-H] > Tube Comp"
+}

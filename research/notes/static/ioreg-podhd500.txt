@@ -1,0 +1,557 @@
++-o POD HD500@14440000  <class IOUSBHostDevice, id 0x10000836e, registered, matched, active, busy 0 (3804 ms), retain 50>
+  | {
+  |   "bDeviceClass" = 255
+  |   "bDeviceSubClass" = 255
+  |   "iSerialNumber" = 0
+  |   "Built-In" = No
+  |   "ClassicMustNotSeize" = Yes
+  |   "IOServiceDEXTEntitlements" = (("com.apple.developer.driverkit.transport.usb"))
+  |   "iProduct" = 2
+  |   "USB Vendor Name" = "Line 6"
+  |   "USBSpeed" = 3
+  |   "IOPowerManagement" = {"PowerOverrideOn"=Yes,"CapabilityFlags"=32768,"MaxPowerState"=2,"DevicePowerState"=2,"DriverPowerState"=0,"ChildrenPowerState"=2,"CurrentPowerState"=2}
+  |   "bNumConfigurations" = 1
+  |   "kUSBProductString" = "POD HD500"
+  |   "IOServiceLegacyMatchingRegistryID" = 4295000944
+  |   "kUSBVendorString" = "Line 6"
+  |   "USB Product Name" = "POD HD500"
+  |   "iManufacturer" = 1
+  |   "idVendor" = 3649
+  |   "Device Speed" = 2
+  |   "kUSBCurrentConfiguration" = 1
+  |   "idProduct" = 16717
+  |   "bcdDevice" = 0
+  |   "UsbDeviceSignature" = <410e4d410000ffffffffffff>
+  |   "sessionID" = 2847568731127
+  |   "USB Address" = 4
+  |   "non-removable" = "no"
+  |   "IOCFPlugInTypes" = {"9dc7b780-9ec0-11d4-a54f-000a27052861"="IOUSBHostFamily.kext/Contents/PlugIns/IOUSBLib.bundle"}
+  |   "IOClassNameOverride" = "IOUSBDevice"
+  |   "USBPortType" = 0
+  |   "bDeviceProtocol" = 255
+  |   "locationID" = 340000768
+  |   "kUSBAddress" = 4
+  |   "bcdUSB" = 512
+  |   "IOGeneralInterest" = "IOCommand is not serializable"
+  |   "bMaxPacketSize0" = 64
+  |   "kUSBRemoteWakeOverride" = No
+  | }
+  | 
+  +-o AppleUSBHostLegacyClient  <class AppleUSBHostLegacyClient, id 0x100008371, !registered, !matched, active, busy 0, retain 10>
+  |   {
+  |     "kUSBHostDeviceForceSuspend" = No
+  |     "IOPowerManagement" = {"DevicePowerState"=0,"CurrentPowerState"=2,"CapabilityFlags"=32768,"MaxPowerState"=2,"DriverPowerState"=2}
+  |   }
+  |   
+  +-o Audio@0  <class IOUSBHostInterface, id 0x100008376, registered, matched, active, busy 0 (3794 ms), retain 10>
+  |   {
+  |     "USBSpeed" = 3
+  |     "iInterface" = 3
+  |     "IOServiceLegacyMatchingRegistryID" = 4295000952
+  |     "bInterfaceProtocol" = 255
+  |     "bAlternateSetting" = 1
+  |     "idProduct" = 16717
+  |     "bcdDevice" = 0
+  |     "USB Interface Name" = "Audio"
+  |     "USB Product Name" = "POD HD500"
+  |     "locationID" = 340000768
+  |     "bInterfaceClass" = 255
+  |     "bInterfaceSubClass" = 255
+  |     "IOCFPlugInTypes" = {"2d9786c6-9ef3-11d4-ad51-000a27052861"="IOUSBHostFamily.kext/Contents/PlugIns/IOUSBLib.bundle"}
+  |     "UsbExclusiveOwner" = "Audio"
+  |     "USBPortType" = 0
+  |     "kUSBString" = "Audio"
+  |     "bInterfaceNumber" = 0
+  |     "bConfigurationValue" = 1
+  |     "USB Vendor Name" = "Line 6"
+  |     "idVendor" = 3649
+  |     "IOServiceDEXTEntitlements" = (("com.apple.developer.driverkit.transport.usb"))
+  |     "bNumEndpoints" = 2
+  |     "IOGeneralInterest" = "IOCommand is not serializable"
+  |     "IOClassNameOverride" = "IOUSBInterface"
+  |   }
+  |   
+  +-o User@1  <class IOUSBHostInterface, id 0x100008377, registered, matched, active, busy 0 (6 ms), retain 13>
+  | | {
+  | |   "USBSpeed" = 3
+  | |   "iInterface" = 4
+  | |   "IOServiceLegacyMatchingRegistryID" = 4295001023
+  | |   "bInterfaceProtocol" = 255
+  | |   "bAlternateSetting" = 0
+  | |   "idProduct" = 16717
+  | |   "bcdDevice" = 0
+  | |   "USB Interface Name" = "User"
+  | |   "USB Product Name" = "POD HD500"
+  | |   "locationID" = 340000768
+  | |   "bInterfaceClass" = 255
+  | |   "bInterfaceSubClass" = 255
+  | |   "IOCFPlugInTypes" = {"2d9786c6-9ef3-11d4-ad51-000a27052861"="IOUSBHostFamily.kext/Contents/PlugIns/IOUSBLib.bundle"}
+  | |   "UsbExclusiveOwner" = "User"
+  | |   "USBPortType" = 0
+  | |   "kUSBString" = "User"
+  | |   "bInterfaceNumber" = 1
+  | |   "bConfigurationValue" = 1
+  | |   "USB Vendor Name" = "Line 6"
+  | |   "idVendor" = 3649
+  | |   "IOServiceDEXTEntitlements" = (("com.apple.developer.driverkit.transport.usb"))
+  | |   "bNumEndpoints" = 2
+  | |   "IOGeneralInterest" = "IOCommand is not serializable"
+  | |   "IOClassNameOverride" = "IOUSBInterface"
+  | | }
+  | | 
+  | +-o POD HD500 Edit  <class AppleUSBHostInterfaceUserClient, id 0x1000083c3, !registered, !matched, active, busy 0, retain 6>
+  |     {
+  |       "UsbUserClientBufferStatistics" = {"IOMemoryDescriptor"=0,"IOBufferMemoryDescriptor"=0,"IOSubMemoryDescriptor"=0}
+  |       "IOUserClientCreator" = "pid 5567, POD HD500 Edit"
+  |       "UsbUserClientBufferAllocations" = {"Bytes"=0,"Descriptors"=0}
+  |       "IOUserClientDefaultLocking" = Yes
+  |     }
+  |     
+  +-o Garmin Express Service  <class AppleUSBHostDeviceUserClient, id 0x1000083c2, !registered, !matched, active, busy 0, retain 6>
+  |   {
+  |     "IOUserClientCreator" = "pid 957, Garmin Express S"
+  |     "IOUserClientDefaultLocking" = Yes
+  |   }
+  |   
+  +-o Google Chrome  <class AppleUSBHostDeviceUserClient, id 0x1000083c9, !registered, !matched, active, busy 0, retain 7>
+      {
+        "IOUserClientCreator" = "pid 517, Google Chrome"
+        "IOUserClientDefaultLocking" = Yes
+      }
+      
+
++-o POD HD500@14440000  <class AppleUSBDevice, id 0x100008370, registered, matched, active, busy 0 (3798 ms), retain 21>
+  | {
+  |   "sessionID" = 2847568731127
+  |   "idProduct" = 16717
+  |   "iManufacturer" = 1
+  |   "bDeviceClass" = 255
+  |   "bMaxPacketSize0" = 64
+  |   "bcdDevice" = 0
+  |   "iProduct" = 2
+  |   "iSerialNumber" = 0
+  |   "bNumConfigurations" = 1
+  |   "Bus Power Available" = 250
+  |   "USB Address" = 4
+  |   "Built-In" = No
+  |   "locationID" = 340000768
+  |   "bDeviceSubClass" = 255
+  |   "bcdUSB" = 512
+  |   "USB Product Name" = "POD HD500"
+  |   "PortNum" = 4
+  |   "non-removable" = "no"
+  |   "AppleUSBAlternateServiceRegistryID" = 4295000942
+  |   "bDeviceProtocol" = 255
+  |   "IOCFPlugInTypes" = {"9dc7b780-9ec0-11d4-a54f-000a27052861"="IOUSBHostFamily.kext/Contents/PlugIns/IOUSBLib.bundle"}
+  |   "IOPowerManagement" = {"ChildrenPowerState"=4,"DevicePowerState"=0,"CurrentPowerState"=4,"CapabilityFlags"=32768,"MaxPowerState"=4,"DriverPowerState"=4}
+  |   "kUSBCurrentConfiguration" = 1
+  |   "Device Speed" = 2
+  |   "USB Vendor Name" = "Line 6"
+  |   "idVendor" = 3649
+  |   "ClassicMustNotSeize" = Yes
+  |   "IOGeneralInterest" = "IOCommand is not serializable"
+  |   "kUSBProductString" = "POD HD500"
+  |   "kUSBVendorString" = "Line 6"
+  |   "IOClassNameOverride" = "IOUSBDevice"
+  | }
+  | 
+  +-o AppleUSBComposite  <class AppleUSBComposite, id 0x100008375, !registered, !matched, active, busy 0, retain 4>
+  |   {
+  |     "IOProbeScore" = 90000
+  |     "CFBundleIdentifier" = "com.apple.driver.AppleUSBComposite"
+  |     "IOProviderClass" = "IOUSBDevice"
+  |     "IOClass" = "AppleUSBComposite"
+  |     "IOPersonalityPublisher" = "com.line6.driver.xtaudio"
+  |     "CFBundleIdentifierKernel" = "com.apple.driver.AppleUSBComposite"
+  |     "idProduct" = 16717
+  |     "IOMatchedAtBoot" = Yes
+  |     "IOMatchCategory" = "IODefaultMatchCategory"
+  |     "idVendor" = 3649
+  |   }
+  |   
+  +-o Audio@0  <class AppleUSBInterface, id 0x100008378, registered, matched, active, busy 0 (3790 ms), retain 9>
+  | | {
+  | |   "IOCFPlugInTypes" = {"2d9786c6-9ef3-11d4-ad51-000a27052861"="IOUSBHostFamily.kext/Contents/PlugIns/IOUSBLib.bundle"}
+  | |   "bcdDevice" = 0
+  | |   "idProduct" = 16717
+  | |   "bInterfaceSubClass" = 255
+  | |   "bConfigurationValue" = 1
+  | |   "locationID" = 340000768
+  | |   "USB Interface Name" = "Audio"
+  | |   "AppleUSBAlternateServiceRegistryID" = 4295000950
+  | |   "IOClassNameOverride" = "IOUSBInterface"
+  | |   "bInterfaceProtocol" = 255
+  | |   "iInterface" = 3
+  | |   "bAlternateSetting" = 1
+  | |   "idVendor" = 3649
+  | |   "bInterfaceNumber" = 0
+  | |   "bInterfaceClass" = 255
+  | |   "bNumEndpoints" = 2
+  | | }
+  | | 
+  | +-o com_line6_audio  <class com_line6_audio, id 0x100008379, registered, matched, active, busy 0 (3 ms), retain 12>
+  |   | {
+  |   |   "IOClass" = "com_line6_audio"
+  |   |   "IOAudioDeviceShortName" = "POD HD500"
+  |   |   "IOAudioDeviceModelID" = "com_line6_audio:POD HD500"
+  |   |   "IOAudioDeviceManufacturerName" = "Line 6"
+  |   |   "IOPersonalityPublisher" = "com.line6.driver.xtaudio"
+  |   |   "idProduct" = 16717
+  |   |   "IOPowerManagement" = {"CurrentPowerState"=1,"CapabilityFlags"=32768,"MaxPowerState"=1,"DriverPowerState"=1}
+  |   |   "IOProviderClass" = "IOUSBInterface"
+  |   |   "IOAudioDeviceTransportType" = 1970496032
+  |   |   "IOProbeScore" = 90000
+  |   |   "IOUserClientClass" = "com_line6_KIOUserClient"
+  |   |   "CFBundleIdentifierKernel" = "com.line6.driver.xtaudio"
+  |   |   "UniqueID" = "Line 6 POD HD500: 01948892"
+  |   |   "bConfigurationValue" = 1
+  |   |   "bInterfaceNumber" = 0
+  |   |   "CFBundleIdentifier" = "com.line6.driver.xtaudio"
+  |   |   "IOMatchCategory" = "IODefaultMatchCategory"
+  |   |   "idVendor" = 3649
+  |   |   "IOGeneralInterest" = "IOCommand is not serializable"
+  |   |   "IOAudioDeviceCanBeDefaults" = 7
+  |   |   "ShowESN" = No
+  |   |   "IOAudioDeviceName" = "POD HD500"
+  |   | }
+  |   | 
+  |   +-o com_line6_driver_kl6drvmsg  <class com_line6_driver_kl6drvmsg, id 0x10000837a, registered, matched, active, busy 0 (0 ms), retain 15>
+  |   | | {
+  |   | |   "ModelName" = "unknown"
+  |   | |   "Manufacturer" = "Line 6"
+  |   | |   "IOGeneralInterest" = "IOCommand is not serializable"
+  |   | |   "idProduct" = 16717
+  |   | |   "IOUserClientClass" = "com_line6_driver_kl6drvmsg_UserClient"
+  |   | |   "idVendor" = 3649
+  |   | |   "UniqueID" = "unknown"
+  |   | | }
+  |   | | 
+  |   | +-o com_line6_driver_kl6drvmsg_UserClient  <class com_line6_driver_kl6drvmsg_UserClient, id 0x10000837b, !registered, !matched, active, busy 0, retain 6>
+  |   | |   {
+  |   | |     "IOUserClientCreator" = "pid 329, L6KSettingMgr"
+  |   | |     "IOUserClientDefaultLocking" = Yes
+  |   | |   }
+  |   | |   
+  |   | +-o com_line6_driver_kl6drvmsg_UserClient  <class com_line6_driver_kl6drvmsg_UserClient, id 0x1000083c4, !registered, !matched, active, busy 0, retain 6>
+  |   |     {
+  |   |       "IOUserClientCreator" = "pid 5567, POD HD500 Edit"
+  |   |       "IOUserClientDefaultLocking" = Yes
+  |   |     }
+  |   |     
+  |   +-o com_line6_driver_sharedxt  <class com_line6_driver_sharedxt, id 0x10000838f, registered, matched, active, busy 0 (0 ms), retain 8>
+  |   | | {
+  |   | |   "idVendor" = 3649
+  |   | |   "IOUserClientClass" = "com_line6_driver_sharedxt_UserClient"
+  |   | |   "UniqueID" = "Line 6 POD HD500: 01948892"
+  |   | |   "idProduct" = 16717
+  |   | | }
+  |   | | 
+  |   | +-o com_line6_driver_sharedxt_UserClient  <class com_line6_driver_sharedxt_UserClient, id 0x1000083cf, !registered, !matched, active, busy 0, retain 6>
+  |   |     {
+  |   |       "IOUserClientCreator" = "pid 5567, POD HD500 Edit"
+  |   |       "IOUserClientDefaultLocking" = Yes
+  |   |     }
+  |   |     
+  |   +-o com_line6_driver_kev  <class com_line6_driver_kev, id 0x100008390, !registered, !matched, active, busy 0, retain 8>
+  |   |   {
+  |   |     "Manufacturer" = "Line 6"
+  |   |     "UniqueID" = "Line 6 POD HD500: 01948892"
+  |   |     "idVendor" = 3649
+  |   |     "IOUserClientClass" = "com_line6_driver_kev_UserClient"
+  |   |     "ModelName" = "POD HD500"
+  |   |     "idProduct" = 16717
+  |   |   }
+  |   |   
+  |   +-o com_line6_driver_meter  <class com_line6_driver_meter, id 0x100008391, !registered, !matched, active, busy 0, retain 6>
+  |   |   {
+  |   |     "Manufacturer" = "Line 6"
+  |   |     "idVendor" = 3649
+  |   |     "IOUserClientClass" = "com_line6_driver_meter_UserClient"
+  |   |     "UniqueID" = "Line 6 POD HD500: 01948892"
+  |   |     "ModelName" = "POD HD500"
+  |   |     "idProduct" = 16717
+  |   |   }
+  |   |   
+  |   +-o com_line6_driver_kl6cf  <class com_line6_driver_kl6cf, id 0x100008392, !registered, !matched, active, busy 0, retain 6>
+  |   |   {
+  |   |     "Manufacturer" = "Line 6"
+  |   |     "UniqueID" = "Line 6 POD HD500: 01948892"
+  |   |     "idVendor" = 3649
+  |   |     "IOUserClientClass" = "com_line6_driver_kcf_UserClient"
+  |   |     "ModelName" = "POD HD500"
+  |   |     "idProduct" = 16717
+  |   |   }
+  |   |   
+  |   +-o com_line6_driver_audioengine  <class com_line6_driver_audioengine, id 0x100008393, registered, matched, active, busy 0 (1 ms), retain 26>
+  |     | {
+  |     |   "IOAudioEngineInputSampleOffset" = 44
+  |     |   "IOGeneralInterest" = "IOCommand is not serializable"
+  |     |   "IOAudioEngineState" = 0
+  |     |   "IOAudioEngineInputSampleLatency" = 161
+  |     |   "IOAudioEngineDescription" = "POD HD500"
+  |     |   "IOAudioEngineNumSampleFramesPerBuffer" = 13230
+  |     |   "IOAudioEngineGlobalUniqueID" = "Line 6 POD HD500: 01948892"
+  |     |   "IOAudioEngineClockDomain" = 1058027520
+  |     |   "IOAudioSampleRate" = {"IOAudioSampleRateWholeNumber"=44100,"IOAudioSampleRateFraction"=0}
+  |     |   "IOAudioEngineSampleOffset" = 44
+  |     |   "IOAudioEngineFlavor" = 1
+  |     |   "IOAudioEngineOutputSampleLatency" = 161
+  |     | }
+  |     | 
+  |     +-o com_line6_driver_isoenginepodx3  <class com_line6_driver_isoenginepodx3, id 0x100008394, registered, matched, active, busy 0 (0 ms), retain 9>
+  |     | | {
+  |     | |   "idVendor" = 3649
+  |     | |   "UniqueID" = "Line 6 POD HD500: 01948892"
+  |     | |   "IOUserClientClass" = "com_line6_driver_L6IsoEngineUserClient"
+  |     | |   "idProduct" = 16717
+  |     | | }
+  |     | | 
+  |     | +-o com_line6_driver_gpaudio_stub  <class com_line6_driver_gpaudio_stub, id 0x100008395, !registered, !matched, active, busy 0, retain 5>
+  |     | |   {
+  |     | |     "Manufacturer" = "Line 6"
+  |     | |     "UniqueID" = "Line 6 POD HD500: 01948892"
+  |     | |     "idVendor" = 3649
+  |     | |     "IOUserClientClass" = "com_line6_driver_gpaudio_UserClient"
+  |     | |     "ModelName" = "POD HD500"
+  |     | |     "idProduct" = 16717
+  |     | |   }
+  |     | |   
+  |     | +-o com_line6_driver_ktpconfig  <class com_line6_driver_ktpconfig, id 0x100008396, !registered, !matched, active, busy 0, retain 5>
+  |     |     {
+  |     |       "Manufacturer" = "Line 6"
+  |     |       "UniqueID" = "Line 6 POD HD500: 01948892"
+  |     |       "idVendor" = 3649
+  |     |       "IOUserClientClass" = "com_line6_driver_ktpconfig_UserClient"
+  |     |       "ModelName" = "POD HD500"
+  |     |       "idProduct" = 16717
+  |     |     }
+  |     |     
+  |     +-o IOAudioStream  <class IOAudioStream, id 0x100008397, registered, matched, active, busy 0 (0 ms), retain 8>
+  |     |   {
+  |     |     "IOAudioStreamAvailableFormats" = ({"IOAudioStreamMinimumSampleRate"={"IOAudioSampleRateWholeNumber"=44100,"IOAudioSampleRateFraction"=0},"IOAudioStreamSampleFormat"=1819304813,"IOAudioStreamIsMixable"=1,"IOAudioStreamNumChannels"=2,"IOAudioStreamNumericRepresentation"=1936289396,"IOAudioStreamBitWidth"=24,"IOAudioStreamDriverTag"=0,"IOAudioStreamAlignment"=1,"IOAudioStreamBitDepth"=24,"IOAudioStreamMaximumSampleRate"={"IOAudioSampleRateWholeNumber"=44100,"IOAudioSampleRateFraction"=0},"IOAudioStreamByteOrder"=1},{"IOAudioStreamMinimumSampleRate"={"IOAudioSampleRateWholeNumber"=48000,"IOAudioSampleRateFraction"=0},"IOAudioStreamSampleFormat"=1819304813,"IOAudioStreamIsMixable"=1,"IOAudioStreamNumChannels"=2,"IOAudioStreamNumericRepresentation"=1936289396,"IOAudioStreamBitWidth"=24,"IOAudioStreamDriverTag"=0,"IOAudioStreamAlignment"=1,"IOAudioStreamBitDepth"=24,"IOAudioStreamMaximumSampleRate"={"IOAudioSampleRateWholeNumber"=48000,"IOAudioSampleRateFraction"=0},"IOAudioStreamByteOrder"=1},{"IOAudioStreamMinimumSampleRate"={"IOAudioSampleRateWholeNumber"=88200,"IOAudioSampleRateFraction"=0},"IOAudioStreamSampleFormat"=1819304813,"IOAudioStreamIsMixable"=1,"IOAudioStreamNumChannels"=2,"IOAudioStreamNumericRepresentation"=1936289396,"IOAudioStreamBitWidth"=24,"IOAudioStreamDriverTag"=0,"IOAudioStreamAlignment"=1,"IOAudioStreamBitDepth"=24,"IOAudioStreamMaximumSampleRate"={"IOAudioSampleRateWholeNumber"=88200,"IOAudioSampleRateFraction"=0},"IOAudioStreamByteOrder"=1},{"IOAudioStreamMinimumSampleRate"={"IOAudioSampleRateWholeNumber"=96000,"IOAudioSampleRateFraction"=0},"IOAudioStreamSampleFormat"=1819304813,"IOAudioStreamIsMixable"=1,"IOAudioStreamNumChannels"=2,"IOAudioStreamNumericRepresentation"=1936289396,"IOAudioStreamBitWidth"=24,"IOAudioStreamDriverTag"=0,"IOAudioStreamAlignment"=1,"IOAudioStreamBitDepth"=24,"IOAudioStreamMaximumSampleRate"={"IOAudioSampleRateWholeNumber"=96000,"IOAudioSampleRateFraction"=0},"IOAudioStreamByteOrder"=1})
+  |     |     "IOAudioStreamDirection" = 0
+  |     |     "IOAudioStreamID" = 0
+  |     |     "IOAudioStreamStartingChannelID" = 1
+  |     |     "IOAudioStreamFormat" = {"IOAudioStreamSampleFormat"=1819304813,"IOAudioStreamIsMixable"=1,"IOAudioStreamNumChannels"=2,"IOAudioStreamNumericRepresentation"=1936289396,"IOAudioStreamBitWidth"=24,"IOAudioStreamDriverTag"=0,"IOAudioStreamAlignment"=1,"IOAudioStreamBitDepth"=24,"IOAudioStreamByteOrder"=1}
+  |     |     "IOAudioStreamDescription" = "Output 1-2"
+  |     |     "IOAudioStreamAvailable" = 1
+  |     |     "IOAudioStreamNumClients" = 0
+  |     |     "IOAudioStreamStartingChannelNumber" = 1
+  |     |   }
+  |     |   
+  |     +-o IOAudioStream  <class IOAudioStream, id 0x100008398, registered, matched, active, busy 0 (0 ms), retain 8>
+  |     |   {
+  |     |     "IOAudioStreamAvailableFormats" = ({"IOAudioStreamMinimumSampleRate"={"IOAudioSampleRateWholeNumber"=44100,"IOAudioSampleRateFraction"=0},"IOAudioStreamSampleFormat"=1819304813,"IOAudioStreamIsMixable"=1,"IOAudioStreamNumChannels"=2,"IOAudioStreamNumericRepresentation"=1936289396,"IOAudioStreamBitWidth"=24,"IOAudioStreamDriverTag"=0,"IOAudioStreamAlignment"=1,"IOAudioStreamBitDepth"=24,"IOAudioStreamMaximumSampleRate"={"IOAudioSampleRateWholeNumber"=44100,"IOAudioSampleRateFraction"=0},"IOAudioStreamByteOrder"=1},{"IOAudioStreamMinimumSampleRate"={"IOAudioSampleRateWholeNumber"=48000,"IOAudioSampleRateFraction"=0},"IOAudioStreamSampleFormat"=1819304813,"IOAudioStreamIsMixable"=1,"IOAudioStreamNumChannels"=2,"IOAudioStreamNumericRepresentation"=1936289396,"IOAudioStreamBitWidth"=24,"IOAudioStreamDriverTag"=0,"IOAudioStreamAlignment"=1,"IOAudioStreamBitDepth"=24,"IOAudioStreamMaximumSampleRate"={"IOAudioSampleRateWholeNumber"=48000,"IOAudioSampleRateFraction"=0},"IOAudioStreamByteOrder"=1},{"IOAudioStreamMinimumSampleRate"={"IOAudioSampleRateWholeNumber"=88200,"IOAudioSampleRateFraction"=0},"IOAudioStreamSampleFormat"=1819304813,"IOAudioStreamIsMixable"=1,"IOAudioStreamNumChannels"=2,"IOAudioStreamNumericRepresentation"=1936289396,"IOAudioStreamBitWidth"=24,"IOAudioStreamDriverTag"=0,"IOAudioStreamAlignment"=1,"IOAudioStreamBitDepth"=24,"IOAudioStreamMaximumSampleRate"={"IOAudioSampleRateWholeNumber"=88200,"IOAudioSampleRateFraction"=0},"IOAudioStreamByteOrder"=1},{"IOAudioStreamMinimumSampleRate"={"IOAudioSampleRateWholeNumber"=96000,"IOAudioSampleRateFraction"=0},"IOAudioStreamSampleFormat"=1819304813,"IOAudioStreamIsMixable"=1,"IOAudioStreamNumChannels"=2,"IOAudioStreamNumericRepresentation"=1936289396,"IOAudioStreamBitWidth"=24,"IOAudioStreamDriverTag"=0,"IOAudioStreamAlignment"=1,"IOAudioStreamBitDepth"=24,"IOAudioStreamMaximumSampleRate"={"IOAudioSampleRateWholeNumber"=96000,"IOAudioSampleRateFraction"=0},"IOAudioStreamByteOrder"=1})
+  |     |     "IOAudioStreamDirection" = 1
+  |     |     "IOAudioStreamID" = 1
+  |     |     "IOAudioStreamStartingChannelID" = 1
+  |     |     "IOAudioStreamFormat" = {"IOAudioStreamSampleFormat"=1819304813,"IOAudioStreamIsMixable"=1,"IOAudioStreamNumChannels"=2,"IOAudioStreamNumericRepresentation"=1936289396,"IOAudioStreamBitWidth"=24,"IOAudioStreamDriverTag"=0,"IOAudioStreamAlignment"=1,"IOAudioStreamBitDepth"=24,"IOAudioStreamByteOrder"=1}
+  |     |     "IOAudioStreamDescription" = "Record Send 1-2"
+  |     |     "IOAudioStreamAvailable" = 1
+  |     |     "IOAudioStreamNumClients" = 0
+  |     |     "IOAudioStreamStartingChannelNumber" = 1
+  |     |   }
+  |     |   
+  |     +-o IOAudioToggleControl  <class IOAudioToggleControl, id 0x100008399, !registered, !matched, active, busy 0, retain 8>
+  |     | | {
+  |     | |   "IOAudioControlType" = 1953458028
+  |     | |   "IOAudioControlChannelNumber" = 1
+  |     | |   "IOAudioControlChannelID" = 1
+  |     | |   "IOAudioControlUsage" = 1869968496
+  |     | |   "IOAudioControlChannelName" = "Right"
+  |     | |   "IOAudioControlValue" = 0
+  |     | |   "IOAudioControlID" = 13
+  |     | |   "IOAudioControlSubType" = 1836414053
+  |     | | }
+  |     | | 
+  |     | +-o IOAudioControlUserClient  <class IOAudioControlUserClient, id 0x1000083a2, !registered, !matched, active, busy 0, retain 6>
+  |     |     {
+  |     |       "IOUserClientCreator" = "pid 190, coreaudiod"
+  |     |       "IOUserClientDefaultLocking" = Yes
+  |     |     }
+  |     |     
+  |     +-o IOAudioLevelControl  <class IOAudioLevelControl, id 0x10000839a, !registered, !matched, active, busy 0, retain 8>
+  |     | | {
+  |     | |   "IOAudioLevelControlMinValue" = 0
+  |     | |   "IOAudioLevelControlMinDB" = 18446744073701687296
+  |     | |   "IOAudioControlChannelNumber" = 1
+  |     | |   "IOAudioLevelControlMaxValue" = 240
+  |     | |   "IOAudioControlID" = 5
+  |     | |   "IOAudioControlValue" = 240
+  |     | |   "IOAudioLevelControlMaxDB" = 0
+  |     | |   "IOAudioControlType" = 1818588780
+  |     | |   "IOAudioControlChannelID" = 1
+  |     | |   "IOAudioControlSubType" = 1986817381
+  |     | |   "IOAudioControlChannelName" = "Right"
+  |     | |   "IOAudioControlUsage" = 1869968496
+  |     | | }
+  |     | | 
+  |     | +-o IOAudioControlUserClient  <class IOAudioControlUserClient, id 0x1000083a3, !registered, !matched, active, busy 0, retain 6>
+  |     |     {
+  |     |       "IOUserClientCreator" = "pid 190, coreaudiod"
+  |     |       "IOUserClientDefaultLocking" = Yes
+  |     |     }
+  |     |     
+  |     +-o IOAudioToggleControl  <class IOAudioToggleControl, id 0x10000839b, !registered, !matched, active, busy 0, retain 8>
+  |     | | {
+  |     | |   "IOAudioControlType" = 1953458028
+  |     | |   "IOAudioControlChannelNumber" = 2
+  |     | |   "IOAudioControlChannelID" = 2
+  |     | |   "IOAudioControlUsage" = 1869968496
+  |     | |   "IOAudioControlChannelName" = "Left"
+  |     | |   "IOAudioControlValue" = 0
+  |     | |   "IOAudioControlID" = 14
+  |     | |   "IOAudioControlSubType" = 1836414053
+  |     | | }
+  |     | | 
+  |     | +-o IOAudioControlUserClient  <class IOAudioControlUserClient, id 0x1000083a4, !registered, !matched, active, busy 0, retain 6>
+  |     |     {
+  |     |       "IOUserClientCreator" = "pid 190, coreaudiod"
+  |     |       "IOUserClientDefaultLocking" = Yes
+  |     |     }
+  |     |     
+  |     +-o IOAudioLevelControl  <class IOAudioLevelControl, id 0x10000839c, !registered, !matched, active, busy 0, retain 8>
+  |     | | {
+  |     | |   "IOAudioLevelControlMinValue" = 0
+  |     | |   "IOAudioLevelControlMinDB" = 18446744073701687296
+  |     | |   "IOAudioControlChannelNumber" = 2
+  |     | |   "IOAudioLevelControlMaxValue" = 240
+  |     | |   "IOAudioControlID" = 6
+  |     | |   "IOAudioControlValue" = 240
+  |     | |   "IOAudioLevelControlMaxDB" = 0
+  |     | |   "IOAudioControlType" = 1818588780
+  |     | |   "IOAudioControlChannelID" = 2
+  |     | |   "IOAudioControlSubType" = 1986817381
+  |     | |   "IOAudioControlChannelName" = "Left"
+  |     | |   "IOAudioControlUsage" = 1869968496
+  |     | | }
+  |     | | 
+  |     | +-o IOAudioControlUserClient  <class IOAudioControlUserClient, id 0x1000083a5, !registered, !matched, active, busy 0, retain 6>
+  |     |     {
+  |     |       "IOUserClientCreator" = "pid 190, coreaudiod"
+  |     |       "IOUserClientDefaultLocking" = Yes
+  |     |     }
+  |     |     
+  |     +-o IOAudioToggleControl  <class IOAudioToggleControl, id 0x10000839d, !registered, !matched, active, busy 0, retain 8>
+  |     | | {
+  |     | |   "IOAudioControlType" = 1953458028
+  |     | |   "IOAudioControlChannelNumber" = 1
+  |     | |   "IOAudioControlChannelID" = 1
+  |     | |   "IOAudioControlUsage" = 1768845428
+  |     | |   "IOAudioControlChannelName" = "Right"
+  |     | |   "IOAudioControlValue" = 0
+  |     | |   "IOAudioControlID" = 33
+  |     | |   "IOAudioControlSubType" = 1836414053
+  |     | | }
+  |     | | 
+  |     | +-o IOAudioControlUserClient  <class IOAudioControlUserClient, id 0x1000083a6, !registered, !matched, active, busy 0, retain 6>
+  |     |     {
+  |     |       "IOUserClientCreator" = "pid 190, coreaudiod"
+  |     |       "IOUserClientDefaultLocking" = Yes
+  |     |     }
+  |     |     
+  |     +-o IOAudioLevelControl  <class IOAudioLevelControl, id 0x10000839e, !registered, !matched, active, busy 0, retain 8>
+  |     | | {
+  |     | |   "IOAudioLevelControlMinValue" = 0
+  |     | |   "IOAudioLevelControlMinDB" = 18446744073701687296
+  |     | |   "IOAudioControlChannelNumber" = 1
+  |     | |   "IOAudioLevelControlMaxValue" = 276
+  |     | |   "IOAudioControlID" = 21
+  |     | |   "IOAudioControlValue" = 240
+  |     | |   "IOAudioLevelControlMaxDB" = 1179648
+  |     | |   "IOAudioControlType" = 1818588780
+  |     | |   "IOAudioControlChannelID" = 1
+  |     | |   "IOAudioControlSubType" = 1986817381
+  |     | |   "IOAudioControlChannelName" = "Right"
+  |     | |   "IOAudioControlUsage" = 1768845428
+  |     | | }
+  |     | | 
+  |     | +-o IOAudioControlUserClient  <class IOAudioControlUserClient, id 0x1000083a7, !registered, !matched, active, busy 0, retain 6>
+  |     |     {
+  |     |       "IOUserClientCreator" = "pid 190, coreaudiod"
+  |     |       "IOUserClientDefaultLocking" = Yes
+  |     |     }
+  |     |     
+  |     +-o IOAudioToggleControl  <class IOAudioToggleControl, id 0x10000839f, !registered, !matched, active, busy 0, retain 8>
+  |     | | {
+  |     | |   "IOAudioControlType" = 1953458028
+  |     | |   "IOAudioControlChannelNumber" = 2
+  |     | |   "IOAudioControlChannelID" = 2
+  |     | |   "IOAudioControlUsage" = 1768845428
+  |     | |   "IOAudioControlChannelName" = "Left"
+  |     | |   "IOAudioControlValue" = 0
+  |     | |   "IOAudioControlID" = 34
+  |     | |   "IOAudioControlSubType" = 1836414053
+  |     | | }
+  |     | | 
+  |     | +-o IOAudioControlUserClient  <class IOAudioControlUserClient, id 0x1000083a8, !registered, !matched, active, busy 0, retain 6>
+  |     |     {
+  |     |       "IOUserClientCreator" = "pid 190, coreaudiod"
+  |     |       "IOUserClientDefaultLocking" = Yes
+  |     |     }
+  |     |     
+  |     +-o IOAudioLevelControl  <class IOAudioLevelControl, id 0x1000083a0, !registered, !matched, active, busy 0, retain 8>
+  |     | | {
+  |     | |   "IOAudioLevelControlMinValue" = 0
+  |     | |   "IOAudioLevelControlMinDB" = 18446744073701687296
+  |     | |   "IOAudioControlChannelNumber" = 2
+  |     | |   "IOAudioLevelControlMaxValue" = 276
+  |     | |   "IOAudioControlID" = 22
+  |     | |   "IOAudioControlValue" = 240
+  |     | |   "IOAudioLevelControlMaxDB" = 1179648
+  |     | |   "IOAudioControlType" = 1818588780
+  |     | |   "IOAudioControlChannelID" = 2
+  |     | |   "IOAudioControlSubType" = 1986817381
+  |     | |   "IOAudioControlChannelName" = "Left"
+  |     | |   "IOAudioControlUsage" = 1768845428
+  |     | | }
+  |     | | 
+  |     | +-o IOAudioControlUserClient  <class IOAudioControlUserClient, id 0x1000083a9, !registered, !matched, active, busy 0, retain 6>
+  |     |     {
+  |     |       "IOUserClientCreator" = "pid 190, coreaudiod"
+  |     |       "IOUserClientDefaultLocking" = Yes
+  |     |     }
+  |     |     
+  |     +-o IOAudioEngineUserClient  <class IOAudioEngineUserClient, id 0x1000083aa, !registered, !matched, active, busy 0, retain 6>
+  |         {
+  |           "IOUserClientCreator" = "pid 190, coreaudiod"
+  |           "IOUserClientDefaultLocking" = Yes
+  |         }
+  |         
+  +-o User@1  <class AppleUSBInterface, id 0x1000083bf, registered, matched, active, busy 0 (3 ms), retain 10>
+    | {
+    |   "IOCFPlugInTypes" = {"2d9786c6-9ef3-11d4-ad51-000a27052861"="IOUSBHostFamily.kext/Contents/PlugIns/IOUSBLib.bundle"}
+    |   "bcdDevice" = 0
+    |   "idProduct" = 16717
+    |   "bInterfaceSubClass" = 255
+    |   "bConfigurationValue" = 1
+    |   "locationID" = 340000768
+    |   "IOGeneralInterest" = "IOCommand is not serializable"
+    |   "USB Interface Name" = "User"
+    |   "AppleUSBAlternateServiceRegistryID" = 4295000951
+    |   "IOClassNameOverride" = "IOUSBInterface"
+    |   "bInterfaceProtocol" = 255
+    |   "iInterface" = 4
+    |   "bAlternateSetting" = 0
+    |   "idVendor" = 3649
+    |   "bInterfaceNumber" = 1
+    |   "bInterfaceClass" = 255
+    |   "bNumEndpoints" = 2
+    | }
+    | 
+    +-o com_line6_driver_bulkpipecomm  <class com_line6_driver_bulkpipecomm, id 0x1000083c1, registered, matched, active, busy 0 (0 ms), retain 6>
+        {
+          "bInterfaceNumber" = 1
+          "CFBundleIdentifier" = "com.line6.driver.xtaudio"
+          "IOProviderClass" = "IOUSBInterface"
+          "IOClass" = "com_line6_driver_bulkpipecomm"
+          "IOPersonalityPublisher" = "com.line6.driver.xtaudio"
+          "bConfigurationValue" = 1
+          "idProduct" = 16717
+          "CFBundleIdentifierKernel" = "com.line6.driver.xtaudio"
+          "IOProbeScore" = 90000
+          "idVendor" = 3649
+          "IOMatchCategory" = "IODefaultMatchCategory"
+        }
+        
+

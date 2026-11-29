@@ -1,0 +1,80 @@
+== heel  fx4 p1 = 0.1 : op 2e ['0x0', '0x7', '0x1', '0x3f100001', '0x3dcccccd']
+  device said: []
+  0x740 fx4 param0 heel        3f000000 -> 3dcccccd   (0.5 -> 0.1)
+== toe   fx4 p1 = 0.9 : op 2f ['0x0', '0x7', '0x1', '0x3f100001', '0x3f666666']
+  device said: []
+  0x744 fx4 param0 toe         3f000000 -> 3f666666   (0.5 -> 0.9)
+== assign fx4 p1 -> ctl 2 : op 30 ['0x0', '0x7', '0x0', '0x3f100001', '0x2']
+  device said: [<op 2d [00000000 00000007 00000001 3f100001 3f666666]>, <op 2e [00000000 00000007 00000001 3f100001 3dcccccd]>, <op 2f [00000000 00000007 00000001 3f100001 3f666666]>, <op 2d [00000000 0000000b 00000001 3f100001 3f800000]>, <op 2e [00000000 0000000b 00000001 3f100001 00000000]>, <op 2f [00000000 0000000b 00000001 3f100001 3f800000]>]
+  0x73c fx4 param0 value       3f2b851f -> 3f666666   (0.67 -> 0.9)
+  0x748 fx4 param0 ctl/pad     3f000000 -> 3f000002   (0.5 -> 0.5)
+== assign fx4 p1 -> ctl 0 : op 30 ['0x0', '0x7', '0x0', '0x3f100001', '0x0']
+  device said: []
+  0x748 fx4 param0 ctl/pad     3f000002 -> 3f000000   (0.5 -> 0.5)
+== tempo sync delay = 5 : op 14 ['0x0', '0xa', '0x5']
+  device said: []
+  0xa30 fx7 hdr[0..3]          01000001 -> 01000501   (2.351e-38 -> 2.351e-38)
+  0xa3c fx7 param0 value       3dd4c3b3 -> 3e9b68fc   (0.1039 -> 0.3035)
+  0xa40 fx7 param0 heel        3ebd46b2 -> 3e9b68fc   (0.3697 -> 0.3035)
+  0xa44 fx7 param0 toe         3e469058 -> 3e9b68fc   (0.1939 -> 0.3035)
+== tempo sync delay = 0 : op 14 ['0x0', '0xa', '0x0']
+  device said: []
+  0xa30 fx7 hdr[0..3]          01000501 -> 01000001   (2.351e-38 -> 2.351e-38)
+== tempo 100 BPM : op 16 ['0x0', '0x1', '0x17', '0x42c80000']
+  device said: []
+  0xd58 tail+0x130             43007acb -> 42c80000   (128.5 -> 100)
+== move fx4 (slot 7) -> 6 : op 12 ['0x0', '0x7', '0x6']
+  device said: []
+  (no change in edit buffer)
+globals setlist/preset: (0, 13)
+== setlist -> 1 : op 20 ['0x0', '0x9', '0x1']
+  device said: [<op 23 []>, <op 2c [00000001]>, <op 27 [0000000d]>, '<tone push>']
+  0x000 name                   7474694c -> 646c6f4d   (7.746e+31 -> 1.745e+22)
+  0x004 name                   4d20656c -> 75422079   (1.682e+08 -> 2.461e+32)
+  0x008 name                   20206e61 -> 6f472074   (1.359e-19 -> 6.163e+28)
+  0x00c name                   20202020 -> 6569646f   (1.356e-19 -> 6.889e+22)
+  0x028 ampA modelId           0007000e -> 00070014   (6.429e-40 -> 6.429e-40)
+  0x02c ampA position          05070005 -> 05070007   (6.348e-36 -> 6.348e-36)
+  0x03c ampA param0 value      3f3709ea -> 3f0f5c29   (0.715 -> 0.56)
+  0x040 ampA param0 heel       3f30a3d7 -> 3ee147ae   (0.69 -> 0.44)
+  0x044 ampA param0 toe        3f30a3d7 -> 3ee147ae   (0.69 -> 0.44)
+  0x048 ampA param0 ctl/pad    3e780900 -> 80583b00   (0.2422 -> -8.103e-39)
+  0x050 ampA param1 value      3f39d5cd -> 3f19999a   (0.7259 -> 0.6)
+  0x054 ampA param1 heel       3e800000 -> 3f19999a   (0.25 -> 0.6)
+  0x058 ampA param1 toe        3e800000 -> 3f19999a   (0.25 -> 0.6)
+  0x05c ampA param1 ctl/pad    3e8a3d00 -> 00000000   (0.27 -> 0)
+  ... 166 words changed
+globals setlist/preset: (1, 13) name b'Moldy But Goodie'
+== setlist -> 0 : op 20 ['0x0', '0x9', '0x0']
+  device said: [<op 23 []>, <op 2c [00000000]>, <op 27 [0000000d]>, '<tone push>']
+  0x000 name                   646c6f4d -> 7474694c   (1.745e+22 -> 7.746e+31)
+  0x004 name                   75422079 -> 4d20656c   (2.461e+32 -> 1.682e+08)
+  0x008 name                   6f472074 -> 20206e61   (6.163e+28 -> 1.359e-19)
+  0x00c name                   6569646f -> 20202020   (6.889e+22 -> 1.356e-19)
+  0x028 ampA modelId           00070014 -> 0007000e   (6.429e-40 -> 6.429e-40)
+  0x02c ampA position          05070007 -> 05070005   (6.348e-36 -> 6.348e-36)
+  0x03c ampA param0 value      3f0f5c29 -> 3ee147ae   (0.56 -> 0.44)
+  0x040 ampA param0 heel       3ee147ae -> 3f30a3d7   (0.44 -> 0.69)
+  0x044 ampA param0 toe        3ee147ae -> 3f30a3d7   (0.44 -> 0.69)
+  0x048 ampA param0 ctl/pad    80583b00 -> 3e780900   (-8.103e-39 -> 0.2422)
+  0x050 ampA param1 value      3f19999a -> 3ea3d70a   (0.6 -> 0.32)
+  0x054 ampA param1 heel       3f19999a -> 3e800000   (0.6 -> 0.25)
+  0x058 ampA param1 toe        3f19999a -> 3e800000   (0.6 -> 0.25)
+  0x05c ampA param1 ctl/pad    00000000 -> 3e8a3d00   (0 -> 0.27)
+  ... 174 words changed
+== preset -> 13 : op 20 ['0x0', '0x8', '0xd']
+  device said: [<op 23 []>, <op 2c [00000000]>, <op 27 [0000000d]>, '<tone push>']
+  (no change in edit buffer)
+globals setlist/preset: (0, 13) name b'Little Man      '
+restore status: 0 identical: True errors: 0
+position words: ['05070005', '05080000', '05070006', '05080003', '05000000', '05000001', '05000003', '05000002', '05050004', '05050006', '05050007', '05050005']
+== 0x12 ['0x0', '0x7', '0x5000003'] device said: []
+  (no change)
+== 0x12 ['0x0', '0x7', '0x3'] device said: []
+  (no change)
+== 0x12 ['0x0', '0x5000002', '0x5000003'] device said: []
+  (no change)
+== write buffer with fx3/fx4 positions swapped: status 0
+  0x62c fx3 position           05000003 -> 05000002   (6.019e-36 -> 6.019e-36)
+  0x72c fx4 position           05000002 -> 05000003   (6.019e-36 -> 6.019e-36)
+restore status: 0 identical: True errors: 0

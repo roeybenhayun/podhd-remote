@@ -1,0 +1,516 @@
+{
+ "setlist": 1,
+ "setlist_name": "FX Heavy",
+ "preset": 2,
+ "slot": "01C",
+ "name": "Corwin's Crouch",
+ "tempo_bpm": 138.0,
+ "inputs": {
+  "input1": {
+   "value": 7,
+   "label": "Guit+Aux+Varx"
+  },
+  "input2": {
+   "value": 0,
+   "label": "Same"
+  },
+  "guitar_in_z": {
+   "value": 7,
+   "label": "1M"
+  }
+ },
+ "mixer": {
+  "a": {
+   "level_db": -15.0,
+   "pan": -0.25
+  },
+  "b": {
+   "level_db": -16.0,
+   "pan": 0.25
+  }
+ },
+ "amps": [
+  {
+   "path": "A",
+   "slot": 0,
+   "model_id": 524287,
+   "empty": true,
+   "name": "(none)",
+   "enabled": false,
+   "params": [],
+   "cab": {
+    "slot": 1,
+    "model_id": 17235974,
+    "name": "2x12 Blackface Dbl",
+    "mic": {
+     "value": 0,
+     "label": "57 On Axis"
+    },
+    "er": 0.05,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 87,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 89,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 91,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 93,
+      "raw": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "path": "B",
+   "slot": 2,
+   "model_id": 524287,
+   "empty": true,
+   "name": "(none)",
+   "enabled": false,
+   "params": [],
+   "cab": {
+    "slot": 3,
+    "model_id": 17235969,
+    "name": "1x(6x9)Super O",
+    "mic": {
+     "value": 0,
+     "label": "57 On Axis"
+    },
+    "er": 0.4,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 88,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 90,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 92,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 94,
+      "raw": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "amp_position": "paths",
+ "fx": [
+  {
+   "fx": 1,
+   "slot": 4,
+   "model_id": 33685523,
+   "empty": false,
+   "name": "Stereo Delay",
+   "category": "Delay",
+   "category_key": "delay",
+   "enabled": true,
+   "zone": "a_pre",
+   "order": 5,
+   "footswitch": "FS3",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "L TIME",
+     "kind": "knob",
+     "raw": 0.1629,
+     "display": "343 ms"
+    },
+    {
+     "id": 1058013185,
+     "name": "L FDBK",
+     "kind": "knob",
+     "raw": 0.55,
+     "display": "55%"
+    },
+    {
+     "id": 1058013186,
+     "name": "R TIME",
+     "kind": "knob",
+     "raw": 0.45,
+     "display": "911 ms"
+    },
+    {
+     "id": 1058013187,
+     "name": "R FDBK",
+     "kind": "knob",
+     "raw": 0.66,
+     "display": "66%"
+    },
+    {
+     "id": 1058013188,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.73,
+     "display": "73%"
+    }
+   ]
+  },
+  {
+   "fx": 2,
+   "slot": 5,
+   "model_id": 34144258,
+   "empty": false,
+   "name": "Pitch Glide",
+   "category": "Pitch",
+   "category_key": "pitch",
+   "enabled": true,
+   "zone": "a_pre",
+   "order": 4,
+   "footswitch": "FS4",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "PITCH",
+     "kind": "knob",
+     "raw": 0.75,
+     "display": "12 st"
+    },
+    {
+     "id": 1057030145,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.22,
+     "display": "22%"
+    }
+   ]
+  },
+  {
+   "fx": 3,
+   "slot": 6,
+   "model_id": 34209820,
+   "empty": false,
+   "name": "Synth String",
+   "category": "Filter",
+   "category_key": "filter",
+   "enabled": true,
+   "zone": "b_pre",
+   "order": 0,
+   "footswitch": "FS2",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "SPEED",
+     "kind": "knob",
+     "raw": 0.2805,
+     "display": "4.3 Hz"
+    },
+    {
+     "id": 1058013185,
+     "name": "FREQ",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013186,
+     "name": "ATTACK",
+     "kind": "knob",
+     "raw": 0.77,
+     "display": "77%"
+    },
+    {
+     "id": 1058013187,
+     "name": "PITCH",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    }
+   ]
+  },
+  {
+   "fx": 4,
+   "slot": 7,
+   "model_id": 34209808,
+   "empty": false,
+   "name": "Tron Down",
+   "category": "Filter",
+   "category_key": "filter",
+   "enabled": true,
+   "zone": "post",
+   "order": 6,
+   "footswitch": "FS4",
+   "tempo_sync": 21,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "FREQ",
+     "kind": "knob",
+     "raw": 0.69,
+     "display": "69%"
+    },
+    {
+     "id": 1058013186,
+     "name": "Q",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013187,
+     "name": "RANGE",
+     "kind": "menu",
+     "raw": 0.0,
+     "display": "Low"
+    },
+    {
+     "id": 1058013188,
+     "name": "TYPE",
+     "kind": "menu",
+     "raw": 0.0,
+     "display": "LP"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    }
+   ],
+   "tempo_sync_label": "(21)"
+  },
+  {
+   "fx": 5,
+   "slot": 8,
+   "model_id": 34209818,
+   "empty": false,
+   "name": "Synth-O-Matic",
+   "category": "Filter",
+   "category_key": "filter",
+   "enabled": true,
+   "zone": "a_pre",
+   "order": 3,
+   "footswitch": "FS2",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "FREQ",
+     "kind": "knob",
+     "raw": 0.7,
+     "display": "70%"
+    },
+    {
+     "id": 1058013186,
+     "name": "Q",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013187,
+     "name": "WAVE",
+     "kind": "menu",
+     "raw": 0.875,
+     "display": "0.875",
+     "controller": "EXP-3",
+     "heel": 0.0,
+     "toe": 1.0
+    },
+    {
+     "id": 1058013188,
+     "name": "PITCH",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    }
+   ]
+  },
+  {
+   "fx": 6,
+   "slot": 9,
+   "model_id": 34144260,
+   "empty": false,
+   "name": "Bass Octaver",
+   "category": "Pitch",
+   "category_key": "pitch",
+   "enabled": true,
+   "zone": "b_pre",
+   "order": 2,
+   "footswitch": "FS4",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "TONE",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013186,
+     "name": "NORMAL",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013187,
+     "name": "OCTAVE",
+     "kind": "knob",
+     "raw": 0.85,
+     "display": "85%"
+    }
+   ]
+  },
+  {
+   "fx": 7,
+   "slot": 10,
+   "model_id": 33882125,
+   "empty": false,
+   "name": "Tube Drive",
+   "category": "Distortion",
+   "category_key": "distortion",
+   "enabled": true,
+   "zone": "b_pre",
+   "order": 1,
+   "footswitch": "FS1",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "DRIVE",
+     "kind": "knob",
+     "raw": 0.5938,
+     "display": "59%"
+    },
+    {
+     "id": 1058013186,
+     "name": "BASS",
+     "kind": "knob",
+     "raw": 0.5312,
+     "display": "53%"
+    },
+    {
+     "id": 1058013187,
+     "name": "MID",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013188,
+     "name": "TREBLE",
+     "kind": "knob",
+     "raw": 0.26,
+     "display": "26%"
+    },
+    {
+     "id": 1058013189,
+     "name": "OUTPUT",
+     "kind": "knob",
+     "raw": 0.8238,
+     "display": "82%"
+    }
+   ]
+  },
+  {
+   "fx": 8,
+   "slot": 11,
+   "model_id": 33685536,
+   "empty": false,
+   "name": "Ping Pong",
+   "category": "Delay",
+   "category_key": "delay",
+   "enabled": true,
+   "zone": "post",
+   "order": 7,
+   "footswitch": "FS3",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "TIME",
+     "kind": "knob",
+     "raw": 0.2273,
+     "display": "470 ms"
+    },
+    {
+     "id": 1058013185,
+     "name": "FDBACK",
+     "kind": "knob",
+     "raw": 0.52,
+     "display": "52%"
+    },
+    {
+     "id": 1058013186,
+     "name": "OFFSET",
+     "kind": "knob",
+     "raw": 0.52,
+     "display": "52%"
+    },
+    {
+     "id": 1058013187,
+     "name": "SPREAD",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013188,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.72,
+     "display": "72%"
+    }
+   ]
+  }
+ ],
+ "path": {
+  "pre": [],
+  "a_pre": [
+   5,
+   2,
+   1
+  ],
+  "b_pre": [
+   3,
+   7,
+   6
+  ],
+  "a_post": [],
+  "b_post": [],
+  "post": [
+   4,
+   8
+  ]
+ },
+ "path_text": "{ A: Synth-O-Matic > Pitch Glide > Stereo Delay | B: Synth String > Tube Drive > Bass Octaver } > Mixer > Tron Down > Ping Pong"
+}

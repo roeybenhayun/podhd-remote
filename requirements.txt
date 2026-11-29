@@ -1,0 +1,14 @@
+# The bridge.  python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+pyusb==1.2.1
+# libusb as a wheel (macOS, Windows). On Linux pyusb uses the system's libusb-1.0 and this is not needed.
+libusb-package==1.0.26.4 ; sys_platform != "linux"
+importlib_resources==6.4.5 ; sys_platform != "linux"
+zipp==3.20.2 ; sys_platform != "linux"
+# Bluetooth LE on macOS (bridge/ble/macos.py). 9.2 is the last release with a Python 3.8 build.
+pyobjc-core==9.2 ; sys_platform == "darwin"
+pyobjc-framework-Cocoa==9.2 ; sys_platform == "darwin"
+pyobjc-framework-CoreBluetooth==9.2 ; sys_platform == "darwin"
+pyobjc-framework-libdispatch==9.2 ; sys_platform == "darwin"
+# Only for the gear photo tools (tools/gearimg) and the webcam scripts in research/tools
+numpy==1.24.4
+opencv-python-headless==5.1.0.95

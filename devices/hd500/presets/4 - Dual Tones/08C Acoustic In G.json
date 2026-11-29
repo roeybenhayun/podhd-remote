@@ -1,0 +1,436 @@
+{
+ "setlist": 3,
+ "setlist_name": "Dual Tones",
+ "preset": 30,
+ "slot": "08C",
+ "name": "Acoustic In G",
+ "tempo_bpm": 81.08,
+ "inputs": {
+  "input1": {
+   "value": 7,
+   "label": "Guit+Aux+Varx"
+  },
+  "input2": {
+   "value": 0,
+   "label": "Same"
+  },
+  "guitar_in_z": {
+   "value": 7,
+   "label": "1M"
+  }
+ },
+ "mixer": {
+  "a": {
+   "level_db": 0.0,
+   "pan": -1.0
+  },
+  "b": {
+   "level_db": 0.0,
+   "pan": 1.0
+  }
+ },
+ "amps": [
+  {
+   "path": "A",
+   "slot": 0,
+   "model_id": 524287,
+   "empty": true,
+   "name": "(none)",
+   "enabled": false,
+   "params": [],
+   "cab": {
+    "slot": 1,
+    "model_id": 17235968,
+    "name": "2x12 PhD Ported",
+    "mic": {
+     "value": 3,
+     "label": "421 Dynamic"
+    },
+    "er": 0.0,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 87,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 89,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 91,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 93,
+      "raw": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "path": "B",
+   "slot": 2,
+   "model_id": 524287,
+   "empty": true,
+   "name": "(none)",
+   "enabled": false,
+   "params": [],
+   "cab": {
+    "slot": 3,
+    "model_id": 17235973,
+    "name": "1x12 Blue Bell",
+    "mic": {
+     "value": 0,
+     "label": "57 On Axis"
+    },
+    "er": 0.4,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 88,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 90,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 92,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 94,
+      "raw": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "amp_position": "pre",
+ "fx": [
+  {
+   "fx": 1,
+   "slot": 4,
+   "model_id": 33554446,
+   "empty": false,
+   "name": "Tube Comp",
+   "category": "Dynamics",
+   "category_key": "dynamics",
+   "enabled": true,
+   "zone": "pre",
+   "order": 2,
+   "footswitch": "FS1",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "THRESH",
+     "kind": "knob",
+     "raw": 0.4,
+     "display": "40%"
+    },
+    {
+     "id": 1058013186,
+     "name": "LEVEL",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    }
+   ]
+  },
+  {
+   "fx": 2,
+   "slot": 5,
+   "model_id": 34340874,
+   "empty": false,
+   "name": "Studio EQ",
+   "category": "Preamp + EQ",
+   "category_key": "eq",
+   "enabled": true,
+   "zone": "pre",
+   "order": 3,
+   "footswitch": "FS2",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "LO FREQ",
+     "kind": "menu",
+     "raw": 0.0,
+     "display": "75Hz"
+    },
+    {
+     "id": 1058013186,
+     "name": "LO GAIN",
+     "kind": "knob",
+     "raw": 0.9545,
+     "display": "10.0 dB"
+    },
+    {
+     "id": 1058013187,
+     "name": "HI FREQ",
+     "kind": "menu",
+     "raw": 0.5,
+     "display": "1500Hz"
+    },
+    {
+     "id": 1058013188,
+     "name": "HI GAIN",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "0.0 dB"
+    },
+    {
+     "id": 1058013189,
+     "name": "GAIN",
+     "kind": "knob",
+     "raw": 0.4444,
+     "display": "-2.0 dB"
+    }
+   ]
+  },
+  {
+   "fx": 3,
+   "slot": 6,
+   "model_id": 33816606,
+   "empty": false,
+   "name": "Plate",
+   "category": "Reverb",
+   "category_key": "reverb",
+   "enabled": true,
+   "zone": "post",
+   "order": 6,
+   "footswitch": "FS3",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "DECAY",
+     "kind": "knob",
+     "raw": 0.16,
+     "display": "16%"
+    },
+    {
+     "id": 1058013186,
+     "name": "PRE DELAY",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "200 ms"
+    },
+    {
+     "id": 1058013187,
+     "name": "TONE",
+     "kind": "knob",
+     "raw": 0.17,
+     "display": "17%"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.0953,
+     "display": "10%"
+    }
+   ]
+  },
+  {
+   "fx": 4,
+   "slot": 7,
+   "model_id": 34144259,
+   "empty": false,
+   "name": "Smart Harmony",
+   "category": "Pitch",
+   "category_key": "pitch",
+   "enabled": true,
+   "zone": "a_pre",
+   "order": 4,
+   "footswitch": "FS4",
+   "tempo_sync": 9,
+   "params": [
+    {
+     "id": 1056970753,
+     "name": "KEY",
+     "kind": "menu",
+     "raw": 10,
+     "display": "G"
+    },
+    {
+     "id": 1056970754,
+     "name": "SHIFT",
+     "kind": "menu",
+     "raw": 4,
+     "display": "4"
+    },
+    {
+     "id": 1056970755,
+     "name": "SCALE",
+     "kind": "menu",
+     "raw": 0,
+     "display": "Major"
+    },
+    {
+     "id": 1057030145,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.45,
+     "display": "45%"
+    }
+   ],
+   "tempo_sync_label": "8th (dot)"
+  },
+  {
+   "fx": 5,
+   "slot": 8,
+   "model_id": 34471935,
+   "empty": true,
+   "name": "(empty)",
+   "category": null,
+   "category_key": null,
+   "enabled": false,
+   "zone": "pre",
+   "order": 0,
+   "footswitch": "FS5",
+   "tempo_sync": 7,
+   "params": [],
+   "tempo_sync_label": "1/4"
+  },
+  {
+   "fx": 6,
+   "slot": 9,
+   "model_id": 34144259,
+   "empty": false,
+   "name": "Smart Harmony",
+   "category": "Pitch",
+   "category_key": "pitch",
+   "enabled": true,
+   "zone": "b_pre",
+   "order": 7,
+   "footswitch": "FS6",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1056970753,
+     "name": "KEY",
+     "kind": "menu",
+     "raw": 10,
+     "display": "G"
+    },
+    {
+     "id": 1056970754,
+     "name": "SHIFT",
+     "kind": "menu",
+     "raw": 2,
+     "display": "2"
+    },
+    {
+     "id": 1056970755,
+     "name": "SCALE",
+     "kind": "menu",
+     "raw": 0,
+     "display": "Major"
+    },
+    {
+     "id": 1057030145,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.45,
+     "display": "45%"
+    }
+   ]
+  },
+  {
+   "fx": 7,
+   "slot": 10,
+   "model_id": 34471935,
+   "empty": true,
+   "name": "(empty)",
+   "category": null,
+   "category_key": null,
+   "enabled": false,
+   "zone": "pre",
+   "order": 1,
+   "footswitch": "FS7",
+   "tempo_sync": 6,
+   "params": [],
+   "tempo_sync_label": "1/4 (dot)"
+  },
+  {
+   "fx": 8,
+   "slot": 11,
+   "model_id": 33685523,
+   "empty": false,
+   "name": "Stereo Delay",
+   "category": "Delay",
+   "category_key": "delay",
+   "enabled": true,
+   "zone": "post",
+   "order": 5,
+   "footswitch": "FS8",
+   "tempo_sync": 9,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "L TIME",
+     "kind": "knob",
+     "raw": 0.2354,
+     "display": "486 ms"
+    },
+    {
+     "id": 1058013185,
+     "name": "L FDBK",
+     "kind": "knob",
+     "raw": 0.59,
+     "display": "59%"
+    },
+    {
+     "id": 1058013186,
+     "name": "R TIME",
+     "kind": "knob",
+     "raw": 0.1535,
+     "display": "324 ms"
+    },
+    {
+     "id": 1058013187,
+     "name": "R FDBK",
+     "kind": "knob",
+     "raw": 0.7,
+     "display": "70%"
+    },
+    {
+     "id": 1058013188,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.38,
+     "display": "38%"
+    }
+   ],
+   "tempo_sync_label": "8th (dot)"
+  }
+ ],
+ "path": {
+  "pre": [
+   1,
+   2
+  ],
+  "a_pre": [
+   4
+  ],
+  "b_pre": [
+   6
+  ],
+  "a_post": [],
+  "b_post": [],
+  "post": [
+   8,
+   3
+  ]
+ },
+ "path_text": "Tube Comp > Studio EQ > { A: Smart Harmony | B: Smart Harmony } > Mixer > Stereo Delay > Plate"
+}

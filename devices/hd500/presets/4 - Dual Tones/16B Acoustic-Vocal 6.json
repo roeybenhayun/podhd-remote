@@ -1,0 +1,516 @@
+{
+ "setlist": 3,
+ "setlist_name": "Dual Tones",
+ "preset": 61,
+ "slot": "16B",
+ "name": "Acoustic/Vocal 6",
+ "tempo_bpm": 120.01,
+ "inputs": {
+  "input1": {
+   "value": 2,
+   "label": "Mic"
+  },
+  "input2": {
+   "value": 5,
+   "label": "Guitar+Aux"
+  },
+  "guitar_in_z": {
+   "value": 7,
+   "label": "1M"
+  }
+ },
+ "mixer": {
+  "a": {
+   "level_db": 0.0,
+   "pan": -1.0
+  },
+  "b": {
+   "level_db": 0.0,
+   "pan": 1.0
+  }
+ },
+ "amps": [
+  {
+   "path": "A",
+   "slot": 0,
+   "model_id": 524287,
+   "empty": true,
+   "name": "(none)",
+   "enabled": false,
+   "params": [],
+   "cab": {
+    "slot": 1,
+    "model_id": 17235968,
+    "name": "2x12 PhD Ported",
+    "mic": {
+     "value": 3,
+     "label": "421 Dynamic"
+    },
+    "er": 0.0,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 87,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 89,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 91,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 93,
+      "raw": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "path": "B",
+   "slot": 2,
+   "model_id": 458780,
+   "empty": false,
+   "name": "Tweed B-Man Nrm Pre",
+   "enabled": true,
+   "params": [
+    {
+     "id": 1058013187,
+     "name": "DRIVE",
+     "raw": 0.38,
+     "display": "38%"
+    },
+    {
+     "id": 1058013184,
+     "name": "BASS",
+     "raw": 0.53,
+     "display": "53%"
+    },
+    {
+     "id": 1058013185,
+     "name": "MID",
+     "raw": 0.45,
+     "display": "45%"
+    },
+    {
+     "id": 1058013186,
+     "name": "TREBLE",
+     "raw": 0.72,
+     "display": "72%"
+    },
+    {
+     "id": 1058013188,
+     "name": "PRESENCE",
+     "raw": 0.55,
+     "display": "55%"
+    },
+    {
+     "id": 1058013189,
+     "name": "CH VOL",
+     "raw": 0.6991,
+     "display": "70%"
+    }
+   ],
+   "cab": {
+    "slot": 3,
+    "model_id": 17301503,
+    "name": "(none)",
+    "mic": {
+     "value": 6,
+     "label": "67 Condenser"
+    },
+    "er": 0.1,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 88,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 90,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 92,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 94,
+      "raw": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "amp_position": "paths",
+ "fx": [
+  {
+   "fx": 1,
+   "slot": 4,
+   "model_id": 33554446,
+   "empty": false,
+   "name": "Tube Comp",
+   "category": "Dynamics",
+   "category_key": "dynamics",
+   "enabled": true,
+   "zone": "a_pre",
+   "order": 0,
+   "footswitch": "FS1",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "THRESH",
+     "kind": "knob",
+     "raw": 0.4,
+     "display": "40%"
+    },
+    {
+     "id": 1058013186,
+     "name": "LEVEL",
+     "kind": "knob",
+     "raw": 0.2,
+     "display": "20%"
+    }
+   ]
+  },
+  {
+   "fx": 2,
+   "slot": 5,
+   "model_id": 34340874,
+   "empty": false,
+   "name": "Studio EQ",
+   "category": "Preamp + EQ",
+   "category_key": "eq",
+   "enabled": true,
+   "zone": "a_pre",
+   "order": 2,
+   "footswitch": "FS2",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "LO FREQ",
+     "kind": "menu",
+     "raw": 0.0,
+     "display": "75Hz"
+    },
+    {
+     "id": 1058013186,
+     "name": "LO GAIN",
+     "kind": "knob",
+     "raw": 0.9545,
+     "display": "10.0 dB"
+    },
+    {
+     "id": 1058013187,
+     "name": "HI FREQ",
+     "kind": "menu",
+     "raw": 0.5,
+     "display": "1500Hz"
+    },
+    {
+     "id": 1058013188,
+     "name": "HI GAIN",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "0.0 dB"
+    },
+    {
+     "id": 1058013189,
+     "name": "GAIN",
+     "kind": "knob",
+     "raw": 0.4444,
+     "display": "-2.0 dB"
+    }
+   ]
+  },
+  {
+   "fx": 3,
+   "slot": 6,
+   "model_id": 34340876,
+   "empty": false,
+   "name": "4 Band Shift EQ",
+   "category": "Preamp + EQ",
+   "category_key": "eq",
+   "enabled": true,
+   "zone": "a_pre",
+   "order": 4,
+   "footswitch": "FS3",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "LO FREQ",
+     "kind": "knob",
+     "raw": 0.76,
+     "display": "6.2 dB"
+    },
+    {
+     "id": 1058013186,
+     "name": "LO MID",
+     "kind": "knob",
+     "raw": 0.55,
+     "display": "1.2 dB"
+    },
+    {
+     "id": 1058013187,
+     "name": "HI MID",
+     "kind": "knob",
+     "raw": 0.64,
+     "display": "3.4 dB"
+    },
+    {
+     "id": 1058013188,
+     "name": "HIGH",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "0.0 dB"
+    },
+    {
+     "id": 1058013189,
+     "name": "SHIFT",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    }
+   ]
+  },
+  {
+   "fx": 4,
+   "slot": 7,
+   "model_id": 33554449,
+   "empty": false,
+   "name": "Noise Gate",
+   "category": "Dynamics",
+   "category_key": "dynamics",
+   "enabled": true,
+   "zone": "b_pre",
+   "order": 1,
+   "footswitch": "FS4",
+   "tempo_sync": 9,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "THRESH",
+     "kind": "knob",
+     "raw": 0.2,
+     "display": "20%"
+    },
+    {
+     "id": 1058013186,
+     "name": "DECAY",
+     "kind": "knob",
+     "raw": 0.15,
+     "display": "15%"
+    }
+   ],
+   "tempo_sync_label": "8th (dot)"
+  },
+  {
+   "fx": 5,
+   "slot": 8,
+   "model_id": 34340873,
+   "empty": false,
+   "name": "Graphic EQ",
+   "category": "Preamp + EQ",
+   "category_key": "eq",
+   "enabled": true,
+   "zone": "b_pre",
+   "order": 5,
+   "footswitch": "FS5",
+   "tempo_sync": 7,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "80Hz",
+     "kind": "knob",
+     "raw": 0.5667,
+     "display": "1.6 dB"
+    },
+    {
+     "id": 1058013186,
+     "name": "220Hz",
+     "kind": "knob",
+     "raw": 0.5667,
+     "display": "1.6 dB"
+    },
+    {
+     "id": 1058013187,
+     "name": "440Hz",
+     "kind": "knob",
+     "raw": 0.3708,
+     "display": "-3.1 dB"
+    },
+    {
+     "id": 1058013188,
+     "name": "1.1kHz",
+     "kind": "knob",
+     "raw": 0.3292,
+     "display": "-4.1 dB"
+    },
+    {
+     "id": 1058013189,
+     "name": "2.2kHz",
+     "kind": "knob",
+     "raw": 0.6292,
+     "display": "3.1 dB"
+    }
+   ],
+   "tempo_sync_label": "1/4"
+  },
+  {
+   "fx": 6,
+   "slot": 9,
+   "model_id": 33554446,
+   "empty": false,
+   "name": "Tube Comp",
+   "category": "Dynamics",
+   "category_key": "dynamics",
+   "enabled": true,
+   "zone": "b_pre",
+   "order": 3,
+   "footswitch": "FS6",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "THRESH",
+     "kind": "knob",
+     "raw": 0.75,
+     "display": "75%"
+    },
+    {
+     "id": 1058013186,
+     "name": "LEVEL",
+     "kind": "knob",
+     "raw": 0.6962,
+     "display": "70%"
+    }
+   ]
+  },
+  {
+   "fx": 7,
+   "slot": 10,
+   "model_id": 33816613,
+   "empty": false,
+   "name": "Tile",
+   "category": "Reverb",
+   "category_key": "reverb",
+   "enabled": true,
+   "zone": "b_pre",
+   "order": 7,
+   "footswitch": "FS7",
+   "tempo_sync": 6,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "DECAY",
+     "kind": "knob",
+     "raw": 0.52,
+     "display": "52%"
+    },
+    {
+     "id": 1058013186,
+     "name": "PRE DELAY",
+     "kind": "knob",
+     "raw": 0.63,
+     "display": "126 ms"
+    },
+    {
+     "id": 1058013187,
+     "name": "TONE",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.3049,
+     "display": "30%"
+    }
+   ],
+   "tempo_sync_label": "1/4 (dot)"
+  },
+  {
+   "fx": 8,
+   "slot": 11,
+   "model_id": 34340877,
+   "empty": false,
+   "name": "Mid Focus EQ",
+   "category": "Preamp + EQ",
+   "category_key": "eq",
+   "enabled": true,
+   "zone": "b_pre",
+   "order": 6,
+   "footswitch": "FS8",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "HP FREQ",
+     "kind": "knob",
+     "raw": 0.34,
+     "display": "34%"
+    },
+    {
+     "id": 1058013186,
+     "name": "HP Q",
+     "kind": "knob",
+     "raw": 0.74,
+     "display": "74%"
+    },
+    {
+     "id": 1058013187,
+     "name": "LP FREQ",
+     "kind": "knob",
+     "raw": 0.7,
+     "display": "70%"
+    },
+    {
+     "id": 1058013188,
+     "name": "LP Q",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013189,
+     "name": "GAIN",
+     "kind": "knob",
+     "raw": 0.14,
+     "display": "14%"
+    }
+   ]
+  }
+ ],
+ "path": {
+  "pre": [],
+  "a_pre": [
+   1,
+   2,
+   3
+  ],
+  "b_pre": [
+   4,
+   6,
+   5,
+   8,
+   7
+  ],
+  "a_post": [],
+  "b_post": [],
+  "post": []
+ },
+ "path_text": "{ A: Tube Comp > Studio EQ > 4 Band Shift EQ | B: Noise Gate > Tube Comp > Graphic EQ > Mid Focus EQ > Tile > [Amp B: Tweed B-Man Nrm Pre + (none)] } > Mixer"
+}

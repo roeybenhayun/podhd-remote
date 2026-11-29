@@ -1,0 +1,12 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>POD HD500 · phone preview</title>
+<!-- Shows the app at phone size inside a desktop browser:  /phone.html?w=412&h=880#tone/fx7
+     (used by tools/appshots.sh, because headless Chrome will not lay out narrower than about 500 px) -->
+<body style="margin:0;background:#333">
+<script>
+  const q = new URLSearchParams(location.search), f = document.createElement('iframe');
+  f.style.cssText = 'border:0;display:block;width:' + (q.get('w') || 412) + 'px;height:' + (q.get('h') || 880) + 'px';
+  f.src = '/?poll' + location.hash;
+  document.body.append(f);
+</script>

@@ -1,0 +1,441 @@
+{
+ "setlist": 3,
+ "setlist_name": "Dual Tones",
+ "preset": 11,
+ "slot": "03D",
+ "name": "Growler Bass",
+ "tempo_bpm": 120.01,
+ "inputs": {
+  "input1": {
+   "value": 7,
+   "label": "Guit+Aux+Varx"
+  },
+  "input2": {
+   "value": 0,
+   "label": "Same"
+  },
+  "guitar_in_z": {
+   "value": 7,
+   "label": "1M"
+  }
+ },
+ "mixer": {
+  "a": {
+   "level_db": 0.0,
+   "pan": -1.0
+  },
+  "b": {
+   "level_db": 0.0,
+   "pan": 1.0
+  }
+ },
+ "amps": [
+  {
+   "path": "A",
+   "slot": 0,
+   "model_id": 458768,
+   "empty": false,
+   "name": "Class A-15",
+   "enabled": true,
+   "params": [
+    {
+     "id": 1058013187,
+     "name": "DRIVE",
+     "raw": 0.43,
+     "display": "43%"
+    },
+    {
+     "id": 1058013184,
+     "name": "BASS",
+     "raw": 0.68,
+     "display": "68%"
+    },
+    {
+     "id": 1058013185,
+     "name": "MID",
+     "raw": 0.63,
+     "display": "63%"
+    },
+    {
+     "id": 1058013186,
+     "name": "TREBLE",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013188,
+     "name": "PRESENCE",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013189,
+     "name": "CH VOL",
+     "raw": 0.57,
+     "display": "57%"
+    },
+    {
+     "id": 1058013195,
+     "name": "MASTER",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013192,
+     "name": "SAG",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013191,
+     "name": "HUM",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013193,
+     "name": "BIAS",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013194,
+     "name": "BIAS X",
+     "raw": 0.5,
+     "display": "50%"
+    }
+   ],
+   "cab": {
+    "slot": 1,
+    "model_id": 17235982,
+    "name": "4x12 Greenback 25",
+    "mic": {
+     "value": 5,
+     "label": "121 Ribbon"
+    },
+    "er": 0.11,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 87,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 89,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 91,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 93,
+      "raw": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "path": "B",
+   "slot": 2,
+   "model_id": 524287,
+   "empty": true,
+   "name": "(none)",
+   "enabled": false,
+   "params": [],
+   "cab": {
+    "slot": 3,
+    "model_id": 17235982,
+    "name": "4x12 Greenback 25",
+    "mic": {
+     "value": 4,
+     "label": "4038 Ribbon"
+    },
+    "er": 0.11,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 88,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 90,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 92,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 94,
+      "raw": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "amp_position": "post",
+ "fx": [
+  {
+   "fx": 1,
+   "slot": 4,
+   "model_id": 34471935,
+   "empty": true,
+   "name": "(empty)",
+   "category": null,
+   "category_key": null,
+   "enabled": false,
+   "zone": "post",
+   "order": 6,
+   "footswitch": "FS6",
+   "tempo_sync": 0,
+   "params": []
+  },
+  {
+   "fx": 2,
+   "slot": 5,
+   "model_id": 33554446,
+   "empty": false,
+   "name": "Tube Comp",
+   "category": "Dynamics",
+   "category_key": "dynamics",
+   "enabled": true,
+   "zone": "b_pre",
+   "order": 2,
+   "footswitch": "FS4",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "THRESH",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013186,
+     "name": "LEVEL",
+     "kind": "knob",
+     "raw": 0.3562,
+     "display": "36%"
+    }
+   ]
+  },
+  {
+   "fx": 3,
+   "slot": 6,
+   "model_id": 34209817,
+   "empty": false,
+   "name": "Growler",
+   "category": "Filter",
+   "category_key": "filter",
+   "enabled": true,
+   "zone": "b_pre",
+   "order": 1,
+   "footswitch": "FS3",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "SPEED",
+     "kind": "knob",
+     "raw": 0.0497,
+     "display": "0.8 Hz"
+    },
+    {
+     "id": 1058013185,
+     "name": "FREQ",
+     "kind": "knob",
+     "raw": 0.29,
+     "display": "29%"
+    },
+    {
+     "id": 1058013186,
+     "name": "Q",
+     "kind": "knob",
+     "raw": 0.68,
+     "display": "68%"
+    },
+    {
+     "id": 1058013187,
+     "name": "PITCH",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.65,
+     "display": "65%"
+    }
+   ]
+  },
+  {
+   "fx": 4,
+   "slot": 7,
+   "model_id": 34471935,
+   "empty": true,
+   "name": "(empty)",
+   "category": null,
+   "category_key": null,
+   "enabled": false,
+   "zone": "pre",
+   "order": 0,
+   "footswitch": "FS2",
+   "tempo_sync": 0,
+   "params": []
+  },
+  {
+   "fx": 5,
+   "slot": 8,
+   "model_id": 33554446,
+   "empty": false,
+   "name": "Tube Comp",
+   "category": "Dynamics",
+   "category_key": "dynamics",
+   "enabled": true,
+   "zone": "post",
+   "order": 5,
+   "footswitch": "FS8",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "THRESH",
+     "kind": "knob",
+     "raw": 0.75,
+     "display": "75%"
+    },
+    {
+     "id": 1058013186,
+     "name": "LEVEL",
+     "kind": "knob",
+     "raw": 0.3962,
+     "display": "40%"
+    }
+   ]
+  },
+  {
+   "fx": 6,
+   "slot": 9,
+   "model_id": 34209817,
+   "empty": false,
+   "name": "Growler",
+   "category": "Filter",
+   "category_key": "filter",
+   "enabled": true,
+   "zone": "a_pre",
+   "order": 3,
+   "footswitch": "FS1",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "SPEED",
+     "kind": "knob",
+     "raw": 0.0497,
+     "display": "0.8 Hz"
+    },
+    {
+     "id": 1058013185,
+     "name": "FREQ",
+     "kind": "knob",
+     "raw": 0.29,
+     "display": "29%"
+    },
+    {
+     "id": 1058013186,
+     "name": "Q",
+     "kind": "knob",
+     "raw": 0.68,
+     "display": "68%"
+    },
+    {
+     "id": 1058013187,
+     "name": "PITCH",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    }
+   ]
+  },
+  {
+   "fx": 7,
+   "slot": 10,
+   "model_id": 34471935,
+   "empty": true,
+   "name": "(empty)",
+   "category": null,
+   "category_key": null,
+   "enabled": false,
+   "zone": "post",
+   "order": 7,
+   "footswitch": "FS7",
+   "tempo_sync": 6,
+   "params": [],
+   "tempo_sync_label": "1/4 (dot)"
+  },
+  {
+   "fx": 8,
+   "slot": 11,
+   "model_id": 33554446,
+   "empty": false,
+   "name": "Tube Comp",
+   "category": "Dynamics",
+   "category_key": "dynamics",
+   "enabled": true,
+   "zone": "a_pre",
+   "order": 4,
+   "footswitch": "FS5",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "THRESH",
+     "kind": "knob",
+     "raw": 0.85,
+     "display": "85%"
+    },
+    {
+     "id": 1058013186,
+     "name": "LEVEL",
+     "kind": "knob",
+     "raw": 0.3,
+     "display": "30%"
+    }
+   ]
+  }
+ ],
+ "path": {
+  "pre": [],
+  "a_pre": [
+   6,
+   8
+  ],
+  "b_pre": [
+   3,
+   2
+  ],
+  "a_post": [],
+  "b_post": [],
+  "post": [
+   5
+  ]
+ },
+ "path_text": "{ A: Growler > Tube Comp | B: Growler > Tube Comp } > Mixer > [Amp A: Class A-15 + 4x12 Greenback 25] > Tube Comp"
+}

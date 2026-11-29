@@ -1,0 +1,536 @@
+{
+ "setlist": 2,
+ "setlist_name": "Songs / Style",
+ "preset": 27,
+ "slot": "07D",
+ "name": "MasterPuppetSolo",
+ "tempo_bpm": 113.21,
+ "inputs": {
+  "input1": {
+   "value": 7,
+   "label": "Guit+Aux+Varx"
+  },
+  "input2": {
+   "value": 0,
+   "label": "Same"
+  },
+  "guitar_in_z": {
+   "value": 7,
+   "label": "1M"
+  }
+ },
+ "mixer": {
+  "a": {
+   "level_db": 0.0,
+   "pan": -1.0
+  },
+  "b": {
+   "level_db": 0.0,
+   "pan": 1.0
+  }
+ },
+ "amps": [
+  {
+   "path": "A",
+   "slot": 0,
+   "model_id": 458760,
+   "empty": false,
+   "name": "Hiway 100",
+   "enabled": true,
+   "params": [
+    {
+     "id": 1058013187,
+     "name": "DRIVE",
+     "raw": 0.6735,
+     "display": "67%"
+    },
+    {
+     "id": 1058013184,
+     "name": "BASS",
+     "raw": 0.2522,
+     "display": "25%"
+    },
+    {
+     "id": 1058013185,
+     "name": "MID",
+     "raw": 0.7175,
+     "display": "72%"
+    },
+    {
+     "id": 1058013186,
+     "name": "TREBLE",
+     "raw": 0.7175,
+     "display": "72%"
+    },
+    {
+     "id": 1058013188,
+     "name": "PRESENCE",
+     "raw": 0.4575,
+     "display": "46%"
+    },
+    {
+     "id": 1058013189,
+     "name": "CH VOL",
+     "raw": 0.4916,
+     "display": "49%"
+    },
+    {
+     "id": 1058013195,
+     "name": "MASTER",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013192,
+     "name": "SAG",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013191,
+     "name": "HUM",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013193,
+     "name": "BIAS",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013194,
+     "name": "BIAS X",
+     "raw": 0.5,
+     "display": "50%"
+    }
+   ],
+   "cab": {
+    "slot": 1,
+    "model_id": 17235980,
+    "name": "4x12 Hiway",
+    "mic": {
+     "value": 4,
+     "label": "4038 Ribbon"
+    },
+    "er": 0.1,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 87,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 89,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 91,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 93,
+      "raw": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "path": "B",
+   "slot": 2,
+   "model_id": 524287,
+   "empty": true,
+   "name": "(none)",
+   "enabled": false,
+   "params": [],
+   "cab": {
+    "slot": 3,
+    "model_id": 17235973,
+    "name": "1x12 Blue Bell",
+    "mic": {
+     "value": 0,
+     "label": "57 On Axis"
+    },
+    "er": 0.4,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 88,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 90,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 92,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 94,
+      "raw": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "amp_position": "pre",
+ "fx": [
+  {
+   "fx": 1,
+   "slot": 4,
+   "model_id": 34144259,
+   "empty": false,
+   "name": "Smart Harmony",
+   "category": "Pitch",
+   "category_key": "pitch",
+   "enabled": true,
+   "zone": "pre",
+   "order": 7,
+   "footswitch": "FS6",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1056970753,
+     "name": "KEY",
+     "kind": "menu",
+     "raw": 7,
+     "display": "E"
+    },
+    {
+     "id": 1056970754,
+     "name": "SHIFT",
+     "kind": "menu",
+     "raw": 2,
+     "display": "2"
+    },
+    {
+     "id": 1056970755,
+     "name": "SCALE",
+     "kind": "menu",
+     "raw": 1,
+     "display": "Minor",
+     "controller": "EXP-1",
+     "heel": 0.0,
+     "toe": 0.0
+    },
+    {
+     "id": 1057030145,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.46,
+     "display": "46%"
+    }
+   ]
+  },
+  {
+   "fx": 2,
+   "slot": 5,
+   "model_id": 33554446,
+   "empty": false,
+   "name": "Tube Comp",
+   "category": "Dynamics",
+   "category_key": "dynamics",
+   "enabled": true,
+   "zone": "post",
+   "order": 3,
+   "footswitch": "FS7",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "THRESH",
+     "kind": "knob",
+     "raw": 0.55,
+     "display": "55%"
+    },
+    {
+     "id": 1058013186,
+     "name": "LEVEL",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    }
+   ]
+  },
+  {
+   "fx": 3,
+   "slot": 6,
+   "model_id": 33554449,
+   "empty": false,
+   "name": "Noise Gate",
+   "category": "Dynamics",
+   "category_key": "dynamics",
+   "enabled": true,
+   "zone": "pre",
+   "order": 0,
+   "footswitch": "FS5",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "THRESH",
+     "kind": "knob",
+     "raw": 0.25,
+     "display": "25%"
+    },
+    {
+     "id": 1058013186,
+     "name": "DECAY",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    }
+   ]
+  },
+  {
+   "fx": 4,
+   "slot": 7,
+   "model_id": 33882134,
+   "empty": false,
+   "name": "Heavy Distortion",
+   "category": "Distortion",
+   "category_key": "distortion",
+   "enabled": true,
+   "zone": "pre",
+   "order": 2,
+   "footswitch": "FS1",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "DRIVE",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013186,
+     "name": "BASS",
+     "kind": "knob",
+     "raw": 0.88,
+     "display": "88%"
+    },
+    {
+     "id": 1058013187,
+     "name": "MID",
+     "kind": "knob",
+     "raw": 0.4025,
+     "display": "40%"
+    },
+    {
+     "id": 1058013188,
+     "name": "TREBLE",
+     "kind": "knob",
+     "raw": 0.4038,
+     "display": "40%"
+    },
+    {
+     "id": 1058013189,
+     "name": "OUTPUT",
+     "kind": "knob",
+     "raw": 0.5027,
+     "display": "50%"
+    }
+   ]
+  },
+  {
+   "fx": 5,
+   "slot": 8,
+   "model_id": 33685536,
+   "empty": false,
+   "name": "Ping Pong",
+   "category": "Delay",
+   "category_key": "delay",
+   "enabled": true,
+   "zone": "post",
+   "order": 6,
+   "footswitch": "FS3",
+   "tempo_sync": 6,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "TIME",
+     "kind": "knob",
+     "raw": 0.4813,
+     "display": "973 ms"
+    },
+    {
+     "id": 1058013185,
+     "name": "FDBACK",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013186,
+     "name": "OFFSET",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013187,
+     "name": "SPREAD",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013188,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.35,
+     "display": "35%"
+    }
+   ],
+   "tempo_sync_label": "1/4 (dot)"
+  },
+  {
+   "fx": 6,
+   "slot": 9,
+   "model_id": 33751083,
+   "empty": false,
+   "name": "Dimension",
+   "category": "Modulation",
+   "category_key": "modulation",
+   "enabled": true,
+   "zone": "post",
+   "order": 4,
+   "footswitch": "FS2",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "SW 1",
+     "kind": "menu",
+     "raw": 1.0,
+     "display": "Off"
+    },
+    {
+     "id": 1058013186,
+     "name": "SW 2",
+     "kind": "menu",
+     "raw": 0.0,
+     "display": "On"
+    },
+    {
+     "id": 1058013187,
+     "name": "SW 3",
+     "kind": "menu",
+     "raw": 0.0,
+     "display": "On"
+    },
+    {
+     "id": 1058013188,
+     "name": "SW 4",
+     "kind": "menu",
+     "raw": 0.0,
+     "display": "On"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.3702,
+     "display": "37%"
+    }
+   ]
+  },
+  {
+   "fx": 7,
+   "slot": 10,
+   "model_id": 33816606,
+   "empty": false,
+   "name": "Plate",
+   "category": "Reverb",
+   "category_key": "reverb",
+   "enabled": true,
+   "zone": "post",
+   "order": 5,
+   "footswitch": "FS4",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "DECAY",
+     "kind": "knob",
+     "raw": 0.56,
+     "display": "56%"
+    },
+    {
+     "id": 1058013186,
+     "name": "PRE DELAY",
+     "kind": "knob",
+     "raw": 0.18,
+     "display": "36 ms"
+    },
+    {
+     "id": 1058013187,
+     "name": "TONE",
+     "kind": "knob",
+     "raw": 0.2,
+     "display": "20%"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.19,
+     "display": "19%"
+    }
+   ]
+  },
+  {
+   "fx": 8,
+   "slot": 11,
+   "model_id": 34013188,
+   "empty": false,
+   "name": "Volume Pedal",
+   "category": "Volume / Pan",
+   "category_key": "volume",
+   "enabled": false,
+   "zone": "pre",
+   "order": 1,
+   "footswitch": "EXP toe switch",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "VOLUME",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%",
+     "controller": "EXP-2",
+     "heel": 0.0,
+     "toe": 1.0
+    }
+   ]
+  }
+ ],
+ "path": {
+  "pre": [
+   3,
+   8,
+   4,
+   1
+  ],
+  "a_pre": [],
+  "b_pre": [],
+  "a_post": [],
+  "b_post": [],
+  "post": [
+   2,
+   6,
+   7,
+   5
+  ]
+ },
+ "path_text": "Noise Gate > Volume Pedal (off) > Heavy Distortion > Smart Harmony > [Amp A: Hiway 100 + 4x12 Hiway] > Mixer > Tube Comp > Dimension > Plate > Ping Pong"
+}

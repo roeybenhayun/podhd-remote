@@ -1,0 +1,509 @@
+{
+ "setlist": 1,
+ "setlist_name": "FX Heavy",
+ "preset": 31,
+ "slot": "08D",
+ "name": "Ritual",
+ "tempo_bpm": 47.0,
+ "inputs": {
+  "input1": {
+   "value": 7,
+   "label": "Guit+Aux+Varx"
+  },
+  "input2": {
+   "value": 0,
+   "label": "Same"
+  },
+  "guitar_in_z": {
+   "value": 7,
+   "label": "1M"
+  }
+ },
+ "mixer": {
+  "a": {
+   "level_db": 6.5,
+   "pan": -1.0
+  },
+  "b": {
+   "level_db": 6.0,
+   "pan": 1.0
+  }
+ },
+ "amps": [
+  {
+   "path": "A",
+   "slot": 0,
+   "model_id": 524287,
+   "empty": true,
+   "name": "(none)",
+   "enabled": false,
+   "params": [],
+   "cab": {
+    "slot": 1,
+    "model_id": 17235974,
+    "name": "2x12 Blackface Dbl",
+    "mic": {
+     "value": 0,
+     "label": "57 On Axis"
+    },
+    "er": 0.05,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 87,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 89,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 91,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 93,
+      "raw": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "path": "B",
+   "slot": 2,
+   "model_id": 524287,
+   "empty": true,
+   "name": "(none)",
+   "enabled": false,
+   "params": [],
+   "cab": {
+    "slot": 3,
+    "model_id": 17235974,
+    "name": "2x12 Blackface Dbl",
+    "mic": {
+     "value": 0,
+     "label": "57 On Axis"
+    },
+    "er": 0.05,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 88,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 90,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 92,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 94,
+      "raw": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "amp_position": "pre",
+ "fx": [
+  {
+   "fx": 1,
+   "slot": 4,
+   "model_id": 33751085,
+   "empty": false,
+   "name": "Pitch Vibrato",
+   "category": "Modulation",
+   "category_key": "modulation",
+   "enabled": true,
+   "zone": "a_pre",
+   "order": 4,
+   "footswitch": "FS1",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "SPEED",
+     "kind": "knob",
+     "raw": 0.296,
+     "display": "4.5 Hz"
+    },
+    {
+     "id": 1058013185,
+     "name": "DEPTH",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013186,
+     "name": "RISE",
+     "kind": "knob",
+     "raw": 0.16,
+     "display": "16%"
+    },
+    {
+     "id": 1058013187,
+     "name": "VOLSNS",
+     "kind": "knob",
+     "raw": 0.01,
+     "display": "1%"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    }
+   ]
+  },
+  {
+   "fx": 2,
+   "slot": 5,
+   "model_id": 33685553,
+   "empty": false,
+   "name": "Echo Platter Dry",
+   "category": "Delay",
+   "category_key": "delay",
+   "enabled": true,
+   "zone": "post",
+   "order": 6,
+   "footswitch": "FS2",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "TIME",
+     "kind": "knob",
+     "raw": 0.1298,
+     "display": "277 ms"
+    },
+    {
+     "id": 1058013185,
+     "name": "FDBACK",
+     "kind": "knob",
+     "raw": 0.52,
+     "display": "52%"
+    },
+    {
+     "id": 1058013186,
+     "name": "WOWFLT",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013187,
+     "name": "DRIVE",
+     "kind": "knob",
+     "raw": 0.77,
+     "display": "77%"
+    },
+    {
+     "id": 1058013188,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.8,
+     "display": "80%"
+    }
+   ]
+  },
+  {
+   "fx": 3,
+   "slot": 6,
+   "model_id": 34144258,
+   "empty": false,
+   "name": "Pitch Glide",
+   "category": "Pitch",
+   "category_key": "pitch",
+   "enabled": true,
+   "zone": "b_pre",
+   "order": 5,
+   "footswitch": "FS3",
+   "tempo_sync": 8,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "PITCH",
+     "kind": "knob",
+     "raw": 0.25,
+     "display": "-12 st"
+    },
+    {
+     "id": 1057030145,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.76,
+     "display": "76%"
+    }
+   ],
+   "tempo_sync_label": "1/4 (3)"
+  },
+  {
+   "fx": 4,
+   "slot": 7,
+   "model_id": 34209813,
+   "empty": false,
+   "name": "Throbber",
+   "category": "Filter",
+   "category_key": "filter",
+   "enabled": true,
+   "zone": "b_pre",
+   "order": 7,
+   "footswitch": "FS4",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "SPEED",
+     "kind": "knob",
+     "raw": 0.0973,
+     "display": "1.6 Hz"
+    },
+    {
+     "id": 1058013185,
+     "name": "FREQ",
+     "kind": "knob",
+     "raw": 0.22,
+     "display": "22%"
+    },
+    {
+     "id": 1058013186,
+     "name": "Q",
+     "kind": "knob",
+     "raw": 0.1,
+     "display": "10%"
+    },
+    {
+     "id": 1058013187,
+     "name": "WAVE",
+     "kind": "menu",
+     "raw": 0.0,
+     "display": "Ramp Up"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    }
+   ]
+  },
+  {
+   "fx": 5,
+   "slot": 8,
+   "model_id": 34340877,
+   "empty": false,
+   "name": "Mid Focus EQ",
+   "category": "Preamp + EQ",
+   "category_key": "eq",
+   "enabled": true,
+   "zone": "a_pre",
+   "order": 1,
+   "footswitch": "FS5",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "HP FREQ",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013186,
+     "name": "HP Q",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013187,
+     "name": "LP FREQ",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013188,
+     "name": "LP Q",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013189,
+     "name": "GAIN",
+     "kind": "knob",
+     "raw": 0.8,
+     "display": "80%"
+    }
+   ]
+  },
+  {
+   "fx": 6,
+   "slot": 9,
+   "model_id": 33685539,
+   "empty": false,
+   "name": "Auto-Volume",
+   "category": "Delay",
+   "category_key": "delay",
+   "enabled": true,
+   "zone": "pre",
+   "order": 0,
+   "footswitch": "FS6",
+   "tempo_sync": 2,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "TIME",
+     "kind": "knob",
+     "raw": 0.6455,
+     "display": "1298 ms"
+    },
+    {
+     "id": 1058013185,
+     "name": "FDBACK",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013186,
+     "name": "DEPTH",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013187,
+     "name": "SWELL",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013188,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    }
+   ],
+   "tempo_sync_label": "Whole"
+  },
+  {
+   "fx": 7,
+   "slot": 10,
+   "model_id": 34144258,
+   "empty": false,
+   "name": "Pitch Glide",
+   "category": "Pitch",
+   "category_key": "pitch",
+   "enabled": true,
+   "zone": "a_pre",
+   "order": 2,
+   "footswitch": "FS7",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "PITCH",
+     "kind": "knob",
+     "raw": 0.6458,
+     "display": "7 st"
+    },
+    {
+     "id": 1057030145,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    }
+   ]
+  },
+  {
+   "fx": 8,
+   "slot": 11,
+   "model_id": 34340877,
+   "empty": false,
+   "name": "Mid Focus EQ",
+   "category": "Preamp + EQ",
+   "category_key": "eq",
+   "enabled": true,
+   "zone": "b_pre",
+   "order": 3,
+   "footswitch": "FS8",
+   "tempo_sync": 7,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "HP FREQ",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013186,
+     "name": "HP Q",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013187,
+     "name": "LP FREQ",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013188,
+     "name": "LP Q",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013189,
+     "name": "GAIN",
+     "kind": "knob",
+     "raw": 0.89,
+     "display": "89%"
+    }
+   ],
+   "tempo_sync_label": "1/4"
+  }
+ ],
+ "path": {
+  "pre": [
+   6
+  ],
+  "a_pre": [
+   5,
+   7,
+   1
+  ],
+  "b_pre": [
+   8,
+   3,
+   4
+  ],
+  "a_post": [],
+  "b_post": [],
+  "post": [
+   2
+  ]
+ },
+ "path_text": "Auto-Volume > { A: Mid Focus EQ > Pitch Glide > Pitch Vibrato | B: Mid Focus EQ > Pitch Glide > Throbber } > Mixer > Echo Platter Dry"
+}

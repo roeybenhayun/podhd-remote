@@ -1,0 +1,527 @@
+=== Setlist 1: Best Of HD500 ===
+01A  bass1             Cave > Voice Box > Ping Pong > [Amp A: Tweed B-Man Nrm Pre + 1x12 Gibtone F-Coil] > Mixer
+01B  Spin To Win       Chrome Custom (off) > Volume Pedal > [Amp A: Blackface 'Lux Nrm Pre + 1x12 Blue Bell] > Mixer > Rotary Drum & Horn > Tube Comp > Room (off) > Ping Pong
+01C  `Lux Crunch       Chrome Custom (off) > Tube Drive > [Amp A: Blackface 'Lux Nrm + 1x12 Blackface 'Lux] > Mixer > Analog Chorus > Volume Pedal > Digital Delay > '63 Spring
+01D  Stereo Grind      Noise Gate > Classic Distortion > Studio EQ > Volume Pedal > Panner (off) > { A: [Amp A: Blackface Dbl Nrm + 1x12 Celest 12-H] | B: [Amp B: Blackface 'Lux Nrm + 1x12 Blackface 'Lux] > V-Tron (off) } > Mixer > Seeker (off) > Ping Pong
+02A  Jimi Got Gyped    Red Comp (off) > Weeper (off) > U-Vibe > Octave Fuzz (off) > Facial Fuzz > Volume Pedal > Tape Echo Dry (off) > [Amp A: Brit J-45 Brt + 4x12 Greenback 25] > Mixer > Plate
+02B  Tiny Flight       Boost Comp > Chrome Custom (off) > [Amp A: Blackface 'Lux Nrm + 1x12 Blackface 'Lux] > Mixer > Analog Chorus > Volume Pedal > Digital Delay > '63 Spring
+02C  Roomy             Fassel (off) > Volume Pedal > [Amp A: Gibtone 185 + 1x12 Gibtone F-Coil] > Mixer > Plate
+02D  Perplexed Rodent  Chrome Custom (off) > Classic Distortion > [Amp A: Brit J-45 Brt + 2x12 PhD Ported] > Mixer > Volume Pedal > Dynamic Delay > Plate
+03A  Doctor Crunch     Chrome Custom (off) > Volume Pedal > [Amp A: PhD Motorway + 2x12 PhD Ported] > Mixer > Analog Chorus > Digital Delay
+03B  Perplexed         Line 6 Drive > Conductor (off) > Volume Pedal > [Amp A: Brit J-45 Brt + 4x12 Greenback 25] > Mixer > Mid Focus EQ > Stereo Delay (off) > Plate (off)
+03C  Slap-Happy Blues  Boost Comp > Chrome Custom (off) > Volume Pedal > Digital Delay > [Amp A: Divide 9/15 Pre + 1x12 Celest 12-H] > Mixer
+03D  Uber Wet          Tube Drive > Fassel (off) > [Amp A: Bomber Uber + 4x12 Uber] > Mixer > Mid Focus EQ > Volume Pedal > Digital Delay > Plate
+04A  P-75 Crunch       Volume Pedal (off) > Volume Pedal > Tube Drive > Chrome Custom (off) > [Amp A: Brit P-75 Brt + 4x12 Blackback 30] > Mixer > Mid Focus EQ > Digital Delay > Plate (off)
+04B  Little Man        Tube Comp > Chrome Custom (off) > [Amp A: Super O + 1x12 Gibtone F-Coil] > Mixer > Mid Focus EQ > Volume Pedal > Analog Chorus > Digital Delay
+04C  SprechenSieBlues  Tube Comp > [Amp A: PhD Motorway + 2x12 PhD Ported] > Mixer > Mid Focus EQ > Digital Delay > Plate
+04D  Dutch-Pasadenian  Fassel (off) > Volume Pedal > Tube Drive (off) > Bass Octaver (off) > Analog Flanger (off) > Script Phase (off) > [Amp A: Gibtone 185 + 1x12 Gibtone F-Coil] > Mixer > Ping Pong > Plate
+05A  Tweedy            Screamer > [Amp A: Tweed B-Man Nrm + 4x10 Tweed B-Man] > Mixer > Mid Focus EQ > Graphic EQ > Digital Delay
+05B  Jay See Em        Screamer > Weeper (off) > [Amp A: Brit J-800 + 4x12 Brit T-75] > Mixer > Volume Pedal > Mid Focus EQ (off) > Digital Delay (off)
+05C  Big Hall          Pan > { A: - | B: Mid Focus EQ > Tube Comp > Red Comp } > Mixer > [Amp A: Brit J-45 Brt + 2x12 PhD Ported] > Pitch Vibrato > AC Flanger (off) > Stereo Delay > Hall
+05D  Heavy Chords      Noise Gate > Colorful (off) > { A: [Amp A: Angel F-Ball Pre + 4x12 XXL V-30] | B: [Amp B: Bomber Uber Pre + 4x12 Uber] } > Mixer > Graphic EQ > Volume Pedal > Echo (off) > Ping Pong (off)
+06A  1 Coil Spank      Pan > { A: - | B: Mid Focus EQ > Tube Comp > Red Comp } > Mixer > [Amp A: Tweed B-Man Nrm + 4x10 Tweed B-Man] > Opto Tremolo (off) > Spring > Analog Flanger (off) > Lo Res Delay
+06B  Singing Lead      Noise Gate > Throaty (off) > Tube Drive > Tube Echo > [Amp A: Divide 9/15 Pre + 1x12 Celest 12-H] > Mixer > Plate
+06C  B3PO              Pitch Glide > { A: Bass Octaver | B: Pitch Glide } > Mixer > Pitch Vibrato > Tube Drive > Parametric EQ > Rotary Drum > Chamber
+06D  Filter Trem       Boost Comp > Octave Fuzz (off) > Seeker > Pattern Tremolo > Digital Delay (off) > Digital Dly w/Mod > [Amp A: Class A-30 TB + 2x12 Silver Bell] > Mixer
+07A  My Bad            Boost Comp > Volume Pedal > { A: Digital Delay > Digital Dly w/Mod > Room | B: Volume Pedal > Octo } > Mixer > [Amp A: Class A-30 TB + 2x12 Silver Bell] > Tube Comp
+07B  Mysterious Wei    Noise Gate > Slow Filter > Screamer > Digital Dly w/Mod > Analog Flanger > Plate > Mixer > [Amp A: Class A-30 TB + 2x12 Silver Bell] > Volume Pedal > Tube Comp
+07C  Salt & Pep Pep    Noise Gate > Chrome Custom (off) > Volume Pedal > Tube Comp > { A: [Amp A: Brit P-75 Brt + 4x12 Blackback 30] | B: [Amp B: Divide 9/15 Pre + 1x12 Celest 12-H] } > Mixer > Mid Focus EQ > Graphic EQ > Lo Res Delay (off)
+07D  Clean Platter     Vetta Juice > { A: [Amp A: Blackface Dbl Nrm + 2x12 Blackface Dbl] | B: [Amp B: Hiway 100 + 4x12 Hiway] } > Mixer > Studio EQ > Plate > Echo Platter Dry
+08A  MasterPuppetSolo  Noise Gate > Volume Pedal (off) > Heavy Distortion > Smart Harmony > [Amp A: Hiway 100 + 4x12 Hiway] > Mixer > Tube Comp > Dimension > Plate > Ping Pong
+08B  Class A Glide     Boost Comp > Screamer (off) > Pitch Glide > Digital Delay > Digital Dly w/Mod > [Amp A: Class A-30 TB + 2x12 Silver Bell] > Mixer > Octo
+08C  Ambient Crunch    Chrome Custom (off) > Volume Pedal > Panner > { A: [Amp A: Blackface 'Lux Nrm + 1x12 Blackface 'Lux] | B: [Amp B: Gibtone 185 + 1x12 Gibtone F-Coil] } > Mixer > Studio EQ > Stereo Delay > Barberpole Phaser (off) > Stereo Delay
+08D  70's Quack        Hard Gate > Q Filter (off) > { A: [Amp A: Bomber Uber + 4x12 Uber] > Voice Box > Tube Comp | B: Tron Up > Pitch Vibrato > [Amp B: Brit J-800 + 4x12 Brit T-75] } > Mixer > Barberpole Phaser > Stereo Delay (off)
+09A  Cuss And Blood    Vetta Wah (off) > Volume Pedal > Noise Gate > Color Drive > { A: [Amp A: Brit J-45 Brt + 4x12 Greenback 25] | B: [Amp B: PhD Motorway + 2x12 PhD Ported] } > Mixer > Plate
+09B  Toner Rock        Chrome Custom (off) > Volume Pedal > { A: [Amp A: Blackface 'Lux Nrm + 1x12 Blackface 'Lux] | B: [Amp B: Gibtone 185 + 1x12 Gibtone F-Coil] } > Mixer > Studio EQ
+09C  Pwr Chords        { A: Auto-Volume > Octisynth > Opto Tremolo > Facial Fuzz > [Amp A: PhD Motorway Pre + 2x12 Blackface Dbl] > Panner | B: Synth String > Heavy Distortion } > Mixer > '63 Spring
+09D  Creamy Studio     Fassel (off) > Tube Drive > Analog Chorus (off) > { A: [Amp A: Brit J-45 Brt Pre + 4x12 Greenback 25] | B: [Amp B: Brit J-45 Brt Pre + 4x12 Greenback 25] } > Mixer > Tube Comp > Volume Pedal > Room > Plate
+10A  Nite-Donkey       Noise Gate > Screamer > { A: [Amp A: Brit J-800 + 4x12 Brit T-75] | B: [Amp B: Angel F-Ball + 4x12 XXL V-30] } > Mixer > Mid Focus EQ > Voice Box > Sweep Echo Dry
+10B  Country Slapback  Pan > Opto Tremolo (off) > { A: Screamer (off) | B: Mid Focus EQ > Tube Comp > Red Comp } > Mixer > [Amp A: PhD Motorway + 2x12 PhD Ported] > Lo Res Delay > Particle Verb (off)
+10C  Pitch Slap        Noise Gate > Fassel (off) > Bass Octaver (off) > { A: Digital Delay > Pitch Glide | B: Digital Delay (off) } > Mixer > [Amp A: Angel F-Ball + 4x12 Hiway] > Tube Comp > Volume Pedal
+10D  Namaste           Tube Comp > Pitch Glide (off) > { A: Smart Harmony | B: Smart Harmony > [Amp B: Super O Pre (off) + 1x(6x9)Super O] } > Mixer > Stereo Delay > Octo > Barberpole Phaser > Digital Dly w/Mod
+11A  Plugged In Baby   Noise Gate > Octave Fuzz > Classic Distortion > Digital Delay (off) > Pitch Glide (off) > Digital Delay (off) > Digital Dly w/Mod (off) > [Amp A: Class A-30 TB + 2x12 Silver Bell] > Mixer > Volume Pedal
+11B  The Fury          Noise Gate > Volume Pedal > Overdrive > [Amp A: Brit J-800 + 4x12 Brit T-75] > Mixer > Smart Harmony > Plate
+11C  Ball Of Fire      [Amp A: Angel F-Ball + 4x12 XXL V-30] > Mixer > Mid Focus EQ > Digital Delay
+11D  C64               Pattern Tremolo (off) > Panner > { A: Smart Harmony | B: Smart Harmony } > Mixer > Octave Fuzz > Classic Distortion > Barberpole Phaser > Ping Pong
+12A  Otherness         Synth String > Tube Comp > Panner > { A: Smart Harmony | B: Smart Harmony } > Mixer > Octo > Stereo Delay > Barberpole Phaser
+12B  Slim Pickin'      Volume Pedal > '63 Spring > Digital Delay > Tube Comp > [Amp A: Blackface Dbl Nrm + 2x12 Blackface Dbl] > Mixer
+12C  Duffy`s Cult      Weeper (off) > Volume Pedal > Screamer (off) > Tri Chorus (off) > [Amp A: Brit J-800 + 4x12 Brit T-75] > Mixer > Digital Delay (off) > Room
+12D  80's G-Synth      Synth-O-Matic > { A: Pitch Glide | B: Bass Octaver } > Mixer > Barberpole Phaser (off) > Pitch Vibrato > Dimension > Cave > Stereo Delay
+13A  Desert Plate      Throaty (off) > Volume Pedal > { A: Facial Fuzz (off) | B: Octave Fuzz } > Mixer > [Amp A: Gibtone 185 + 1x12 Gibtone F-Coil] > Tube Comp > Plate
+13B  Old Tape          Vetta Wah (off) > Volume Pedal > Spring > Opto Tremolo > Tube Echo > [Amp A: PhD Motorway + 2x12 PhD Ported] > Mixer
+13C  Vocal Synth       Noise Gate > Tube Comp > Synth-O-Matic > Bass Octaver > Volume Pedal > [Amp A: Blackface Dbl Nrm + 2x12 PhD Ported] > Mixer > Throaty (off) > Voice Box > Stereo Delay
+13D  PedalVerb         Boost Comp > Dimension > { A: Digital Dly w/Mod > Spring | B: Barberpole Phaser > Volume Pedal > Particle Verb } > Mixer > [Amp A: Tweed B-Man Nrm Pre + 4x12 Tread V-30] > Tube Comp
+14A  Slow Solo String  Noise Gate > Auto-Volume > Cave > Pitch Vibrato > Tube Comp > Volume Pedal > Mixer
+14B  ReleaseTheBeast   Synth String > Bass Octaver > Tron Up > Volume Pedal > Slow Filter > Line 6 Drive > Mixer > Pitch Vibrato > Stereo Delay
+14C  Starfire Unicorn  Volume Pedal (off) > Voice Box > Boost Comp > [Amp A: Class A-30 TB + 1x12 Blue Bell] > { A: Panner > Pitch Glide > Dynamic Delay | B: Digital Delay > Pitch Glide } > Mixer
+14D  Pedal Drone G#m   { A: Classic Distortion > Echo > Tube Comp > Bass Octaver > Smart Harmony > AC Flanger | B: Tube Comp } > Mixer > Stereo Delay
+15A  SFX Skate Park    Noise Gate > Vetta Wah (off) > Volume Pedal > Classic Distortion > Plate > [Amp A: Brit J-800 + 4x12 Brit T-75] > Mixer > Analog Flanger > Ping Pong
+15B  Metaphors         Vetta Wah (off) > Noise Gate > Heavy Distortion > Analog Flanger > { A: [Amp A: Treadplate + 4x12 Tread V-30] | B: [Amp B: Treadplate + 4x12 Tread V-30] } > Mixer > Volume Pedal
+15C  Musicom           Fassel (off) > Volume Pedal > Tube Drive > [Amp A: Brit P-75 Brt + 4x12 Greenback 25] > Mixer > Mid Focus EQ > Tube Comp (off) > Digital Delay > Plate
+15D  Haunted Toys      Vetta Wah (off) > Volume Pedal > [Amp A: Brit J-800 + 4x12 Brit T-75] > Mixer > Synth-O-Matic > Seeker > Ping Pong > Octo > Tube Comp (off)
+16A  Brass Section     Attack Synth > Octave Fuzz > { A: Pitch Glide | B: Pitch Glide } > Mixer > Volume Pedal > Ping Pong > Cave > Analog Chorus
+16B  Brassy Duo        Tube Comp > { A: Attack Synth > Octave Fuzz > Analog Chorus > Chamber | B: Bass Octaver > Dimension } > Mixer
+16C  Yea-Wah           Classic Distortion > [Amp A: Hiway 100 + 4x12 Hiway] > Mixer > Fassel > Q Filter > Pitch Vibrato (off) > Plate (off) > Tube Comp > Stereo Delay (off)
+16D  Yoy-Yo-Wah        Sub Octave Fuzz > [Amp A: Hiway 100 + 4x12 Hiway] > Mixer > Fassel > Q Filter > Tube Comp > Reverse Delay (off) > Barberpole Phaser (off)
+
+=== Setlist 2: FX Heavy ===
+01A  Old Tape          Vetta Wah (off) > Volume Pedal > Spring > Opto Tremolo > Tube Echo > [Amp A: PhD Motorway + 2x12 PhD Ported] > Mixer
+01B  B3PO              Pitch Glide > { A: Bass Octaver | B: Pitch Glide } > Mixer > Pitch Vibrato > Tube Drive > Parametric EQ > Rotary Drum > Chamber
+01C  Corwin's Crouch   { A: Synth-O-Matic > Pitch Glide > Stereo Delay | B: Synth String > Tube Drive > Bass Octaver } > Mixer > Tron Down > Ping Pong
+01D  PedalVerb         Boost Comp > Dimension > { A: Digital Dly w/Mod > Spring | B: Barberpole Phaser > Volume Pedal > Particle Verb } > Mixer > [Amp A: Tweed B-Man Nrm Pre + 4x12 Tread V-30] > Tube Comp
+02A  Class A Glide     Boost Comp > Screamer (off) > Pitch Glide > Digital Delay > Digital Dly w/Mod > [Amp A: Class A-30 TB + 2x12 Silver Bell] > Mixer > Octo
+02B  Pwr Chords        { A: Auto-Volume > Octisynth > Opto Tremolo > Facial Fuzz > [Amp A: PhD Motorway Pre + 2x12 Blackface Dbl] > Panner | B: Synth String > Heavy Distortion } > Mixer > '63 Spring
+02C  Pitch Slap        Noise Gate > Fassel (off) > Bass Octaver (off) > { A: Digital Delay > Pitch Glide | B: Digital Delay (off) } > Mixer > [Amp A: Angel F-Ball + 4x12 Hiway] > Tube Comp > Volume Pedal
+02D  Slow-Downer EXP2  Red Comp > Volume Pedal > Pitch Glide > [Amp A: Hiway 100 + 4x12 Hiway] > Mixer > Tube Comp > Vetta Wah (off) > Auto-Volume (off)
+03A  Otherness         Synth String > Tube Comp > Panner > { A: Smart Harmony | B: Smart Harmony } > Mixer > Octo > Stereo Delay > Barberpole Phaser
+03B  80's G-Synth      Synth-O-Matic > { A: Pitch Glide | B: Bass Octaver } > Mixer > Barberpole Phaser (off) > Pitch Vibrato > Dimension > Cave > Stereo Delay
+03C  80's G-Synth 2    Synth-O-Matic > { A: Pitch Glide (off) | B: Bass Octaver (off) } > Mixer > Barberpole Phaser (off) > Pitch Vibrato (off) > Dimension > Cave > Stereo Delay
+03D  C64               Pattern Tremolo (off) > Panner > { A: Smart Harmony | B: Smart Harmony } > Mixer > Octave Fuzz > Classic Distortion > Barberpole Phaser > Ping Pong
+04A  Swampy Delay      Volume Pedal > Throaty (off) > Facial Fuzz > [Amp A: Divide 9/15 Pre + (none)] > { A: Lo Res Delay | B: Lo Res Delay } > Mixer > Tube Comp > Phaser
+04B  Moldy But Goodie  Throaty (off) > { A: Facial Fuzz | B: Octave Fuzz } > Mixer > [Amp A: Gibtone 185 + 1x12 Gibtone F-Coil] > Tube Comp > Ring Modulator > Plate
+04C  Slow Shift AMaj   Auto-Volume > { A: Digital Delay > Pitch Glide > Smart Harmony | B: Digital Delay > Smart Harmony } > Mixer > Bias Tremolo (off) > Stereo Delay
+04D  Tape String AMaj  Volume Pedal > Noise Gate (off) > Auto-Volume > { A: Smart Harmony | B: Pitch Glide } > Mixer > Tube Comp > Echo Platter Dry
+05A  Ramp Down EXP1    Volume Pedal (off) > [Amp A: Gibtone 185 + 1x12 Gibtone F-Coil] > { A: Throbber > Analog Echo | B: - } > Mixer
+05B  Octave Dance      { A: Volume Pedal > Pitch Glide > Digital Dly w/Mod > Weeper (off) > Digital Delay | B: Digital Delay > Analog Dly w/Mod } > Mixer > [Amp A: Divide 9/15 + 1x12 Celest 12-H] > Tube Comp
+05C  Filter Trem       Boost Comp > Octave Fuzz (off) > Seeker > Pattern Tremolo > Digital Delay (off) > Digital Dly w/Mod > [Amp A: Class A-30 TB + 2x12 Silver Bell] > Mixer
+05D  Vocal Synth       Noise Gate > Tube Comp > Synth-O-Matic > Bass Octaver > Volume Pedal > [Amp A: Blackface Dbl Nrm + 2x12 PhD Ported] > Mixer > Throaty (off) > Voice Box > Stereo Delay
+06A  Namaste           Tube Comp > Pitch Glide (off) > { A: Smart Harmony | B: Smart Harmony > [Amp B: Super O Pre (off) + 1x(6x9)Super O] } > Mixer > Stereo Delay > Octo > Barberpole Phaser > Digital Dly w/Mod
+06B  Nite-Donkey       Noise Gate > Screamer > { A: [Amp A: Brit J-800 + 4x12 Brit T-75] | B: [Amp B: Angel F-Ball + 4x12 XXL V-30] } > Mixer > Mid Focus EQ > Voice Box > Sweep Echo Dry
+06C  Essence Lead      Octave Fuzz > Volume Pedal > Tube Echo > Pitch Vibrato (off) > Bias Tremolo > [Amp A: Class A-30 TB + 2x12 Silver Bell] > { A: - | B: '63 Spring > Tube Comp } > Mixer
+06D  Pedal Drone G#m   { A: Classic Distortion > Echo > Tube Comp > Bass Octaver > Smart Harmony > AC Flanger | B: Tube Comp } > Mixer > Stereo Delay
+07A  Sci Fi            Vetta Wah (off) > Volume Pedal > Ring Modulator > Lo Res Delay > Cave > [Amp A: Brit P-75 Brt + 4x12 Blackback 30] > Mixer > Tube Comp > Spin Cycle
+07B  KLAATU Rocks OuT  Chrome (off) > { A: Pitch Glide > Tube Echo | B: Pitch Glide } > Mixer > [Amp A: Brit J-800 + 4x12 Brit T-75] > Volume Pedal > Barberpole Phaser > Dynamic Delay > Tube Comp
+07C  Slow Solo String  Noise Gate > Auto-Volume > Cave > Pitch Vibrato > Tube Comp > Volume Pedal > Mixer
+07D  Tape String       Auto-Volume > Panner > { A: Pitch Glide | B: Pitch Glide } > Mixer > Tube Comp > Volume Pedal > Tube Echo Dry > Pitch Vibrato
+08A  Banana Bass       Tube Comp > Synth-O-Matic > Classic Distortion > { A: [Amp A: Hiway 100 + 4x12 Hiway] | B: [Amp B: Super O Pre + 4x12 Greenback 25] } > Mixer > Tube Comp > Voice Box
+08B  Dragonfly         Tube Comp > Synth-O-Matic > Pattern Tremolo (off) > Panner > { A: Smart Harmony | B: Smart Harmony } > Mixer > Barberpole Phaser > Ping Pong
+08C  Wham Me           Boost Comp > Screamer > Color Drive > Pitch Glide > Volume Pedal (off) > Digital Delay > Digital Dly w/Mod > [Amp A: PhD Motorway + 2x12 PhD Ported] > Mixer
+08D  Ritual            Auto-Volume > { A: Mid Focus EQ > Pitch Glide > Pitch Vibrato | B: Mid Focus EQ > Pitch Glide > Throbber } > Mixer > Echo Platter Dry
+09A  Ritual 2          { A: Pitch Glide > Pitch Vibrato > Throbber | B: Mid Focus EQ > Pitch Glide > Pattern Tremolo > Digital Delay } > Mixer > Plate
+09B  Brass             Noise Gate > Auto-Volume > Tri Chorus > Echo Platter > 4 Band Shift EQ > Pitch Glide > Volume Pedal > Mixer > Tube Comp
+09C  Brass Lead        Auto-Volume > { A: Pitch Glide | B: Pitch Glide } > Mixer > Tube Comp > Tri Chorus > Volume Pedal
+09D  Brassy Duo        Tube Comp > { A: Attack Synth > Octave Fuzz > Analog Chorus > Chamber | B: Bass Octaver > Dimension } > Mixer
+10A  Brass Section     Attack Synth > Octave Fuzz > { A: Pitch Glide | B: Pitch Glide } > Mixer > Volume Pedal > Ping Pong > Cave > Analog Chorus
+10B  Maj7 Pizzaz       Volume Pedal > { A: Digital Delay > Pitch Glide > Pitch Glide > Room | B: Digital Delay > Pitch Glide > Slow Filter } > Mixer
+10C  Tape Tron 3rd     Tube Comp > Auto-Volume > { A: Pitch Glide > Pitch Vibrato > Slow Filter | B: Mid Focus EQ > Pitch Glide } > Mixer > Echo Platter Dry
+10D  Adam 12           Vetta Wah (off) > Octisynth > { A: [Amp A: Angel F-Ball + 2x12 Blackface Dbl] | B: [Amp B: Treadplate + 1x12 Gibtone F-Coil] } > Mixer > Volume Pedal > Room
+11A  SID               Pitch Glide > Panner > { A: Smart Harmony | B: Smart Harmony } > Mixer > Octave Fuzz > Classic Distortion > Barberpole Phaser > Ping Pong
+11B  Starfire Unicorn  Volume Pedal (off) > Voice Box > Boost Comp > [Amp A: Class A-30 TB + 1x12 Blue Bell] > { A: Panner > Pitch Glide > Dynamic Delay | B: Digital Delay > Pitch Glide } > Mixer
+11C  Mysterious Wei    Noise Gate > Slow Filter > Screamer > Digital Dly w/Mod > Analog Flanger > Plate > Mixer > [Amp A: Class A-30 TB + 2x12 Silver Bell] > Volume Pedal > Tube Comp
+11D  Cocteau Tones     Pan > Opto Tremolo (off) > { A: - | B: Mid Focus EQ > Tube Comp > Red Comp } > Mixer > [Amp A: Blackface Dbl Vib + 2x12 Blackface Dbl] > Dimension > Lo Res Delay > Particle Verb
+12A  Yea-Wah           Classic Distortion > [Amp A: Hiway 100 + 4x12 Hiway] > Mixer > Fassel > Q Filter > Pitch Vibrato (off) > Plate (off) > Tube Comp > Stereo Delay (off)
+12B  Yoy-Yo-Wah        Sub Octave Fuzz > [Amp A: Hiway 100 + 4x12 Hiway] > Mixer > Fassel > Q Filter > Tube Comp > Reverse Delay (off) > Barberpole Phaser (off)
+12C  SFX Skate Park    Noise Gate > Vetta Wah (off) > Volume Pedal > Classic Distortion > Plate > [Amp A: Brit J-800 + 4x12 Brit T-75] > Mixer > Analog Flanger > Ping Pong
+12D  Urban Decay       Vetta Wah (off) > Volume Pedal > Dimension (off) > Octo > [Amp A: Brit P-75 Brt + 4x12 Blackback 30] > Mixer > Seeker (off) > Digital Delay
+13A  Swamp Brew        Vetta Wah (off) > Volume Pedal > Screamer (off) > Tape Echo > [Amp A: Divide 9/15 + 1x12 Celest 12-H] > Mixer > Tube Comp > Obi Wah (off) > Plate
+13B  Bad Octave Tweak  Vetta Wah (off) > Volume Pedal > Pitch Glide > [Amp A: Tweed B-Man Nrm + 4x10 Tweed B-Man] > Mixer > Analog Chorus > Digital Delay > Room (off)
+13C  H2O2              Noise Gate > Vetta Wah (off) > Volume Pedal > [Amp A: Brit J-800 + 4x12 Brit T-75] > Mixer > Jet Fuzz > Tube Comp > Obi Wah > Lo Res Delay > Octo
+13D  Nasal Synth       Vetta Wah (off) > Volume Pedal > Synth-O-Matic > Voice Box > [Amp A: Brit P-75 Brt Pre + 4x12 Blackback 30] > Mixer > Ping Pong (off) > Octo
+14A  Plugged In Baby   Noise Gate > Octave Fuzz > Classic Distortion > Digital Delay (off) > Pitch Glide (off) > Digital Delay (off) > Digital Dly w/Mod (off) > [Amp A: Class A-30 TB + 2x12 Silver Bell] > Mixer > Volume Pedal
+14B  Synth Octave Up   Tube Drive > Attack Synth > Attack Synth > [Amp A: Angel F-Ball + 4x12 XXL V-30] > Mixer > Digital Delay > Room
+14C  Lofi Style        Noise Gate > Vetta Wah (off) > Volume Pedal > Red Comp > Opto Tremolo > Tape Echo > [Amp A: Gibtone 185 + 1x12 Gibtone F-Coil] > Mixer > Chamber
+14D  Ham Radio         Vetta Wah (off) > Volume Pedal > Color Drive (off) > Pattern Tremolo > Sweep Echo > Plate > [Amp A: Brit P-75 Brt + 4x12 Blackback 30] > Mixer
+15A  The Fury          Noise Gate > Volume Pedal > Overdrive > [Amp A: Brit J-800 + 4x12 Brit T-75] > Mixer > Smart Harmony > Plate
+15B  Haunted Toys      Vetta Wah (off) > Volume Pedal > [Amp A: Brit J-800 + 4x12 Brit T-75] > Mixer > Synth-O-Matic > Seeker > Ping Pong > Octo > Tube Comp (off)
+15C  70's Quack        Hard Gate > Q Filter (off) > { A: [Amp A: Bomber Uber + 4x12 Uber] > Voice Box > Tube Comp | B: Tron Up > Pitch Vibrato > [Amp B: Brit J-800 + 4x12 Brit T-75] } > Mixer > Barberpole Phaser > Stereo Delay (off)
+15D  W O A Festival    Noise Gate > Vetta Wah (off) > Volume Pedal > Facial Fuzz > Plate > [Amp A: Angel F-Ball + 4x12 XXL V-30] > Mixer > Spin Cycle > Digital Dly w/Mod
+16A  Sci Fi TV         Vetta Wah (off) > Volume Pedal > Ring Modulator > Auto-Volume > Cave > [Amp A: Brit P-75 Brt + 4x12 Blackback 30] > Mixer > Spin Cycle
+16B  ReleaseTheBeast   Synth String > Bass Octaver > Tron Up > Volume Pedal > Slow Filter > Line 6 Drive > Mixer > Pitch Vibrato > Stereo Delay
+16C  Synth Pulse       Noise Gate > Vetta Wah (off) > Volume Pedal > Plate > [Amp A: Super O + 1x(6x9)Super O] > Mixer > Synth String > Tube Comp > Opto Tremolo > Sweep Echo (off)
+16D  Purple Doves      Pitch Glide > Analog Flanger > [Amp A: Treadplate Pre + 4x12 Tread V-30] > Mixer
+
+=== Setlist 3: Songs / Style ===
+01A  bass1             Cave (off) > [Amp A: Tweed B-Man Nrm Pre + 4x12 Greenback 25] > Mixer
+01B  Big Hall          Pan > { A: - | B: Mid Focus EQ > Tube Comp > Red Comp } > Mixer > [Amp A: Brit J-45 Brt + 2x12 PhD Ported] > Pitch Vibrato > AC Flanger (off) > Stereo Delay > Hall
+01C  Singing Lead      Noise Gate > Throaty (off) > Tube Drive > Tube Echo > [Amp A: Divide 9/15 Pre + 1x12 Celest 12-H] > Mixer > Plate
+01D  Metal             Noise Gate > Screamer > [Amp A: Treadplate + 4x12 Tread V-30] > Mixer > Studio EQ > Dynamic Delay > '63 Spring
+02A  Jimi Got Gyped    Red Comp (off) > Weeper (off) > U-Vibe > Octave Fuzz (off) > Facial Fuzz > Volume Pedal > Tape Echo Dry (off) > [Amp A: Brit J-45 Brt + 4x12 Greenback 25] > Mixer > Plate
+02B  Tiny Flight       Boost Comp > Chrome Custom (off) > [Amp A: Blackface 'Lux Nrm + 1x12 Blackface 'Lux] > Mixer > Analog Chorus > Volume Pedal > Digital Delay > '63 Spring
+02C  My Bad            Boost Comp > Volume Pedal > { A: Digital Delay > Digital Dly w/Mod > Room | B: Volume Pedal > Octo } > Mixer > [Amp A: Class A-30 TB + 2x12 Silver Bell] > Tube Comp
+02D  Mysterious Wei    Noise Gate > Slow Filter > Screamer > Digital Dly w/Mod > Analog Flanger > Plate > Mixer > [Amp A: Class A-30 TB + 2x12 Silver Bell] > Volume Pedal > Tube Comp
+03A  1 Coil Spank      Pan > { A: - | B: Mid Focus EQ > Tube Comp > Red Comp } > Mixer > [Amp A: Tweed B-Man Nrm + 4x10 Tweed B-Man] > Opto Tremolo (off) > Spring > Analog Flanger (off) > Lo Res Delay
+03B  Cocteau Tones     Pan > Opto Tremolo (off) > { A: - | B: Mid Focus EQ > Tube Comp > Red Comp } > Mixer > [Amp A: Blackface Dbl Vib + 2x12 Blackface Dbl] > Dimension > Lo Res Delay > Particle Verb
+03C  Purple Doves      Pitch Glide > Analog Flanger > [Amp A: Treadplate Pre + 4x12 Tread V-30] > Mixer
+03D  Dutch-Pasadenian  Fassel (off) > Volume Pedal > Tube Drive (off) > Bass Octaver (off) > Analog Flanger (off) > Script Phase (off) > [Amp A: Gibtone 185 + 1x12 Gibtone F-Coil] > Mixer > Ping Pong > Plate
+04A  Canterbury Lead   Volume Pedal > Chrome Custom (off) > Noise Gate > Tube Comp > Tube Drive > Mid Focus EQ > [Amp A: Hiway 100 + 2x12 Silver Bell] > Mixer > Chamber > Stereo Delay (off)
+04B  Irish Tour        Blue Comp Treb (off) > Boost Comp (off) > Noise Gate (off) > Colorful (off) > Tile > { A: [Amp A: Class A-30 TB + 2x12 Silver Bell] | B: [Amp B: Class A-30 TB + 2x12 Silver Bell] } > Mixer > Volume Pedal
+04C  Rumbled           Vetta Wah (off) > Volume Pedal > Spring > Opto Tremolo > Tape Echo (off) > Plate > [Amp A: Blackface Dbl Nrm + 2x12 Blackface Dbl] > Mixer
+04D  Dual Treads       Noise Gate > Weeper (off) > { A: [Amp A: Treadplate + 4x12 Tread V-30] | B: [Amp B: Treadplate + 4x12 XXL V-30] } > Mixer > Plate (off) > Mid Focus EQ > Volume Pedal > Digital Delay (off)
+05A  Tube DI Shimmer   Studio EQ > Vetta Comp > [Amp A: Blackface Dbl Nrm + (none)] > { A: Pitch Glide | B: Pitch Glide } > Mixer > Digital Dly w/Mod > Plate
+05B  Piezo DI          Vetta Comp > Graphic EQ > Mixer > Analog Chorus > Hall
+05C  Essence Lead      Octave Fuzz > Volume Pedal > Tube Echo > Pitch Vibrato (off) > Bias Tremolo > [Amp A: Class A-30 TB + 2x12 Silver Bell] > { A: - | B: '63 Spring > Tube Comp } > Mixer
+05D  Cheap 12-String   Pan > { A: - | B: Mid Focus EQ > Tube Comp > Red Comp > Pitch Glide } > Mixer > [Amp A: Tweed B-Man Nrm + 4x10 Tweed B-Man] > Tube Comp > Analog Flanger > Lo Res Delay (off)
+06A  Breathe Phaser    Weeper (off) > Volume Pedal > Phaser > [Amp A: Blackface Dbl Nrm + 2x12 Blackface Dbl] > Mixer > Echo Platter Dry > '63 Spring
+06B  $ Trem            Weeper (off) > Volume Pedal > Color Drive > Opto Tremolo > [Amp A: Blackface Dbl Nrm + 2x12 Blackface Dbl] > Mixer > '63 Spring
+06C  $ Solo            Fassel (off) > Volume Pedal > Color Drive > Tube Comp > [Amp A: Blackface Dbl Nrm + 2x12 Silver Bell] > Mixer > Echo Platter Dry > Spring
+06D  Dirty 12 String   Chrome Custom (off) > Volume Pedal > Noise Gate > Classic Distortion > Pitch Glide > Digital Delay > [Amp A: Treadplate Pre + 4x12 Tread V-30] > Mixer > Tube Comp
+07A  Duffy`s Cult      Weeper (off) > Volume Pedal > Screamer (off) > Tri Chorus (off) > [Amp A: Brit J-800 + 4x12 Brit T-75] > Mixer > Digital Delay (off) > Room
+07B  Plugged In Baby   Noise Gate > Octave Fuzz > Classic Distortion > Digital Delay (off) > Pitch Glide (off) > Digital Delay (off) > Digital Dly w/Mod (off) > [Amp A: Class A-30 TB + 2x12 Silver Bell] > Mixer > Volume Pedal
+07C  MettalliClean     Conductor (off) > Volume Pedal > [Amp A: Hiway 100 + 4x12 Hiway] > Mixer > Tube Comp > Dimension > Ping Pong > Plate
+07D  MasterPuppetSolo  Noise Gate > Volume Pedal (off) > Heavy Distortion > Smart Harmony > [Amp A: Hiway 100 + 4x12 Hiway] > Mixer > Tube Comp > Dimension > Plate > Ping Pong
+08A  Walking In LA     Noise Gate > Vetta Wah (off) > Volume Pedal > Screamer > Analog Flanger > Digital Delay > [Amp A: Tweed B-Man Nrm + 4x10 Tweed B-Man] > Mixer > Plate
+08B  Slim Pickin'      Volume Pedal > '63 Spring > Digital Delay > Tube Comp > [Amp A: Blackface Dbl Nrm + 2x12 Blackface Dbl] > Mixer
+08C  Blues4Steve       Volume Pedal > Ducking > Analog Echo (off) > Screamer > [Amp A: Blackface 'Lux Nrm + 1x12 Blackface 'Lux] > Mixer
+08D  Lennys' Shadows   Volume Pedal > Studio EQ > Multi-Head Delay (off) > [Amp A: Class A-15 + 1x12 Blue Bell] > Mixer > Analog Chorus (off) > Room
+09A  ReleaseTheBeast   Synth String > Bass Octaver > Tron Up > Volume Pedal > Slow Filter > Line 6 Drive > Mixer > Pitch Vibrato > Stereo Delay
+09B  70's Quack        Hard Gate > Q Filter (off) > { A: [Amp A: Bomber Uber + 4x12 Uber] > Voice Box > Tube Comp | B: Tron Up > Pitch Vibrato > [Amp B: Brit J-800 + 4x12 Brit T-75] } > Mixer > Barberpole Phaser > Stereo Delay (off)
+09C  Turning Into U    Vetta Wah (off) > Volume Pedal > Sub Octave Fuzz > Throbber > Auto-Volume > Plate > [Amp A: Tweed B-Man Nrm + 4x10 Tweed B-Man] > Mixer
+09D  Pedal Steel AMaj  Red Comp > Auto-Volume > [Amp A: PhD Motorway Pre + 2x12 PhD Ported] > { A: Smart Harmony | B: Pitch Glide > Smart Harmony } > Mixer > Stereo Delay
+10A  The Fury          Noise Gate > Volume Pedal > Overdrive > [Amp A: Brit J-800 + 4x12 Brit T-75] > Mixer > Smart Harmony > Plate
+10B  Heavy Moos`Son    Noise Gate > Volume Pedal > { A: Tube Comp > [Amp A: PhD Motorway + 2x12 PhD Ported] | B: Heavy Distortion > [Amp B: Class A-15 + 1x12 Blue Bell] } > Mixer > '63 Spring
+10C  Fish Rising       Weeper (off) > Tube Comp (off) > Volume Pedal > Barberpole Phaser > Stereo Delay > '63 Spring > { A: [Amp A: Hiway 100 Pre + 4x12 Hiway] | B: [Amp B: Brit J-800 + 4x12 Brit T-75] } > Mixer
+10D  Snappy Fingers    Volume Pedal > { A: [Amp A: Class A-15 + 1x12 Blue Bell] | B: Vetta Comp > [Amp B: Class A-30 TB + 1x12 Blue Bell] } > Mixer > Tube Comp > Plate > Analog Dly w/Mod
+11A  Toner Rock        Chrome Custom (off) > Volume Pedal > { A: [Amp A: Blackface 'Lux Nrm + 1x12 Blackface 'Lux] | B: [Amp B: Gibtone 185 + 1x12 Gibtone F-Coil] } > Mixer > Studio EQ
+11B  Country Slapback  Pan > Opto Tremolo (off) > { A: Screamer (off) | B: Mid Focus EQ > Tube Comp > Red Comp } > Mixer > [Amp A: PhD Motorway + 2x12 PhD Ported] > Lo Res Delay > Particle Verb (off)
+11C  Ambient Crunch    Chrome Custom (off) > Volume Pedal > Panner > { A: [Amp A: Blackface 'Lux Nrm + 1x12 Blackface 'Lux] | B: [Amp B: Gibtone 185 + 1x12 Gibtone F-Coil] } > Mixer > Studio EQ > Stereo Delay > Barberpole Phaser (off) > Stereo Delay
+11D  Clean Platter     Vetta Juice > { A: [Amp A: Blackface Dbl Nrm + 2x12 Blackface Dbl] | B: [Amp B: Hiway 100 + 4x12 Hiway] } > Mixer > Studio EQ > Plate > Echo Platter Dry
+12A  Pawn Stars        Chrome Custom (off) > Volume Pedal > { A: [Amp A: Super O + 1x(6x9)Super O] | B: [Amp B: Gibtone 185 + 1x12 Gibtone F-Coil] } > Mixer > Mid Focus EQ > 4 Band Shift EQ
+12B  Desert Plate      Throaty (off) > Volume Pedal > { A: Facial Fuzz (off) | B: Octave Fuzz } > Mixer > [Amp A: Gibtone 185 + 1x12 Gibtone F-Coil] > Tube Comp > Plate
+12C  Heavy Chords      Noise Gate > Colorful (off) > { A: [Amp A: Angel F-Ball Pre + 4x12 XXL V-30] | B: [Amp B: Bomber Uber Pre + 4x12 Uber] } > Mixer > Graphic EQ > Volume Pedal > Echo (off) > Ping Pong (off)
+12D  Ramp Down EXP1    Volume Pedal (off) > [Amp A: Gibtone 185 + 1x12 Gibtone F-Coil] > { A: Throbber > Analog Echo | B: - } > Mixer
+13A  Double            Fassel (off) > Volume Pedal > [Amp A: Blackface Dbl Nrm + 2x12 Blackface Dbl] > Mixer
+13B  Hiway             Fassel (off) > Volume Pedal > [Amp A: Hiway 100 + 4x12 Hiway] > Mixer
+13C  Super-O           Fassel (off) > Volume Pedal > [Amp A: Super O + 1x(6x9)Super O] > Mixer
+13D  Gibtone           Fassel (off) > Volume Pedal > [Amp A: Gibtone 185 + 1x12 Gibtone F-Coil] > Mixer
+14A  B-Man             Fassel (off) > Volume Pedal > [Amp A: Tweed B-Man Nrm + 4x10 Tweed B-Man] > Mixer
+14B  'Lux              Fassel (off) > Volume Pedal > [Amp A: Blackface 'Lux Nrm + 1x12 Blackface 'Lux] > Mixer
+14C  Divide            Fassel (off) > Volume Pedal > [Amp A: Divide 9/15 + 1x12 Celest 12-H] > Mixer
+14D  PhD               Fassel (off) > Volume Pedal > [Amp A: PhD Motorway + 2x12 PhD Ported] > Mixer
+15A  15                Fassel (off) > Volume Pedal > [Amp A: Class A-15 + 1x12 Blue Bell] > Mixer
+15B  30                Fassel (off) > Volume Pedal > [Amp A: Class A-30 TB + 2x12 Silver Bell] > Mixer
+15C  45                Fassel (off) > Volume Pedal > [Amp A: Brit J-45 Brt + 4x12 Greenback 25] > Mixer
+15D  75                Fassel (off) > Volume Pedal > [Amp A: Brit P-75 Brt + 4x12 Blackback 30] > Mixer
+16A  800               Fassel (off) > Volume Pedal > [Amp A: Brit J-800 + 4x12 Brit T-75] > Mixer
+16B  Bomber            Fassel (off) > Volume Pedal > [Amp A: Bomber Uber Pre + 4x12 Uber] > Mixer
+16C  Tread             Fassel (off) > Volume Pedal > [Amp A: Treadplate + 4x12 Tread V-30] > Mixer
+16D  Angel             Fassel (off) > Volume Pedal > [Amp A: Angel F-Ball + 4x12 XXL V-30] > Mixer
+
+=== Setlist 4: Dual Tones ===
+01A  Bassic Tone       Tube Comp > [Amp A: Brit J-45 Brt Pre + 4x12 Greenback 25] > Mixer > Graphic EQ
+01B  'Peggy Bass       { A: Mid Focus EQ > Tube Comp > [Amp A: Hiway 100 Pre + 4x12 Greenback 25] | B: Tube Comp } > Mixer
+01C  Groove Bass       Tube Comp > Volume Pedal > [Amp A: Class A-15 Pre + 2x12 Silver Bell] > Mixer > Vetta Juice
+01D  Synth Bass        Tube Comp > { A: Synth-O-Matic | B: Bass Octaver } > Mixer > [Amp A: Brit J-45 Brt Pre + 4x12 Greenback 25] > Graphic EQ > Tube Comp
+02A  Clear Bass        Tube Comp > Volume Pedal > [Amp A: Tweed B-Man Nrm Pre + 4x10 Tweed B-Man] > Mixer
+02B  'Peggy Rock Bass  { A: Mid Focus EQ > Tube Comp > [Amp A: Hiway 100 Pre + 4x12 Greenback 25] | B: [Amp B: Hiway 100 Pre + 4x12 Greenback 25] } > Mixer > Tube Comp
+02C  60`s WetRockBass  Boost Comp > Tube Echo > { A: [Amp A: Blackface Dbl Nrm + 2x12 Blackface Dbl] | B: [Amp B: Hiway 100 + 4x12 Blackback 30] } > Mixer > Tube Comp > Chamber
+02D  Banana Bass       Tube Comp > Synth-O-Matic > Classic Distortion > { A: [Amp A: Hiway 100 + 4x12 Hiway] | B: [Amp B: Super O Pre + 4x12 Greenback 25] } > Mixer > Tube Comp > Voice Box
+03A  Clean Brit Bass   Noise Gate > Tube Comp > [Amp A: Hiway 100 + 4x12 Hiway] > Mixer > 4 Band Shift EQ
+03B  Double Rock Bass  Tube Comp > Classic Distortion > { A: [Amp A: Hiway 100 + 4x12 Hiway] | B: [Amp B: Super O Pre + 4x12 Greenback 25] } > Mixer > Tube Comp
+03C  Spring Bass       Tube Comp > [Amp A: Brit J-45 Brt Pre + 4x12 Greenback 25] > Mixer > Tube Comp > Graphic EQ > '63 Spring
+03D  Growler Bass      { A: Growler > Tube Comp | B: Growler > Tube Comp } > Mixer > [Amp A: Class A-15 + 4x12 Greenback 25] > Tube Comp
+04A  Dirty Bass        Noise Gate > Bass Octaver > { A: Tube Comp > Classic Distortion | B: Tube Drive } > Mixer > [Amp A: Brit J-45 Brt Pre + 4x12 Greenback 25] > Tube Comp
+04B  Octave Bass       Bass Octaver > Tube Comp > [Amp A: Brit J-45 Brt Pre + 4x12 Greenback 25] > Mixer > Graphic EQ > Tube Comp
+04C  Bass FilterDance  Sub Octave Fuzz > Obi Wah > { A: [Amp A: Hiway 100 + 4x12 Hiway] > Tube Comp | B: [Amp B: Super O Pre + 4x12 Greenback 25] > Tube Comp } > Mixer > Stereo Delay
+04D  Growler Bass Dos  Growler > { A: [Amp A: Class A-15 + 4x12 Greenback 25] | B: [Amp B: Class A-15 + 4x12 Greenback 25] } > Mixer > Tube Comp
+05A  DI Dreadnaught    Tube Comp > Studio EQ > 4 Band Shift EQ > 4 Band Shift EQ > Mixer > Chamber
+05B  Piezo Acoustic    4 Band Shift EQ > Tube Comp > Studio EQ > Mixer > Hall > Volume Pedal > Dynamic Delay
+05C  Guilded Choir     Tube Comp > Studio EQ > Plate > Barberpole Phaser > { A: Particle Verb > Parametric EQ | B: Octo > Lo Res Delay } > Mixer
+05D  Wet Acoustic      Noise Gate > Tube Comp > Analog Chorus > [Amp A: Blackface 'Lux Nrm Pre + 1x12 Blackface 'Lux] > Mixer > 4 Band Shift EQ > Analog Dly w/Mod > Spring
+06A  Solo Acoustic     Volume Pedal > Studio EQ > Studio EQ > Studio EQ > { A: Tube Comp | B: - } > Mixer > Studio EQ > Studio EQ > Room
+06B  Direct Acoustic   Tube Comp > Studio EQ > Plate > Mixer
+06C  Steel Strings     Noise Gate > Tube Comp > Graphic EQ > Studio EQ > Mixer > Volume Pedal > Hall
+06D  Nylon Strings     Noise Gate > Tube Comp > Graphic EQ > Mixer > Analog Chorus > Volume Pedal > Chamber
+07A  Acoustic EQ       Volume Pedal > Studio EQ > Studio EQ > Studio EQ > Mixer > Studio EQ > Studio EQ > Tube Comp
+07B  Bright Acoustic   Volume Pedal > Studio EQ > Studio EQ > Studio EQ > Mixer > Studio EQ > Studio EQ > Tube Comp
+07C  Wide Acoustic     Volume Pedal > Octo > Studio EQ > Studio EQ > Studio EQ > { A: - | B: Digital Dly w/Mod } > Mixer > Studio EQ > Ping Pong
+07D  Solo Acoustic 2   Volume Pedal > Studio EQ > Studio EQ > Studio EQ > { A: Tube Comp | B: - } > Mixer > Studio EQ > Studio EQ > Tape Echo Dry
+08A  Acoustic Pad      { A: Boost Comp > Auto-Volume > Octo | B: Studio EQ > Studio EQ > Studio EQ > Studio EQ } > Mixer > Analog Dly w/Mod
+08B  Acoustic Air      Tube Comp > Noise Gate > 4 Band Shift EQ > { A: Dynamic Delay | B: Room } > Mixer > Analog Chorus > Tube Drive (off)
+08C  Acoustic In G     Tube Comp > Studio EQ > { A: Smart Harmony | B: Smart Harmony } > Mixer > Stereo Delay > Plate
+08D  Acoustic FX Hvy   Volume Pedal > { A: Comet Trails | B: Studio EQ > Studio EQ > Studio EQ } > Mixer > Studio EQ > Digital Delay > Cave
+09A  Mic'ed Vocal      Noise Gate > Tube Comp > Graphic EQ > Chamber > Mixer
+09B  Schizoid Vocal    Noise Gate > Tube Comp > { A: Digital Delay > [Amp A: Hiway 100 + 4x12 Hiway] | B: - } > Mixer > Parametric EQ
+09C  The King Vocal    { A: [Amp A: Gibtone 185 + 1x12 Gibtone F-Coil] | B: [Amp B: Class A-15 (off) + 1x(6x9)Super O] } > Mixer > Tube Comp > Parametric EQ > Echo
+09D  Slap Vocal        Noise Gate > Tube Comp > { A: Tube Drive | B: - } > Mixer > [Amp A: Divide 9/15 + 1x12 Celest 12-H] > Graphic EQ > Plate > Tape Echo Dry
+10A  Lead Vocal        Tube Comp > Parametric EQ > Room > Mixer
+10B  Shower Vocal      Tube Comp > Graphic EQ > Mid Focus EQ > Tile > [Amp A: Tweed B-Man Nrm Pre + (none)] > Mixer
+10C  Witness Vocal     Volume Pedal (off) > Noise Gate > Tube Comp > Pitch Glide > Mixer
+10D  Ducking Vocal     Noise Gate > Tube Comp > Graphic EQ > { A: Ducking > Tube Comp > Mid Focus EQ > Particle Verb | B: - } > Mixer
+11A  Unison Vocal      Noise Gate > Tube Comp > Graphic EQ > { A: Bass Octaver > Mid Focus EQ | B: Pitch Glide } > Mixer > Tube Comp > Hall
+11B  Detuned Vocal     Noise Gate > Tube Comp > Graphic EQ > Studio EQ > Tube Comp > { A: Pitch Glide | B: Pitch Glide } > Mixer > Hall
+11C  Auto Pitch Am     Noise Gate > Pitch Glide > Smart Harmony > Tube Comp > Graphic EQ > Studio EQ > Tube Comp > Mixer > Hall
+11D  Auto Pitch+ Am    Noise Gate > Tube Comp > Graphic EQ > Tube Comp (off) > { A: Bass Octaver | B: Pitch Glide > Smart Harmony } > Mixer > Hall
+12A  VocalHarmony Am   Volume Pedal (off) > Noise Gate > Tube Comp > { A: Smart Harmony | B: Smart Harmony } > Mixer
+12B  VocalHarmonyEMaj  Volume Pedal (off) > Noise Gate > Tube Comp > { A: Smart Harmony | B: Smart Harmony } > Mixer
+12C  Come2Daddy Vocal  Noise Gate > { A: Slow Filter > Tube Comp | B: Tube Drive > Bass Octaver } > Mixer > Frequency Shifter > Dynamic Delay > Volume Pedal
+12D  Droid Vocals      Pan > { A: Noise Gate > Tube Comp > Frequency Shifter > Pitch Glide | B: Octave Fuzz > Obi Wah > Pattern Tremolo } > Mixer
+13A  Wrong Try Again   Noise Gate > Ring Modulator > [Amp A: Bomber Uber + 4x12 Uber] > Mixer
+13B  Stroganoff        Noise Gate > Tube Comp > [Amp A: Gibtone 185 + 1x12 Gibtone F-Coil] > Mixer
+13C  Slap Vox          Tube Comp > [Amp A: PhD Motorway Pre + 2x12 PhD Ported] > Mixer > Digital Dly w/Mod
+13D  Verb Vox          Tube Comp > [Amp A: PhD Motorway Pre + 2x12 PhD Ported] > Mixer > Plate
+14A  Backwards LP      Tube Comp > [Amp A: PhD Motorway Pre + 2x12 PhD Ported] > Mixer > Mid Focus EQ > Pitch Vibrato > Reverse Delay
+14B  Sustain Vox       Tube Comp > [Amp A: PhD Motorway Pre + 2x12 PhD Ported] > Mixer > Mid Focus EQ > Pitch Vibrato > Particle Verb
+14C  Octal Vox         Tube Comp > [Amp A: PhD Motorway Pre + 2x12 PhD Ported] > Mixer > Octo
+14D  StereoVox         Tube Comp > [Amp A: PhD Motorway Pre + 2x12 PhD Ported] > Mixer > Echo > Barberpole Phaser > Stereo Delay
+15A  The 'Lectrician   { A: Classic Distortion > Echo > Bass Octaver > Smart Harmony > AC Flanger > Stereo Delay | B: Tube Comp > Smart Harmony } > Mixer
+15B  Acoustic/Vocal 2  { A: Tube Comp > Studio EQ > Plate | B: Noise Gate > Tube Comp > Graphic EQ > Mid Focus EQ > Tile > [Amp B: Tweed B-Man Nrm Pre + (none)] } > Mixer
+15C  Acoustic/Vocal 3  { A: Tube Comp > Studio EQ > Plate | B: Noise Gate > Tube Comp > Graphic EQ > Plate > [Amp B: Divide 9/15 + 1x12 Celest 12-H] > Tape Echo Dry } > Mixer
+15D  Acoustic/Vocal 4  { A: Tube Comp > Studio EQ > Plate | B: Noise Gate > Tube Comp > Pitch Glide > Smart Harmony > Graphic EQ } > Mixer
+16A  Acoustic/Vocal 5  { A: Studio EQ > Studio EQ > Studio EQ > Studio EQ | B: Noise Gate > Tube Comp > Graphic EQ > Chamber } > Mixer
+16B  Acoustic/Vocal 6  { A: Tube Comp > Studio EQ > 4 Band Shift EQ | B: Noise Gate > Tube Comp > Graphic EQ > Mid Focus EQ > Tile > [Amp B: Tweed B-Man Nrm Pre + (none)] } > Mixer
+16C  Acoustic/Vocal 7  { A: Tube Comp > Studio EQ > Room | B: Noise Gate > Tube Comp > Graphic EQ > Plate > [Amp B: Divide 9/15 + 1x12 Celest 12-H] > Tape Echo Dry } > Mixer
+16D  Acoustic/Vocal 8  { A: Tube Comp > Studio EQ > Smart Harmony | B: Noise Gate > Tube Comp > Pitch Glide > Smart Harmony > Graphic EQ } > Mixer
+
+=== Setlist 5: User 1 ===
+01A  One Coil Brit     Chrome Custom (off) > Screamer (off) > [Amp A: Brit J-45 Nrm Pre + (none)] > Mixer > Volume Pedal > Tube Echo (off) > Chamber
+01B  Psyc Chime        Chrome Custom (off) > Tube Drive (off) > Voice Box > U-Vibe > [Amp A: Blackface 'Lux Nrm Pre + (none)] > Mixer > Volume Pedal > Tube Comp > Digital Delay > Room
+01C  Castillo Magic    Colorful (off) > U-Vibe (off) > Tube Drive > [Amp A: Brit J-45 Brt Pre + (none)] > Mixer > Digital Delay
+01D  Wet Chords        Rotary Drum & Horn (off) > [Amp A: Blackface 'Lux Nrm Pre + (none)] > Mixer > Volume Pedal > Digital Dly w/Mod > Panned Phaser > Octo
+02A  Semi-Hollow Lead  Fassel (off) > Script Phase (off) > [Amp A: Brit P-75 Nrm Pre + (none)] > Mixer > Volume Pedal > Digital Delay > Plate (off)
+02B  Middle Pups       Conductor (off) > Tube Drive (off) > Voice Box (off) > [Amp A: Divide 9/15 Pre + 1x12 Celest 12-H] > { A: Tube Comp | B: - } > Mixer > Volume Pedal > Tri Chorus > Digital Delay > Room
+02C  R-Billyish        Fassel (off) > Screamer (off) > [Amp A: Class A-15 Pre + (none)] > Mixer > Volume Pedal > Tube Echo (off) > Spring
+02D  Backward Mask     Analog Chorus > [Amp A: Tweed B-Man Nrm Pre + (none)] > Mixer > Reverse Delay
+03A  Jazz Chords       Fassel (off) > [Amp A: Blackface 'Lux Nrm Pre + (none)] > Mixer > Volume Pedal > Digital Delay (off) > Room
+03B  Special R'N'R     Boost Comp (off) > Fassel (off) > [Amp A: Brit P-75 Nrm Pre + (none)] > Mixer > Volume Pedal > Tube Echo > Spring
+03C  Punch Paul        Weeper (off) > Tube Drive (off) > U-Vibe (off) > [Amp A: Brit J-800 Pre + 4x12 Hiway] > Mixer > Volume Pedal > Tube Comp > Digital Delay (off) > Tile
+03D  60`s Arp          Fassel (off) > Rotary Drum & Horn > [Amp A: Blackface 'Lux Nrm Pre + (none)] > Mixer > Volume Pedal > Digital Delay > Room
+04A  Analogue          Tube Drive > Analog Chorus > [Amp A: Blackface 'Lux Nrm Pre + (none)] > Mixer > Plate > Digital Dly w/Mod
+04B  Low String 1Coil  Colorful (off) > Tube Drive (off) > U-Vibe (off) > [Amp A: Tweed B-Man Nrm + 4x12 Brit T-75] > Mixer > Volume Pedal > Tube Comp > Ping Pong > Room
+04C  Neck Pup          Chrome Custom (off) > Dimension (off) > [Amp A: Brit J-45 Brt Pre + (none)] > Mixer > Volume Pedal > Tube Comp > Digital Delay > Hall
+04D  Archtop Thump     [Amp A: Divide 9/15 Pre + (none)] > Mixer > Volume Pedal > Tube Comp > Digital Delay (off) > Hall
+05A  Alto              Digital Delay > Weeper (off) > Tube Drive (off) > [Amp A: Brit J-800 Pre + 4x12 Brit T-75] > Mixer > Volume Pedal > Tube Echo Dry
+05B  Squashed          Tube Drive (off) > Red Comp > [Amp A: Brit J-45 Brt Pre + (none)] > Mixer > Volume Pedal > Tube Comp (off) > Digital Delay (off) > Hall (off)
+05C  Slaying           Noise Gate > Heavy Distortion (off) > [Amp A: Bomber Uber Pre + 4x12 Uber] > Mixer > Volume Pedal > Digital Delay
+05D  Special Arp       Chrome Custom (off) > Tube Drive (off) > Voice Box (off) > [Amp A: Blackface 'Lux Nrm Pre + (none)] > Mixer > Volume Pedal > Rotary Drum > Tube Comp > Digital Delay > Hall
+06A  Park It           Noise Gate > Overdrive > U-Vibe (off) > [Amp A: Brit P-75 Brt Pre + 4x12 Blackback 30] > Mixer > Room > Tape Echo Dry
+06B  Lumpy Gravy       Fassel (off) > Noise Gate (off) > U-Vibe > Script Phase (off) > Bias Tremolo (off) > Octave Fuzz (off) > Overdrive > [Amp A: Brit J-45 Brt Pre + (none)] > Mixer > Stereo Delay
+06C  Gatekeeper        Noise Gate > Pitch Glide (off) > Script Phase (off) > Bias Tremolo (off) > Octave Fuzz (off) > Overdrive (off) > [Amp A: Treadplate Pre + (none)] > Mixer > Stereo Delay
+06D  12 String Crunch  [Amp A: Class A-15 + 1x12 Blue Bell] > { A: - | B: Vetta Juice } > Mixer > Stereo Delay
+07A  Cooking Tubes     Noise Gate (off) > Pitch Glide (off) > Script Phase (off) > Bias Tremolo (off) > Octave Fuzz (off) > Overdrive (off) > [Amp A: Bomber Uber Pre + 4x12 Tread V-30] > Mixer > Digital Delay
+07B  Chunky Style      Noise Gate > Chrome Custom (off) > { A: Sub Octave Fuzz (off) | B: - } > Mixer > [Amp A: Treadplate Pre + (none)] > Volume Pedal > Stereo Delay
+07C  Fast & Slow       Bias Tremolo > [Amp A: Tweed B-Man Nrm Pre + (none)] > Mixer > Volume Pedal > Stereo Delay
+07D  Octavius          Fassel (off) > Script Phase > Octave Fuzz > Tube Drive > [Amp A: Brit J-45 Brt Pre + (none)] > Mixer > Volume Pedal > Stereo Delay
+08A  VAX Loop Acousti  { A: Volume Pedal > Studio EQ > Plate > FX Loop (off) > [Amp A: Blackface 'Lux Nrm Pre + (none)] | B: Volume Pedal > Graphic EQ > Tube Drive (off) > [Amp B: Blackface 'Lux Nrm Pre + (none)] > Digital Delay } > Mixer
+08B  VAX Loop Sitar    { A: Volume Pedal > Reverse Delay (off) > Lo Res Delay > FX Loop (off) > [Amp A: Blackface Dbl Nrm Pre + 2x12 Blackface Dbl] | B: Volume Pedal > Graphic EQ > Chrome Custom (off) > [Amp B: Blackface Dbl Nrm + 2x12 Blackface Dbl] > Digital Delay } > Mixer
+08C  VAX Loop Reso     { A: Volume Pedal > Studio EQ > Plate > FX Loop (off) > [Amp A: PhD Motorway Pre + 2x12 PhD Ported] | B: Volume Pedal > Graphic EQ > Red Comp > [Amp B: PhD Motorway Pre + 2x12 PhD Ported] > Digital Delay } > Mixer
+08D  VAX Tomita's Sit  Tube Drive (off) > Pitch Vibrato > [Amp A: Blackface Dbl Nrm Pre + (none)] > Mixer > Volume Pedal > Bass Octaver > Tube Comp > Ping Pong > Room (off)
+09A  BF 'Lux           Chrome Custom (off) > Volume Pedal > [Amp A: Blackface 'Lux Vib Pre + 1x12 Blackface 'Lux] > Mixer > Spring
+09B  BF Double         Chrome Custom (off) > Volume Pedal > [Amp A: Blackface Dbl Vib Pre + 2x12 Blackface Dbl] > Mixer > Spring
+09C  Tweed B-Man       Chrome Custom (off) > Volume Pedal > [Amp A: Tweed B-Man Nrm Pre + 4x10 Tweed B-Man] > Mixer > Chamber
+09D  Highway 100       Fassel (off) > Volume Pedal > [Amp A: Hiway 100 Pre + 4x12 Hiway] > Mixer > Chamber
+10A  Brit J-45         Chrome Custom (off) > Volume Pedal > [Amp A: Brit J-45 Brt Pre + 4x12 Greenback 25] > Mixer > Spring
+10B  Brit P-75         Chrome Custom (off) > Volume Pedal > [Amp A: Brit P-75 Brt Pre + 4x12 Blackback 30] > Mixer > Plate
+10C  Class A-15        Chrome Custom (off) > Volume Pedal > [Amp A: Class A-15 Pre + 1x12 Blue Bell] > Mixer > Spring
+10D  Class A-30TB      Chrome Custom (off) > Volume Pedal > [Amp A: Class A-30 TB Pre + 2x12 Silver Bell] > Mixer > Spring
+11A  Gibtone 185       Chrome Custom (off) > Volume Pedal > [Amp A: Gibtone 185 Pre + 1x12 Gibtone F-Coil] > Mixer > Room
+11B  Super O           Chrome Custom (off) > Volume Pedal > [Amp A: Super O Pre + 1x12 Gibtone F-Coil] > Mixer > Chamber
+11C  PhD Motorway      Fassel (off) > Volume Pedal > [Amp A: PhD Motorway Pre + 2x12 PhD Ported] > Mixer > Plate
+11D  Divide 9/15       Chrome Custom (off) > Volume Pedal > [Amp A: Divide 9/15 Pre + 1x12 Celest 12-H] > Mixer > Spring
+12A  Brit J-800        Chrome Custom (off) > Volume Pedal > [Amp A: Brit J-800 Pre + 4x12 Hiway] > Mixer > Plate
+12B  Treadplate        Chrome Custom (off) > Volume Pedal > [Amp A: Treadplate Pre + 4x12 Tread V-30] > Mixer > Plate
+12C  Bomber Uber       Chrome Custom (off) > Volume Pedal > [Amp A: Bomber Uber Pre + 4x12 Tread V-30] > Mixer > Plate
+12D  Angel F-Ball      Chrome Custom (off) > Volume Pedal > [Amp A: Angel F-Ball Pre + 4x12 XXL V-30] > Mixer > Plate
+13A  BF 'Lux LVM       Chrome Custom (off) > Volume Pedal > [Amp A: Blackface 'Lux Nrm + 1x12 Blackface 'Lux] > Mixer > Spring
+13B  BF Double LVM     Chrome Custom (off) > Volume Pedal > [Amp A: Blackface Dbl Nrm + 2x12 Blackface Dbl] > Mixer > Spring
+13C  Tweed B-Man LVM   Chrome Custom (off) > Volume Pedal > [Amp A: Tweed B-Man Nrm + 4x10 Tweed B-Man] > Mixer > Chamber
+13D  Highway 100 LVM   Chrome Custom (off) > Volume Pedal > [Amp A: Hiway 100 + 4x12 Hiway] > Mixer > Chamber
+14A  Brit J-45 LVM     Chrome Custom (off) > Volume Pedal > [Amp A: Brit J-45 Brt + 4x12 Greenback 25] > Mixer > Spring (off)
+14B  Brit P-75 LVM     Chrome Custom (off) > Volume Pedal > [Amp A: Brit P-75 Brt + 4x12 Blackback 30] > Mixer
+14C  Class A-15 LVM    Chrome Custom (off) > Volume Pedal > [Amp A: Class A-15 + 1x12 Blue Bell] > Mixer > Spring
+14D  Class A-30TB LVM  Chrome Custom (off) > Volume Pedal > [Amp A: Class A-30 TB + 2x12 Silver Bell] > Mixer > Spring
+15A  Gibtone 185 LVM   Chrome Custom (off) > Volume Pedal > [Amp A: Gibtone 185 + 1x12 Gibtone F-Coil] > Mixer > Room
+15B  Super O LVM       Chrome Custom (off) > Volume Pedal > [Amp A: Super O + 1x12 Gibtone F-Coil] > Mixer > Chamber
+15C  PhD Motorway LVM  Chrome Custom (off) > Volume Pedal > [Amp A: PhD Motorway + 2x12 PhD Ported] > Mixer > Plate
+15D  Divide 9/15 LVM   Chrome Custom (off) > Volume Pedal > [Amp A: Divide 9/15 + 1x12 Celest 12-H] > Mixer > Spring
+16A  Brit J-800 LVM    Chrome Custom (off) > Volume Pedal > [Amp A: Brit J-800 + 4x12 Greenback 25] > Mixer > Plate
+16B  Treadplate LVM    Chrome Custom (off) > Volume Pedal > [Amp A: Treadplate + 4x12 Tread V-30] > Mixer > Plate
+16C  Bomber Uber LVM   Chrome Custom (off) > Volume Pedal > [Amp A: Bomber Uber + 4x12 Uber] > Mixer > Plate
+16D  Angel F-Ball LVM  Chrome Custom (off) > Volume Pedal > [Amp A: Angel F-Ball + 4x12 XXL V-30] > Mixer > Plate
+
+=== Setlist 6: LIKE SHOW ===
+01A  Black Dog         Volume Pedal > Tape Echo (off) > [Amp A: Brit P-75 Brt + 4x12 Blackback 30] > Mixer > Noise Gate > Smart Harmony (off) > Rotary Drum & Horn (off) > Hall
+01B  Blue Suede Shoes  Volume Pedal > Overdrive (off) > Tape Echo > [Amp A: Blackface 'Lux Nrm + 1x12 Blackface 'Lux] > Mixer > Noise Gate > Opto Tremolo (off) > '63 Spring
+01C  Sitar             { A: Tube Comp (off) > Vintage Pre > Studio EQ | B: [Amp B: Treadplate + 4x12 Tread V-30] > Noise Gate } > Mixer > Analog Chorus (off) > Digital Delay (off) > Volume Pedal > Plate
+01D  Brown Sugar       Volume Pedal > Chrome (off) > Buzz Saw (off) > [Amp A: Tweed B-Man Brt + 2x12 Blackface Dbl] > Mixer > Opto Tremolo (off) > Tape Echo Dry (off) > Chamber
+02A  Enter Sandman     Volume Pedal > Weeper (off) > Screamer > { A: [Amp A: Treadplate + 4x12 Tread V-30] > Noise Gate | B: Analog Chorus (off) > [Amp B: Blackface Dbl Nrm (off) + 2x12 Blackface Dbl] } > Mixer > Digital Delay (off)
+02B  Run Like Hell     Red Comp > Fuzz Pi (off) > Script Phase (off) > Pitch Vibrato (off) > [Amp A: Hiway 100 + 4x12 Brit T-75] > Mixer > Volume Pedal > Digital Delay > Analog Flanger > Hall
+02C  Wish You Were     Volume Pedal > Graphic EQ (off) > Vintage Pre (off) > Mixer > Analog Chorus (off) > Digital Delay (off) > Plate
+02D  Kashmir           Chrome Custom (off) > Volume Pedal > Jumbo Fuzz (off) > Script Phase (off) > [Amp A: Plexi Lead 100 Brt + 4x12 Blackback 30] > Mixer > Tape Echo (off) > Plate
+03A  Outshined         Volume Pedal > Weeper (off) > Overdrive (off) > Analog Chorus (off) > [Amp A: Treadplate + 4x12 Tread V-30] > Mixer > Noise Gate > Graphic EQ > Analog Echo (off) > Plate (off)
+03B  Message In        Volume Pedal > Red Comp > Overdrive (off) > AC Flanger > Tape Echo > Analog Echo (off) > [Amp A: Plexi Lead 100 Nrm + 4x12 Brit T-75] > Mixer > Noise Gate > Plate
+03C  Banjo             Volume Pedal > { A: Tube Comp (off) > Vintage Pre > Studio EQ | B: [Amp B: Blackface Dbl Nrm + 2x12 Blackface Dbl] > Noise Gate } > Mixer > Analog Chorus (off) > Digital Delay (off) > Plate
+03D  Come as U R       Analog Chorus > [Amp A: Class A-30 TB + 2x12 Silver Bell] > Mixer > Noise Gate > Volume Pedal > Digital Delay (off) > Plate
+04A  Ain't Talkin'     Volume Pedal > Script Phase (off) > Tube Drive > [Amp A: Plexi Lead 100 Brt + 4x12 Greenback 25] > Mixer > Noise Gate > Studio EQ > Tape Echo Dry (off) > AC Flanger (off) > Plate
+04B  Where the Street  Volume Pedal > Red Comp > [Amp A: Class A-30 TB + 2x12 Silver Bell] > Mixer > Digital Dly w/Mod > Analog Dly w/Mod > Hall
+04C  Ticket to Ride    Volume Pedal > Chrome (off) > Jumbo Fuzz (off) > [Amp A: Class A-30 TB + 2x12 Silver Bell] > Mixer > Noise Gate > Bias Tremolo (off) > Tube Echo (off) > Plate
+04D  Dobro G tuning    Volume Pedal > Vintage Pre > Tube Comp (off) > Mixer > Analog Chorus (off) > Digital Delay (off) > Plate
+05A  Purple Haze       Volume Pedal > Facial Fuzz > Chrome Custom (off) > Octave Fuzz (off) > U-Vibe (off) > [Amp A: Plexi Lead 100 Brt + 4x12 Greenback 25] > Mixer > Noise Gate > Reverse Delay (off) > Room
+05B  Sweet Home        Volume Pedal > Chrome (off) > Overdrive (off) > [Amp A: Blackface Dbl Nrm + 2x12 Blackface Dbl] > Mixer > Opto Tremolo (off) > Tape Echo Dry (off) > Plate
+05C  Another Brick     Facial Fuzz (off) > Fuzz Pi (off) > Red Comp (off) > Pitch Vibrato (off) > Volume Pedal > [Amp A: Hiway 100 + 4x12 Brit T-75] > Mixer > Rotary Drum & Horn (off) > Digital Delay > Hall (off)
+05D  Fliptop           Tube Comp (off) > Analog Chorus > [Amp A: Flip Top + 115 Flip Top] > Mixer > Volume Pedal
+06A  Pull Me Under     Volume Pedal > Screamer > { A: [Amp A: Treadplate + 4x12 Tread V-30] | B: Red Comp (off) > Analog Chorus (off) > [Amp B: Blackface Dbl Nrm (off) + 2x12 Blackface Dbl] } > Mixer > Noise Gate > Digital Delay (off)
+06B  Bayou             Volume Pedal > Fuzz Pi (off) > Opto Tremolo > Tape Echo Dry (off) > [Amp A: Blackface 'Lux Nrm + 1x12 Blackface 'Lux] > Mixer > Chamber
+06C  Free Falling C1   Volume Pedal > Vintage Pre > Tube Comp (off) > Mixer > Analog Chorus (off) > Digital Delay (off) > Plate
+06D  Statesboro Blues  Volume Pedal > Chrome Custom (off) > Screamer (off) > [Amp A: Plexi Lead 100 Brt + 4x12 Brit T-75] > Mixer > Noise Gate > Tape Echo (off) > Smart Harmony (off) > Hall
+07A  Crazy Train       Volume Pedal > Fassel (off) > Tube Drive > Analog Chorus (off) > [Amp A: Plexi Lead 100 Brt + 4x12 Brit T-75] > Mixer > Noise Gate > Graphic EQ > Digital Delay (off) > Plate
+07B  Black Hole Sun    Volume Pedal > Weeper (off) > Overdrive > Rotary Drum & Horn > [Amp A: Blackface 'Lux Nrm + 4x12 Tread V-30] > Mixer > Noise Gate > Analog Echo > Hall
+07C  Nor Wood C2       Volume Pedal > Tube Comp (off) > [Amp A: Class A-30 TB + 2x12 Silver Bell] > Mixer > Analog Chorus (off) > Digital Delay (off) > Plate
+07D  Gimme Shelter     Chrome (off) > Volume Pedal > Overdrive (off) > [Amp A: Tweed B-Man Nrm + 2x12 Blackface Dbl] > Mixer > Opto Tremolo > Tube Echo Dry > Spring
+08A  Little Lamb       Volume Pedal > { A: [Amp A: Plexi Lead 100 Brt + 4x12 Brit T-75] | B: [Amp B: Blackface Dbl Nrm + 2x12 Blackface Dbl] > Opto Tremolo (off) > '63 Spring } > Mixer > Ping Pong
+08B  Have a Cigar      Red Comp > Facial Fuzz (off) > Script Phase > Pitch Vibrato (off) > [Amp A: Hiway 100 + 4x12 Brit T-75] > Mixer > Volume Pedal > Digital Delay (off) > Analog Flanger (off) > Chamber
+08C  Rain Song         Vintage Pre > Tube Comp (off) > Mixer > Volume Pedal > Plate
+08D  Unchained         Volume Pedal > Script Phase (off) > Tube Drive > [Amp A: Plexi Lead 100 Brt + 4x12 Greenback 25] > Mixer > Noise Gate > Studio EQ > Tape Echo Dry (off) > AC Flanger (off) > Plate
+09A  Back in Black     Volume Pedal > Chrome Custom (off) > Screamer (off) > [Amp A: Brit J-45 Brt + 4x12 Greenback 25] > Mixer > Graphic EQ > Noise Gate (off) > Analog Chorus (off) > Tape Echo Dry (off) > Room
+09B  Le Freak          Volume Pedal > Chrome (off) > Red Comp > Script Phase (off) > [Amp A: Blackface Dbl Nrm + 2x12 Blackface Dbl] > Mixer > Tape Echo Dry (off) > Plate
+09C  D28               Volume Pedal > Vintage Pre > Tube Comp (off) > Mixer > Analog Chorus (off) > Digital Delay (off) > Plate
+09D  Every Breath      Volume Pedal > Red Comp > AC Flanger > Tape Echo > [Amp A: Plexi Lead 100 Nrm + 4x12 Brit T-75] > Mixer > Plate
+10A  Bloody Sunday     Pitch Glide (off) > Blue Comp (off) > Screamer (off) > Script Phase (off) > Analog Dly w/Mod (off) > [Amp A: Class A-30 TB + 2x12 Silver Bell] > Mixer > Volume Pedal > Hall
+10B  Brass Pocket      Blue Comp > Analog Chorus > Analog Dly w/Mod > [Amp A: Brit J-45 Brt + 4x12 Brit T-75] > Mixer > Volume Pedal > Plate
+10C  D28 12            Volume Pedal > Vintage Pre > Tube Comp (off) > Mixer > Analog Chorus (off) > Digital Delay (off) > Parametric EQ > Plate
+10D  Childen Grave     Jumbo Fuzz > Chrome Custom (off) > [Amp A: Plexi Lead 100 Brt + 4x12 Greenback 25] > Mixer > Noise Gate > Graphic EQ > Volume Pedal > Tape Echo Dry (off) > Hall (off)
+11A  Johnny B          Chrome (off) > Volume Pedal > Opto Tremolo (off) > [Amp A: Tweed B-Man Nrm + 4x10 Tweed B-Man] > Mixer > Tube Echo Dry (off) > Spring
+11B  Day Tripper       Volume Pedal > Chrome (off) > Jumbo Fuzz (off) > [Amp A: Class A-15 + 1x12 Blue Bell] > Mixer > Noise Gate > Bias Tremolo (off) > Plate
+11C  Guild 12 String   Volume Pedal > { A: Vintage Pre > Graphic EQ > Chamber | B: Red Comp (off) > Analog Chorus (off) > [Amp B: Blackface Dbl Nrm + 2x12 Blackface Dbl] > '63 Spring } > Mixer
+11D  Love the One      Volume Pedal > Vintage Pre > Mixer > Plate
+12A  Smoke on H20      Volume Pedal > Overdrive (off) > Chrome Custom (off) > Tape Echo Dry (off) > [Amp A: Plexi Lead 100 Brt + 4x12 Greenback 25] > Mixer > Noise Gate (off) > Room
+12B  Rock This Town    Volume Pedal > Tube Drive (off) > Tape Echo > [Amp A: Tweed B-Man Nrm + 2x12 Silver Bell] > Mixer > Opto Tremolo (off) > '63 Spring
+12C  J200              Volume Pedal > Tube Comp (off) > Vintage Pre > Mixer > Analog Chorus (off) > Digital Delay (off) > Plate
+12D  Right Now         Volume Pedal > Pitch Glide (off) > U-Vibe (off) > Analog Flanger (off) > Fuzz Pi (off) > Analog Chorus (off) > Digital Delay (off) > [Amp A: Treadplate + 4x12 Brit T-75] > Mixer > Noise Gate
+13A  Love Removal      Weeper (off) > Volume Pedal > Screamer (off) > Analog Flanger > [Amp A: Brit J-800 + 4x12 Brit T-75] > Mixer > Noise Gate > Analog Echo (off) > Room
+13B  Shining Star      Chrome (off) > Blue Comp > Classic Distortion (off) > Bass Octaver (off) > Script Phase > Digital Delay (off) > [Amp A: Blackface Dbl Nrm + 2x12 Blackface Dbl] > Mixer > Volume Pedal > Plate
+13C  O18               Volume Pedal > Vintage Pre > Mixer > Room
+13D  Pictures of You   Volume Pedal > Analog Chorus > Analog Dly w/Mod > [Amp A: Blackface Dbl Nrm + 2x12 Blackface Dbl] > Mixer > Octo > Script Phase (off)
+14A  Sweet 16          Volume Pedal > Chrome (off) > Overdrive (off) > [Amp A: Blackface Dbl Vib + 2x12 Blackface Dbl] > Mixer > Opto Tremolo (off) > Tape Echo Dry (off) > '63 Spring
+14B  Wind Cries Mary   Volume Pedal > Facial Fuzz (off) > Chrome Custom (off) > Octave Fuzz (off) > U-Vibe (off) > [Amp A: Plexi Lead 100 Brt + 4x12 Greenback 25] > Mixer > Noise Gate > Reverse Delay (off) > Room
+14C  Under the Milky   Volume Pedal > Mixer > Tube Comp > Hall > Analog Chorus
+14D  Add Bass (FS1)    Pan > { A: Bass Octaver > [Amp A: Flip Top Pre + 115 Flip Top] | B: Fuzz Pi > [Amp B: Hiway 100 + 4x12 Hiway] } > Mixer > Noise Gate
+15A  Djentlemen        Volume Pedal > Hard Gate > Screamer > Tube Drive > { A: [Amp A: Bomber Uber + 4x12 Uber] > Opto Tremolo (off) | B: [Amp B: Treadplate + 4x12 Tread V-30] > Opto Tremolo (off) } > Mixer
+15B  Get Out Clean     Volume Pedal > { A: [Amp A: Blackface Dbl Vib + 2x12 Blackface Dbl] | B: [Amp B: Blackface 'Lux Nrm + 1x12 Blackface 'Lux] } > Mixer > '63 Spring
+15C  Acoustic 5th      Vintage Pre > Blue Comp > Mixer > Smart Harmony > Cave
+15D  Drop C Sludge     Noise Gate > Tube Drive > { A: [Amp A: Plexi Lead 100 Nrm + 4x12 Greenback 25] | B: [Amp B: Brit J-45 Nrm + 4x12 Greenback 25] } > Mixer > Studio EQ > Room
+16A  Du Hast           Volume Pedal > Hard Gate > Fassel (off) > { A: [Amp A: Treadplate + 4x12 Tread V-30] | B: Vintage Pre > [Amp B: Angel F-Ball + 4x12 XXL V-30] } > Mixer > Dimension (off)
+16B  Hopelandic        Volume Pedal > Fuzz Pi (off) > U-Vibe > [Amp A: Hiway 100 + 4x12 Hiway] > Mixer > Tri Chorus > Particle Verb > Stereo Delay
+16C  Stereo Dobro      Blue Comp > Volume Pedal > { A: Vintage Pre | B: Vintage Pre > Digital Delay } > Mixer > '63 Spring
+16D  DADGAD Fuzz Lead  Volume Pedal > Fuzz Pi > { A: [Amp A: Brit J-800 + 4x12 Brit T-75] | B: [Amp B: Gibtone 185 + 1x12 Gibtone F-Coil] > Analog Chorus } > Mixer
+
+=== Setlist 7: User 3 ===
+01A  bass1             Cave (off) > [Amp A: Tweed B-Man Nrm Pre + 4x12 Greenback 25] > Mixer
+01B  New Tone          Mixer
+01C  New Tone          Mixer
+01D  New Tone          Mixer
+02A  New Tone          Mixer
+02B  New Tone          Mixer
+02C  New Tone          Mixer
+02D  New Tone          Mixer
+03A  New Tone          Mixer
+03B  New Tone          Mixer
+03C  New Tone          Mixer
+03D  New Tone          Mixer
+04A  New Tone          Mixer
+04B  New Tone          Mixer
+04C  New Tone          Mixer
+04D  New Tone          Mixer
+05A  New Tone          Mixer
+05B  New Tone          Mixer
+05C  New Tone          Mixer
+05D  New Tone          Mixer
+06A  New Tone          Mixer
+06B  New Tone          Mixer
+06C  New Tone          Mixer
+06D  New Tone          Mixer
+07A  New Tone          Mixer
+07B  New Tone          Mixer
+07C  New Tone          Mixer
+07D  New Tone          Mixer
+08A  New Tone          Mixer
+08B  New Tone          Mixer
+08C  New Tone          Mixer
+08D  New Tone          Mixer
+09A  New Tone          Mixer
+09B  New Tone          Mixer
+09C  New Tone          Mixer
+09D  New Tone          Mixer
+10A  New Tone          Mixer
+10B  New Tone          Mixer
+10C  New Tone          Mixer
+10D  New Tone          Mixer
+11A  New Tone          Mixer
+11B  New Tone          Mixer
+11C  New Tone          Mixer
+11D  New Tone          Mixer
+12A  New Tone          Mixer
+12B  New Tone          Mixer
+12C  New Tone          Mixer
+12D  New Tone          Mixer
+13A  New Tone          Mixer
+13B  New Tone          Mixer
+13C  New Tone          Mixer
+13D  New Tone          Mixer
+14A  New Tone          Mixer
+14B  New Tone          Mixer
+14C  New Tone          Mixer
+14D  New Tone          Mixer
+15A  New Tone          Mixer
+15B  New Tone          Mixer
+15C  New Tone          Mixer
+15D  New Tone          Mixer
+16A  New Tone          Mixer
+16B  New Tone          Mixer
+16C  New Tone          Mixer
+16D  New Tone          Mixer
+
+=== Setlist 8: User 4 ===
+01A  New Tone          Mixer
+01B  New Tone          Mixer
+01C  New Tone          Mixer
+01D  New Tone          Mixer
+02A  New Tone          Mixer
+02B  New Tone          Mixer
+02C  New Tone          Mixer
+02D  New Tone          Mixer
+03A  New Tone          Mixer
+03B  New Tone          Mixer
+03C  New Tone          Mixer
+03D  New Tone          Mixer
+04A  New Tone          Mixer
+04B  New Tone          Mixer
+04C  New Tone          Mixer
+04D  New Tone          Mixer
+05A  New Tone          Mixer
+05B  New Tone          Mixer
+05C  New Tone          Mixer
+05D  New Tone          Mixer
+06A  New Tone          Mixer
+06B  New Tone          Mixer
+06C  New Tone          Mixer
+06D  New Tone          Mixer
+07A  New Tone          Mixer
+07B  New Tone          Mixer
+07C  New Tone          Mixer
+07D  New Tone          Mixer
+08A  New Tone          Mixer
+08B  New Tone          Mixer
+08C  New Tone          Mixer
+08D  New Tone          Mixer
+09A  New Tone          Mixer
+09B  New Tone          Mixer
+09C  New Tone          Mixer
+09D  New Tone          Mixer
+10A  New Tone          Mixer
+10B  New Tone          Mixer
+10C  New Tone          Mixer
+10D  New Tone          Mixer
+11A  New Tone          Mixer
+11B  New Tone          Mixer
+11C  New Tone          Mixer
+11D  New Tone          Mixer
+12A  New Tone          Mixer
+12B  New Tone          Mixer
+12C  New Tone          Mixer
+12D  New Tone          Mixer
+13A  New Tone          Mixer
+13B  New Tone          Mixer
+13C  New Tone          Mixer
+13D  New Tone          Mixer
+14A  New Tone          Mixer
+14B  New Tone          Mixer
+14C  New Tone          Mixer
+14D  New Tone          Mixer
+15A  New Tone          Mixer
+15B  New Tone          Mixer
+15C  New Tone          Mixer
+15D  New Tone          Mixer
+16A  New Tone          Mixer
+16B  New Tone          Mixer
+16C  New Tone          Mixer
+16D  New Tone          Mixer

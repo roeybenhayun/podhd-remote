@@ -1,0 +1,2 @@
+# POD HD500 (Line 6, 0e41:414d): let the bridge user (group audio) open it without root.
+SUBSYSTEM=="usb", ATTR{idVendor}=="0e41", ATTR{idProduct}=="414d", MODE="0660", GROUP="audio"

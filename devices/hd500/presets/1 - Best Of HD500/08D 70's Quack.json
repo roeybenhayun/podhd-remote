@@ -1,0 +1,656 @@
+{
+ "setlist": 0,
+ "setlist_name": "Best Of HD500",
+ "preset": 31,
+ "slot": "08D",
+ "name": "70's Quack",
+ "tempo_bpm": 71.43,
+ "inputs": {
+  "input1": {
+   "value": 7,
+   "label": "Guit+Aux+Varx"
+  },
+  "input2": {
+   "value": 0,
+   "label": "Same"
+  },
+  "guitar_in_z": {
+   "value": 7,
+   "label": "1M"
+  }
+ },
+ "mixer": {
+  "a": {
+   "level_db": -4.0,
+   "pan": -1.0
+  },
+  "b": {
+   "level_db": -3.5,
+   "pan": 1.0
+  }
+ },
+ "amps": [
+  {
+   "path": "A",
+   "slot": 0,
+   "model_id": 458775,
+   "empty": false,
+   "name": "Bomber Uber",
+   "enabled": true,
+   "params": [
+    {
+     "id": 1058013187,
+     "name": "DRIVE",
+     "raw": 0.8,
+     "display": "80%"
+    },
+    {
+     "id": 1058013184,
+     "name": "BASS",
+     "raw": 0.8193,
+     "display": "82%"
+    },
+    {
+     "id": 1058013185,
+     "name": "MID",
+     "raw": 0.7289,
+     "display": "73%"
+    },
+    {
+     "id": 1058013186,
+     "name": "TREBLE",
+     "raw": 0.6137,
+     "display": "61%"
+    },
+    {
+     "id": 1058013188,
+     "name": "PRESENCE",
+     "raw": 0.8073,
+     "display": "81%"
+    },
+    {
+     "id": 1058013189,
+     "name": "CH VOL",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013195,
+     "name": "MASTER",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013192,
+     "name": "SAG",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013191,
+     "name": "HUM",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013193,
+     "name": "BIAS",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013194,
+     "name": "BIAS X",
+     "raw": 0.5,
+     "display": "50%"
+    }
+   ],
+   "cab": {
+    "slot": 1,
+    "model_id": 17235978,
+    "name": "4x12 Uber",
+    "mic": {
+     "value": 7,
+     "label": "87 Condenser"
+    },
+    "er": 0.12,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 87,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 89,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 91,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 93,
+      "raw": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "path": "B",
+   "slot": 2,
+   "model_id": 458773,
+   "empty": false,
+   "name": "Brit J-800",
+   "enabled": true,
+   "params": [
+    {
+     "id": 1058013187,
+     "name": "DRIVE",
+     "raw": 0.5869,
+     "display": "59%"
+    },
+    {
+     "id": 1058013184,
+     "name": "BASS",
+     "raw": 0.8213,
+     "display": "82%"
+    },
+    {
+     "id": 1058013185,
+     "name": "MID",
+     "raw": 0.7885,
+     "display": "79%"
+    },
+    {
+     "id": 1058013186,
+     "name": "TREBLE",
+     "raw": 0.4171,
+     "display": "42%"
+    },
+    {
+     "id": 1058013188,
+     "name": "PRESENCE",
+     "raw": 0.136,
+     "display": "14%"
+    },
+    {
+     "id": 1058013189,
+     "name": "CH VOL",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013195,
+     "name": "MASTER",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013192,
+     "name": "SAG",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013191,
+     "name": "HUM",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013193,
+     "name": "BIAS",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013194,
+     "name": "BIAS X",
+     "raw": 0.5,
+     "display": "50%"
+    }
+   ],
+   "cab": {
+    "slot": 3,
+    "model_id": 17235983,
+    "name": "4x12 Brit T-75",
+    "mic": {
+     "value": 2,
+     "label": "409 Dynamic"
+    },
+    "er": 0.22,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 88,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 90,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 92,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 94,
+      "raw": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "amp_position": "paths",
+ "fx": [
+  {
+   "fx": 1,
+   "slot": 4,
+   "model_id": 34209821,
+   "empty": false,
+   "name": "Voice Box",
+   "category": "Filter",
+   "category_key": "filter",
+   "enabled": true,
+   "zone": "a_post",
+   "order": 3,
+   "footswitch": "FS1",
+   "tempo_sync": 3,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "SPEED",
+     "kind": "knob",
+     "raw": 0.0278,
+     "display": "0.5 Hz"
+    },
+    {
+     "id": 1058013185,
+     "name": "START",
+     "kind": "menu",
+     "raw": 0.0,
+     "display": "A"
+    },
+    {
+     "id": 1058013186,
+     "name": "END",
+     "kind": "menu",
+     "raw": 0.53,
+     "display": "I"
+    },
+    {
+     "id": 1058013187,
+     "name": "AUTO",
+     "kind": "menu",
+     "raw": 0.0,
+     "display": "1"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.64,
+     "display": "64%"
+    }
+   ],
+   "tempo_sync_label": "1/2 (dot)"
+  },
+  {
+   "fx": 2,
+   "slot": 5,
+   "model_id": 34209807,
+   "empty": false,
+   "name": "Tron Up",
+   "category": "Filter",
+   "category_key": "filter",
+   "enabled": true,
+   "zone": "b_pre",
+   "order": 2,
+   "footswitch": "EXP toe switch",
+   "tempo_sync": 13,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "FREQ",
+     "kind": "knob",
+     "raw": 0.33,
+     "display": "33%"
+    },
+    {
+     "id": 1058013186,
+     "name": "Q",
+     "kind": "knob",
+     "raw": 0.79,
+     "display": "79%"
+    },
+    {
+     "id": 1058013187,
+     "name": "RANGE",
+     "kind": "menu",
+     "raw": 0.0,
+     "display": "Low"
+    },
+    {
+     "id": 1058013188,
+     "name": "TYPE",
+     "kind": "menu",
+     "raw": 0.5,
+     "display": "BP"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.41,
+     "display": "41%"
+    }
+   ],
+   "tempo_sync_label": "16"
+  },
+  {
+   "fx": 3,
+   "slot": 6,
+   "model_id": 33685523,
+   "empty": false,
+   "name": "Stereo Delay",
+   "category": "Delay",
+   "category_key": "delay",
+   "enabled": false,
+   "zone": "post",
+   "order": 7,
+   "footswitch": "FS3",
+   "tempo_sync": 10,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "L TIME",
+     "kind": "knob",
+     "raw": 0.1535,
+     "display": "324 ms"
+    },
+    {
+     "id": 1058013185,
+     "name": "L FDBK",
+     "kind": "knob",
+     "raw": 0.57,
+     "display": "57%"
+    },
+    {
+     "id": 1058013186,
+     "name": "R TIME",
+     "kind": "knob",
+     "raw": 0.2354,
+     "display": "486 ms"
+    },
+    {
+     "id": 1058013187,
+     "name": "R FDBK",
+     "kind": "knob",
+     "raw": 0.43,
+     "display": "43%"
+    },
+    {
+     "id": 1058013188,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.4,
+     "display": "40%"
+    }
+   ],
+   "tempo_sync_label": "8th"
+  },
+  {
+   "fx": 4,
+   "slot": 7,
+   "model_id": 33751085,
+   "empty": false,
+   "name": "Pitch Vibrato",
+   "category": "Modulation",
+   "category_key": "modulation",
+   "enabled": true,
+   "zone": "b_pre",
+   "order": 4,
+   "footswitch": "FS2",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "SPEED",
+     "kind": "knob",
+     "raw": 0.074,
+     "display": "1.2 Hz"
+    },
+    {
+     "id": 1058013185,
+     "name": "DEPTH",
+     "kind": "knob",
+     "raw": 0.97,
+     "display": "97%"
+    },
+    {
+     "id": 1058013186,
+     "name": "RISE",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013187,
+     "name": "VOLSNS",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    }
+   ]
+  },
+  {
+   "fx": 5,
+   "slot": 8,
+   "model_id": 33554451,
+   "empty": false,
+   "name": "Hard Gate",
+   "category": "Dynamics",
+   "category_key": "dynamics",
+   "enabled": true,
+   "zone": "pre",
+   "order": 0,
+   "footswitch": "FS6",
+   "tempo_sync": 7,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "OPEN",
+     "kind": "knob",
+     "raw": 0.32,
+     "display": "-65.3 dB"
+    },
+    {
+     "id": 1058013185,
+     "name": "CLOSE",
+     "kind": "knob",
+     "raw": 0.25,
+     "display": "-72.0 dB"
+    },
+    {
+     "id": 1058013186,
+     "name": "HOLD TIME",
+     "kind": "knob",
+     "raw": 0.0063,
+     "display": "5 ms"
+    },
+    {
+     "id": 1058013187,
+     "name": "DECAY",
+     "kind": "knob",
+     "raw": 0.1867,
+     "display": "747 ms"
+    }
+   ],
+   "tempo_sync_label": "1/4"
+  },
+  {
+   "fx": 6,
+   "slot": 9,
+   "model_id": 33751104,
+   "empty": false,
+   "name": "Barberpole Phaser",
+   "category": "Modulation",
+   "category_key": "modulation",
+   "enabled": true,
+   "zone": "post",
+   "order": 6,
+   "footswitch": "FS4",
+   "tempo_sync": 2,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "SPEED",
+     "kind": "knob",
+     "raw": 0.0191,
+     "display": "0.4 Hz"
+    },
+    {
+     "id": 1058013185,
+     "name": "FDBACK",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013186,
+     "name": "MODE",
+     "kind": "menu",
+     "raw": 1.0,
+     "display": "Stereo"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.21,
+     "display": "21%"
+    }
+   ],
+   "tempo_sync_label": "Whole"
+  },
+  {
+   "fx": 7,
+   "slot": 10,
+   "model_id": 33554446,
+   "empty": false,
+   "name": "Tube Comp",
+   "category": "Dynamics",
+   "category_key": "dynamics",
+   "enabled": true,
+   "zone": "a_post",
+   "order": 5,
+   "footswitch": "FS5",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "THRESH",
+     "kind": "knob",
+     "raw": 0.66,
+     "display": "66%"
+    },
+    {
+     "id": 1058013186,
+     "name": "LEVEL",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    }
+   ]
+  },
+  {
+   "fx": 8,
+   "slot": 11,
+   "model_id": 34209812,
+   "empty": false,
+   "name": "Q Filter",
+   "category": "Filter",
+   "category_key": "filter",
+   "enabled": false,
+   "zone": "pre",
+   "order": 1,
+   "footswitch": "EXP toe switch",
+   "tempo_sync": 4,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "FREQ",
+     "kind": "knob",
+     "raw": 0.89,
+     "display": "89%",
+     "controller": "EXP-2",
+     "heel": 0.0,
+     "toe": 0.89
+    },
+    {
+     "id": 1058013186,
+     "name": "Q",
+     "kind": "knob",
+     "raw": 0.45,
+     "display": "45%"
+    },
+    {
+     "id": 1058013187,
+     "name": "GAIN",
+     "kind": "knob",
+     "raw": 0.625,
+     "display": "62%"
+    },
+    {
+     "id": 1058013188,
+     "name": "FILTER",
+     "kind": "menu",
+     "raw": 0.5,
+     "display": "BP"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    }
+   ],
+   "tempo_sync_label": "1/2"
+  }
+ ],
+ "path": {
+  "pre": [
+   5,
+   8
+  ],
+  "a_pre": [],
+  "b_pre": [
+   2,
+   4
+  ],
+  "a_post": [
+   1,
+   7
+  ],
+  "b_post": [],
+  "post": [
+   6,
+   3
+  ]
+ },
+ "path_text": "Hard Gate > Q Filter (off) > { A: [Amp A: Bomber Uber + 4x12 Uber] > Voice Box > Tube Comp | B: Tron Up > Pitch Vibrato > [Amp B: Brit J-800 + 4x12 Brit T-75] } > Mixer > Barberpole Phaser > Stereo Delay (off)"
+}

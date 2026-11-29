@@ -1,0 +1,533 @@
+{
+ "setlist": 2,
+ "setlist_name": "Songs / Style",
+ "preset": 6,
+ "slot": "02C",
+ "name": "My Bad",
+ "tempo_bpm": 101.96,
+ "inputs": {
+  "input1": {
+   "value": 7,
+   "label": "Guit+Aux+Varx"
+  },
+  "input2": {
+   "value": 0,
+   "label": "Same"
+  },
+  "guitar_in_z": {
+   "value": 7,
+   "label": "1M"
+  }
+ },
+ "mixer": {
+  "a": {
+   "level_db": 0.0,
+   "pan": -1.0
+  },
+  "b": {
+   "level_db": 0.0,
+   "pan": 1.0
+  }
+ },
+ "amps": [
+  {
+   "path": "A",
+   "slot": 0,
+   "model_id": 458769,
+   "empty": false,
+   "name": "Class A-30 TB",
+   "enabled": true,
+   "params": [
+    {
+     "id": 1058013187,
+     "name": "DRIVE",
+     "raw": 0.427,
+     "display": "43%"
+    },
+    {
+     "id": 1058013184,
+     "name": "BASS",
+     "raw": 0.8193,
+     "display": "82%"
+    },
+    {
+     "id": 1058013185,
+     "name": "MID",
+     "raw": 0.7597,
+     "display": "76%"
+    },
+    {
+     "id": 1058013186,
+     "name": "TREBLE",
+     "raw": 0.8471,
+     "display": "85%"
+    },
+    {
+     "id": 1058013188,
+     "name": "PRESENCE",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013189,
+     "name": "CH VOL",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013195,
+     "name": "MASTER",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013192,
+     "name": "SAG",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013191,
+     "name": "HUM",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013193,
+     "name": "BIAS",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013194,
+     "name": "BIAS X",
+     "raw": 0.5,
+     "display": "50%"
+    }
+   ],
+   "cab": {
+    "slot": 1,
+    "model_id": 17235976,
+    "name": "2x12 Silver Bell",
+    "mic": {
+     "value": 6,
+     "label": "67 Condenser"
+    },
+    "er": 0.4,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 87,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 89,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 91,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 93,
+      "raw": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "path": "B",
+   "slot": 2,
+   "model_id": 524287,
+   "empty": true,
+   "name": "(none)",
+   "enabled": false,
+   "params": [],
+   "cab": {
+    "slot": 3,
+    "model_id": 17235969,
+    "name": "1x(6x9)Super O",
+    "mic": {
+     "value": 0,
+     "label": "57 On Axis"
+    },
+    "er": 0.4,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 88,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 90,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 92,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 94,
+      "raw": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "amp_position": "post",
+ "fx": [
+  {
+   "fx": 1,
+   "slot": 4,
+   "model_id": 33554450,
+   "empty": false,
+   "name": "Boost Comp",
+   "category": "Dynamics",
+   "category_key": "dynamics",
+   "enabled": true,
+   "zone": "pre",
+   "order": 0,
+   "footswitch": "FS1",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "DRIVE",
+     "kind": "knob",
+     "raw": 0.3631,
+     "display": "36%"
+    },
+    {
+     "id": 1058013186,
+     "name": "BASS",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013187,
+     "name": "COMP",
+     "kind": "knob",
+     "raw": 0.5025,
+     "display": "50%"
+    },
+    {
+     "id": 1058013188,
+     "name": "TREBLE",
+     "kind": "knob",
+     "raw": 0.45,
+     "display": "45%"
+    },
+    {
+     "id": 1058013189,
+     "name": "OUTPUT",
+     "kind": "knob",
+     "raw": 0.5286,
+     "display": "53%"
+    }
+   ]
+  },
+  {
+   "fx": 2,
+   "slot": 5,
+   "model_id": 33685522,
+   "empty": false,
+   "name": "Digital Dly w/Mod",
+   "category": "Delay",
+   "category_key": "delay",
+   "enabled": true,
+   "zone": "a_pre",
+   "order": 3,
+   "footswitch": "FS3",
+   "tempo_sync": 9,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "TIME",
+     "kind": "knob",
+     "raw": 0.1828,
+     "display": "382 ms"
+    },
+    {
+     "id": 1058013185,
+     "name": "FDBACK",
+     "kind": "knob",
+     "raw": 0.485,
+     "display": "48%"
+    },
+    {
+     "id": 1058013186,
+     "name": "MODSPD",
+     "kind": "knob",
+     "raw": 0.93,
+     "display": "93%"
+    },
+    {
+     "id": 1058013187,
+     "name": "DEPTH",
+     "kind": "knob",
+     "raw": 0.11,
+     "display": "11%"
+    },
+    {
+     "id": 1058013188,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.65,
+     "display": "65%"
+    }
+   ],
+   "tempo_sync_label": "8th (dot)"
+  },
+  {
+   "fx": 3,
+   "slot": 6,
+   "model_id": 34013188,
+   "empty": false,
+   "name": "Volume Pedal",
+   "category": "Volume / Pan",
+   "category_key": "volume",
+   "enabled": true,
+   "zone": "b_pre",
+   "order": 5,
+   "footswitch": null,
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "VOLUME",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%",
+     "controller": "EXP-1",
+     "heel": 1.0,
+     "toe": 0.0
+    }
+   ]
+  },
+  {
+   "fx": 4,
+   "slot": 7,
+   "model_id": 33554446,
+   "empty": false,
+   "name": "Tube Comp",
+   "category": "Dynamics",
+   "category_key": "dynamics",
+   "enabled": true,
+   "zone": "post",
+   "order": 7,
+   "footswitch": "FS2",
+   "tempo_sync": 13,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "THRESH",
+     "kind": "knob",
+     "raw": 0.74,
+     "display": "74%"
+    },
+    {
+     "id": 1058013186,
+     "name": "LEVEL",
+     "kind": "knob",
+     "raw": 0.14,
+     "display": "14%"
+    }
+   ],
+   "tempo_sync_label": "16"
+  },
+  {
+   "fx": 5,
+   "slot": 8,
+   "model_id": 34013188,
+   "empty": false,
+   "name": "Volume Pedal",
+   "category": "Volume / Pan",
+   "category_key": "volume",
+   "enabled": true,
+   "zone": "pre",
+   "order": 1,
+   "footswitch": "EXP toe switch",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "VOLUME",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%",
+     "controller": "EXP-2",
+     "heel": 0.0,
+     "toe": 1.0
+    }
+   ]
+  },
+  {
+   "fx": 6,
+   "slot": 9,
+   "model_id": 33816611,
+   "empty": false,
+   "name": "Octo",
+   "category": "Reverb",
+   "category_key": "reverb",
+   "enabled": true,
+   "zone": "b_pre",
+   "order": 6,
+   "footswitch": "FS8",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "DECAY",
+     "kind": "knob",
+     "raw": 0.9,
+     "display": "90%"
+    },
+    {
+     "id": 1058013186,
+     "name": "PRE DELAY",
+     "kind": "knob",
+     "raw": 0.31,
+     "display": "62 ms"
+    },
+    {
+     "id": 1058013187,
+     "name": "TONE",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    }
+   ]
+  },
+  {
+   "fx": 7,
+   "slot": 10,
+   "model_id": 33816607,
+   "empty": false,
+   "name": "Room",
+   "category": "Reverb",
+   "category_key": "reverb",
+   "enabled": true,
+   "zone": "a_pre",
+   "order": 4,
+   "footswitch": "FS4",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "DECAY",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013186,
+     "name": "PRE DELAY",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "100 ms"
+    },
+    {
+     "id": 1058013187,
+     "name": "TONE",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.03,
+     "display": "3%"
+    }
+   ]
+  },
+  {
+   "fx": 8,
+   "slot": 11,
+   "model_id": 33685521,
+   "empty": false,
+   "name": "Digital Delay",
+   "category": "Delay",
+   "category_key": "delay",
+   "enabled": true,
+   "zone": "a_pre",
+   "order": 2,
+   "footswitch": "FS3",
+   "tempo_sync": 10,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "TIME",
+     "kind": "knob",
+     "raw": 0.1187,
+     "display": "255 ms"
+    },
+    {
+     "id": 1058013185,
+     "name": "FDBACK",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013186,
+     "name": "BASS",
+     "kind": "knob",
+     "raw": 0.499,
+     "display": "50%"
+    },
+    {
+     "id": 1058013187,
+     "name": "TREBLE",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013188,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.37,
+     "display": "37%"
+    }
+   ],
+   "tempo_sync_label": "8th"
+  }
+ ],
+ "path": {
+  "pre": [
+   1,
+   5
+  ],
+  "a_pre": [
+   8,
+   2,
+   7
+  ],
+  "b_pre": [
+   3,
+   6
+  ],
+  "a_post": [],
+  "b_post": [],
+  "post": [
+   4
+  ]
+ },
+ "path_text": "Boost Comp > Volume Pedal > { A: Digital Delay > Digital Dly w/Mod > Room | B: Volume Pedal > Octo } > Mixer > [Amp A: Class A-30 TB + 2x12 Silver Bell] > Tube Comp"
+}

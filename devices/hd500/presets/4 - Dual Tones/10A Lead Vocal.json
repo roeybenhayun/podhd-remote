@@ -1,0 +1,401 @@
+{
+ "setlist": 3,
+ "setlist_name": "Dual Tones",
+ "preset": 36,
+ "slot": "10A",
+ "name": "Lead Vocal",
+ "tempo_bpm": 103.96,
+ "inputs": {
+  "input1": {
+   "value": 2,
+   "label": "Mic"
+  },
+  "input2": {
+   "value": 0,
+   "label": "Same"
+  },
+  "guitar_in_z": {
+   "value": 7,
+   "label": "1M"
+  }
+ },
+ "mixer": {
+  "a": {
+   "level_db": 0.0,
+   "pan": -1.0
+  },
+  "b": {
+   "level_db": 0.0,
+   "pan": 1.0
+  }
+ },
+ "amps": [
+  {
+   "path": "A",
+   "slot": 0,
+   "model_id": 524287,
+   "empty": true,
+   "name": "(none)",
+   "enabled": false,
+   "params": [],
+   "cab": {
+    "slot": 1,
+    "model_id": 17235974,
+    "name": "2x12 Blackface Dbl",
+    "mic": {
+     "value": 0,
+     "label": "57 On Axis"
+    },
+    "er": 0.12,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 87,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 89,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 91,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 93,
+      "raw": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "path": "B",
+   "slot": 2,
+   "model_id": 458768,
+   "empty": false,
+   "name": "Class A-15",
+   "enabled": false,
+   "params": [
+    {
+     "id": 1058013187,
+     "name": "DRIVE",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013184,
+     "name": "BASS",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013185,
+     "name": "MID",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013186,
+     "name": "TREBLE",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013188,
+     "name": "PRESENCE",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013189,
+     "name": "CH VOL",
+     "raw": 0.7327,
+     "display": "73%"
+    },
+    {
+     "id": 1058013195,
+     "name": "MASTER",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013192,
+     "name": "SAG",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013191,
+     "name": "HUM",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013193,
+     "name": "BIAS",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013194,
+     "name": "BIAS X",
+     "raw": 0.5,
+     "display": "50%"
+    }
+   ],
+   "cab": {
+    "slot": 3,
+    "model_id": 17235969,
+    "name": "1x(6x9)Super O",
+    "mic": {
+     "value": 0,
+     "label": "57 On Axis"
+    },
+    "er": 0.4,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 88,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 90,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 92,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 94,
+      "raw": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "amp_position": "pre",
+ "fx": [
+  {
+   "fx": 1,
+   "slot": 4,
+   "model_id": 34471935,
+   "empty": true,
+   "name": "(empty)",
+   "category": null,
+   "category_key": null,
+   "enabled": false,
+   "zone": "pre",
+   "order": 1,
+   "footswitch": null,
+   "tempo_sync": 0,
+   "params": []
+  },
+  {
+   "fx": 2,
+   "slot": 5,
+   "model_id": 34471935,
+   "empty": true,
+   "name": "(empty)",
+   "category": null,
+   "category_key": null,
+   "enabled": false,
+   "zone": "pre",
+   "order": 0,
+   "footswitch": "EXP toe switch",
+   "tempo_sync": 9,
+   "params": [],
+   "tempo_sync_label": "8th (dot)"
+  },
+  {
+   "fx": 3,
+   "slot": 6,
+   "model_id": 34471935,
+   "empty": true,
+   "name": "(empty)",
+   "category": null,
+   "category_key": null,
+   "enabled": false,
+   "zone": "post",
+   "order": 5,
+   "footswitch": "FS2",
+   "tempo_sync": 0,
+   "params": []
+  },
+  {
+   "fx": 4,
+   "slot": 7,
+   "model_id": 34340875,
+   "empty": false,
+   "name": "Parametric EQ",
+   "category": "Preamp + EQ",
+   "category_key": "eq",
+   "enabled": true,
+   "zone": "pre",
+   "order": 3,
+   "footswitch": "FS3",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "LOWS",
+     "kind": "knob",
+     "raw": 0.6,
+     "display": "60%"
+    },
+    {
+     "id": 1058013186,
+     "name": "HIGHS",
+     "kind": "knob",
+     "raw": 0.6,
+     "display": "60%"
+    },
+    {
+     "id": 1058013187,
+     "name": "FREQ",
+     "kind": "knob",
+     "raw": 0.56,
+     "display": "56%"
+    },
+    {
+     "id": 1058013188,
+     "name": "Q",
+     "kind": "knob",
+     "raw": 0.6,
+     "display": "60%"
+    },
+    {
+     "id": 1058013189,
+     "name": "GAIN",
+     "kind": "knob",
+     "raw": 0.75,
+     "display": "75%"
+    }
+   ]
+  },
+  {
+   "fx": 5,
+   "slot": 8,
+   "model_id": 33816607,
+   "empty": false,
+   "name": "Room",
+   "category": "Reverb",
+   "category_key": "reverb",
+   "enabled": true,
+   "zone": "pre",
+   "order": 4,
+   "footswitch": "FS1",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "DECAY",
+     "kind": "knob",
+     "raw": 0.25,
+     "display": "25%"
+    },
+    {
+     "id": 1058013186,
+     "name": "PRE DELAY",
+     "kind": "knob",
+     "raw": 0.25,
+     "display": "50 ms"
+    },
+    {
+     "id": 1058013187,
+     "name": "TONE",
+     "kind": "knob",
+     "raw": 0.43,
+     "display": "43%"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.146,
+     "display": "15%"
+    }
+   ]
+  },
+  {
+   "fx": 6,
+   "slot": 9,
+   "model_id": 34471935,
+   "empty": true,
+   "name": "(empty)",
+   "category": null,
+   "category_key": null,
+   "enabled": false,
+   "zone": "post",
+   "order": 7,
+   "footswitch": null,
+   "tempo_sync": 0,
+   "params": []
+  },
+  {
+   "fx": 7,
+   "slot": 10,
+   "model_id": 33554446,
+   "empty": false,
+   "name": "Tube Comp",
+   "category": "Dynamics",
+   "category_key": "dynamics",
+   "enabled": true,
+   "zone": "pre",
+   "order": 2,
+   "footswitch": "EXP toe switch",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "THRESH",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013186,
+     "name": "LEVEL",
+     "kind": "knob",
+     "raw": 0.2962,
+     "display": "30%"
+    }
+   ]
+  },
+  {
+   "fx": 8,
+   "slot": 11,
+   "model_id": 34471935,
+   "empty": true,
+   "name": "(empty)",
+   "category": null,
+   "category_key": null,
+   "enabled": false,
+   "zone": "post",
+   "order": 6,
+   "footswitch": "FS4",
+   "tempo_sync": 9,
+   "params": [],
+   "tempo_sync_label": "8th (dot)"
+  }
+ ],
+ "path": {
+  "pre": [
+   7,
+   4,
+   5
+  ],
+  "a_pre": [],
+  "b_pre": [],
+  "a_post": [],
+  "b_post": [],
+  "post": []
+ },
+ "path_text": "Tube Comp > Parametric EQ > Room > Mixer"
+}

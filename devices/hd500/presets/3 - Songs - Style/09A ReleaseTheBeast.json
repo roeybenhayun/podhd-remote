@@ -1,0 +1,511 @@
+{
+ "setlist": 2,
+ "setlist_name": "Songs / Style",
+ "preset": 32,
+ "slot": "09A",
+ "name": "ReleaseTheBeast",
+ "tempo_bpm": 60.0,
+ "inputs": {
+  "input1": {
+   "value": 7,
+   "label": "Guit+Aux+Varx"
+  },
+  "input2": {
+   "value": 0,
+   "label": "Same"
+  },
+  "guitar_in_z": {
+   "value": 7,
+   "label": "1M"
+  }
+ },
+ "mixer": {
+  "a": {
+   "level_db": 0.0,
+   "pan": 0.0
+  },
+  "b": {
+   "level_db": 0.0,
+   "pan": 0.0
+  }
+ },
+ "amps": [
+  {
+   "path": "A",
+   "slot": 0,
+   "model_id": 524287,
+   "empty": true,
+   "name": "(none)",
+   "enabled": false,
+   "params": [],
+   "cab": {
+    "slot": 1,
+    "model_id": 17235974,
+    "name": "2x12 Blackface Dbl",
+    "mic": {
+     "value": 0,
+     "label": "57 On Axis"
+    },
+    "er": 0.05,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 87,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 89,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 91,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 93,
+      "raw": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "path": "B",
+   "slot": 2,
+   "model_id": 524287,
+   "empty": true,
+   "name": "(none)",
+   "enabled": false,
+   "params": [],
+   "cab": {
+    "slot": 3,
+    "model_id": 17235969,
+    "name": "1x(6x9)Super O",
+    "mic": {
+     "value": 0,
+     "label": "57 On Axis"
+    },
+    "er": 0.4,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 88,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 90,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 92,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 94,
+      "raw": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "amp_position": "post",
+ "fx": [
+  {
+   "fx": 1,
+   "slot": 4,
+   "model_id": 34209811,
+   "empty": false,
+   "name": "Slow Filter",
+   "category": "Filter",
+   "category_key": "filter",
+   "enabled": true,
+   "zone": "pre",
+   "order": 4,
+   "footswitch": "FS4",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "FREQ",
+     "kind": "knob",
+     "raw": 0.44,
+     "display": "44%"
+    },
+    {
+     "id": 1058013186,
+     "name": "Q",
+     "kind": "knob",
+     "raw": 0.19,
+     "display": "19%"
+    },
+    {
+     "id": 1058013187,
+     "name": "SPEED",
+     "kind": "knob",
+     "raw": 0.94,
+     "display": "94%"
+    },
+    {
+     "id": 1058013188,
+     "name": "MODE",
+     "kind": "menu",
+     "raw": 1.0,
+     "display": "Down"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    }
+   ]
+  },
+  {
+   "fx": 2,
+   "slot": 5,
+   "model_id": 34209807,
+   "empty": false,
+   "name": "Tron Up",
+   "category": "Filter",
+   "category_key": "filter",
+   "enabled": true,
+   "zone": "pre",
+   "order": 2,
+   "footswitch": "FS4",
+   "tempo_sync": 21,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "FREQ",
+     "kind": "knob",
+     "raw": 0.12,
+     "display": "12%"
+    },
+    {
+     "id": 1058013186,
+     "name": "Q",
+     "kind": "knob",
+     "raw": 0.27,
+     "display": "27%"
+    },
+    {
+     "id": 1058013187,
+     "name": "RANGE",
+     "kind": "menu",
+     "raw": 0.0,
+     "display": "Low"
+    },
+    {
+     "id": 1058013188,
+     "name": "TYPE",
+     "kind": "menu",
+     "raw": 0.5,
+     "display": "BP"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    }
+   ],
+   "tempo_sync_label": "(21)"
+  },
+  {
+   "fx": 3,
+   "slot": 6,
+   "model_id": 33685523,
+   "empty": false,
+   "name": "Stereo Delay",
+   "category": "Delay",
+   "category_key": "delay",
+   "enabled": true,
+   "zone": "post",
+   "order": 7,
+   "footswitch": "FS3",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "L TIME",
+     "kind": "knob",
+     "raw": 0.1629,
+     "display": "343 ms"
+    },
+    {
+     "id": 1058013185,
+     "name": "L FDBK",
+     "kind": "knob",
+     "raw": 0.63,
+     "display": "63%"
+    },
+    {
+     "id": 1058013186,
+     "name": "R TIME",
+     "kind": "knob",
+     "raw": 0.2232,
+     "display": "462 ms"
+    },
+    {
+     "id": 1058013187,
+     "name": "R FDBK",
+     "kind": "knob",
+     "raw": 0.55,
+     "display": "55%"
+    },
+    {
+     "id": 1058013188,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.4,
+     "display": "40%"
+    }
+   ]
+  },
+  {
+   "fx": 4,
+   "slot": 7,
+   "model_id": 33751085,
+   "empty": false,
+   "name": "Pitch Vibrato",
+   "category": "Modulation",
+   "category_key": "modulation",
+   "enabled": true,
+   "zone": "post",
+   "order": 6,
+   "footswitch": "FS2",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "SPEED",
+     "kind": "knob",
+     "raw": 0.42,
+     "display": "6.4 Hz",
+     "controller": "EXP-1",
+     "heel": 0.0,
+     "toe": 0.42
+    },
+    {
+     "id": 1058013185,
+     "name": "DEPTH",
+     "kind": "knob",
+     "raw": 0.4995,
+     "display": "50%"
+    },
+    {
+     "id": 1058013186,
+     "name": "RISE",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013187,
+     "name": "VOLSNS",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    }
+   ]
+  },
+  {
+   "fx": 5,
+   "slot": 8,
+   "model_id": 33882131,
+   "empty": false,
+   "name": "Line 6 Drive",
+   "category": "Distortion",
+   "category_key": "distortion",
+   "enabled": true,
+   "zone": "pre",
+   "order": 5,
+   "footswitch": "FS1",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "DRIVE",
+     "kind": "knob",
+     "raw": 0.6019,
+     "display": "60%"
+    },
+    {
+     "id": 1058013186,
+     "name": "BASS",
+     "kind": "knob",
+     "raw": 0.8906,
+     "display": "89%"
+    },
+    {
+     "id": 1058013187,
+     "name": "MID",
+     "kind": "knob",
+     "raw": 0.28,
+     "display": "28%"
+    },
+    {
+     "id": 1058013188,
+     "name": "TREBLE",
+     "kind": "knob",
+     "raw": 0.4575,
+     "display": "46%"
+    },
+    {
+     "id": 1058013189,
+     "name": "OUTPUT",
+     "kind": "knob",
+     "raw": 0.3955,
+     "display": "40%"
+    }
+   ]
+  },
+  {
+   "fx": 6,
+   "slot": 9,
+   "model_id": 34209820,
+   "empty": false,
+   "name": "Synth String",
+   "category": "Filter",
+   "category_key": "filter",
+   "enabled": true,
+   "zone": "pre",
+   "order": 0,
+   "footswitch": "FS5",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "SPEED",
+     "kind": "knob",
+     "raw": 0.0154,
+     "display": "0.3 Hz"
+    },
+    {
+     "id": 1058013185,
+     "name": "FREQ",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013186,
+     "name": "ATTACK",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013187,
+     "name": "PITCH",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    }
+   ]
+  },
+  {
+   "fx": 7,
+   "slot": 10,
+   "model_id": 34013188,
+   "empty": false,
+   "name": "Volume Pedal",
+   "category": "Volume / Pan",
+   "category_key": "volume",
+   "enabled": true,
+   "zone": "pre",
+   "order": 3,
+   "footswitch": "EXP toe switch",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "VOLUME",
+     "kind": "knob",
+     "raw": 0.27,
+     "display": "27%",
+     "controller": "EXP-2",
+     "heel": 0.0,
+     "toe": 0.27
+    }
+   ]
+  },
+  {
+   "fx": 8,
+   "slot": 11,
+   "model_id": 34144260,
+   "empty": false,
+   "name": "Bass Octaver",
+   "category": "Pitch",
+   "category_key": "pitch",
+   "enabled": true,
+   "zone": "pre",
+   "order": 1,
+   "footswitch": "FS6",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "TONE",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013186,
+     "name": "NORMAL",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013187,
+     "name": "OCTAVE",
+     "kind": "knob",
+     "raw": 0.85,
+     "display": "85%"
+    }
+   ]
+  }
+ ],
+ "path": {
+  "pre": [
+   6,
+   8,
+   2,
+   7,
+   1,
+   5
+  ],
+  "a_pre": [],
+  "b_pre": [],
+  "a_post": [],
+  "b_post": [],
+  "post": [
+   4,
+   3
+  ]
+ },
+ "path_text": "Synth String > Bass Octaver > Tron Up > Volume Pedal > Slow Filter > Line 6 Drive > Mixer > Pitch Vibrato > Stereo Delay"
+}

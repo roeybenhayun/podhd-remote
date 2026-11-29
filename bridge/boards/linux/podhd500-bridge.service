@@ -1,0 +1,19 @@
+# POD HD500 bridge as a service (installed by bridge/boards/linux/deploy.sh; USER and HOME are filled in there).
+#   sudo systemctl start|stop|restart|status podhd500-bridge      journalctl -u podhd500-bridge -f
+[Unit]
+Description=POD HD500 bridge (USB, web UI, Bluetooth)
+After=bluetooth.service network.target
+Wants=bluetooth.service
+
+[Service]
+User=@USER@
+WorkingDirectory=@HOME@/podhd500
+# As root: wait for the Bluetooth adapter and load the dongle's firmware (lost at every power-off).
+ExecStartPre=-+@HOME@/podhd500/bridge.sh bt-setup
+ExecStart=@HOME@/podhd500/bridge.sh run
+# The server keeps running without the POD and waits for it (journal 27); this is for anything unexpected.
+Restart=always
+RestartSec=4
+
+[Install]
+WantedBy=multi-user.target

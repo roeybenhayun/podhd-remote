@@ -1,0 +1,26 @@
+id	name	how
+0x0f	Variax model	static (VariaxControlsPanel)
+0x10	Variax (unnamed)	static (VariaxControlsPanel)
+0x15	Variax (unnamed)	static (VariaxControlsPanel)
+0x17	Tempo, BPM float 30..240	live
+0x2c	Mixer path A level, dB float	live (UI)
+0x2d	Mixer path B level, dB float	live (UI)
+0x2e	Mixer path A pan, float -1 (L) .. +1 (R)	live (UI)
+0x2f	Mixer path B pan, float -1 .. +1	live (UI)
+0x32	Amp A E.R. (early reflections), float 0..1	live (UI)
+0x33	Amp B E.R.	static (pair of 0x32)
+0x34	Amp A mic, index into mic table	static + value matches UI
+0x35	Amp B mic	static
+0x36	Input 1 source: 1 Guitar, 2 Mic, 3 Aux, 5 Guitar+Aux, 6 Guitar+Variax, 7 Guit+Aux+Varx, 8 Variax, 9 Variax Mags	live (UI)
+0x37	Input 2 source: 0 Same, 1 Guitar, then as input 1	live (UI) for 0 and 1
+0x55	Guitar In-Z: 0 Auto, 1 22K, 2 32K, 3 70K, 4 90K, 5 136K, 6 230K, 7 1M, 8 3.5M	live (UI)
+0x56	Variax (unnamed)	static (VariaxControlsPanel)
+0x57	Cab A LOW CUT, float 0..1	live (UI)
+0x58	Cab B LOW CUT	static (pair)
+0x59	Cab A RES LEVEL	live (UI)
+0x5a	Cab B RES LEVEL	static (pair)
+0x5b	Cab A THUMP	live (UI)
+0x5c	Cab B THUMP	static (pair)
+0x5d	Cab A DECAY	live (UI)
+0x5e	Cab B DECAY	static (pair)
+0x60	Variax (unnamed)	static (VariaxControlsPanel)

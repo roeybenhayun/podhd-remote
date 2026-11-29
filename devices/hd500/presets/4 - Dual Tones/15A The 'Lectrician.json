@@ -1,0 +1,491 @@
+{
+ "setlist": 3,
+ "setlist_name": "Dual Tones",
+ "preset": 56,
+ "slot": "15A",
+ "name": "The 'Lectrician",
+ "tempo_bpm": 120.01,
+ "inputs": {
+  "input1": {
+   "value": 2,
+   "label": "Mic"
+  },
+  "input2": {
+   "value": 0,
+   "label": "Same"
+  },
+  "guitar_in_z": {
+   "value": 7,
+   "label": "1M"
+  }
+ },
+ "mixer": {
+  "a": {
+   "level_db": -25.0,
+   "pan": 0.01
+  },
+  "b": {
+   "level_db": 0.0,
+   "pan": 0.01
+  }
+ },
+ "amps": [
+  {
+   "path": "A",
+   "slot": 0,
+   "model_id": 524287,
+   "empty": true,
+   "name": "(none)",
+   "enabled": false,
+   "params": [],
+   "cab": {
+    "slot": 1,
+    "model_id": 17235968,
+    "name": "2x12 PhD Ported",
+    "mic": {
+     "value": 3,
+     "label": "421 Dynamic"
+    },
+    "er": 0.0,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 87,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 89,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 91,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 93,
+      "raw": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "path": "B",
+   "slot": 2,
+   "model_id": 524287,
+   "empty": true,
+   "name": "(none)",
+   "enabled": false,
+   "params": [],
+   "cab": {
+    "slot": 3,
+    "model_id": 17235973,
+    "name": "1x12 Blue Bell",
+    "mic": {
+     "value": 0,
+     "label": "57 On Axis"
+    },
+    "er": 0.4,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 88,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 90,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 92,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 94,
+      "raw": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "amp_position": "paths",
+ "fx": [
+  {
+   "fx": 1,
+   "slot": 4,
+   "model_id": 34144259,
+   "empty": false,
+   "name": "Smart Harmony",
+   "category": "Pitch",
+   "category_key": "pitch",
+   "enabled": true,
+   "zone": "a_pre",
+   "order": 3,
+   "footswitch": "FS1",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1056970753,
+     "name": "KEY",
+     "kind": "menu",
+     "raw": 7,
+     "display": "E"
+    },
+    {
+     "id": 1056970754,
+     "name": "SHIFT",
+     "kind": "menu",
+     "raw": 4,
+     "display": "4"
+    },
+    {
+     "id": 1056970755,
+     "name": "SCALE",
+     "kind": "menu",
+     "raw": 0,
+     "display": "Major"
+    },
+    {
+     "id": 1057030145,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.54,
+     "display": "54%"
+    }
+   ]
+  },
+  {
+   "fx": 2,
+   "slot": 5,
+   "model_id": 33816614,
+   "empty": false,
+   "name": "Echo",
+   "category": "Reverb",
+   "category_key": "reverb",
+   "enabled": true,
+   "zone": "a_pre",
+   "order": 1,
+   "footswitch": "FS2",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "DECAY",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013186,
+     "name": "PRE DELAY",
+     "kind": "knob",
+     "raw": 0.12,
+     "display": "24 ms",
+     "controller": "EXP-1",
+     "heel": 0.02,
+     "toe": 0.12
+    },
+    {
+     "id": 1058013187,
+     "name": "TONE",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    }
+   ]
+  },
+  {
+   "fx": 3,
+   "slot": 6,
+   "model_id": 33882123,
+   "empty": false,
+   "name": "Classic Distortion",
+   "category": "Distortion",
+   "category_key": "distortion",
+   "enabled": true,
+   "zone": "a_pre",
+   "order": 0,
+   "footswitch": "FS3",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "DRIVE",
+     "kind": "knob",
+     "raw": 0.7812,
+     "display": "78%"
+    },
+    {
+     "id": 1058013186,
+     "name": "BASS",
+     "kind": "knob",
+     "raw": 0.4844,
+     "display": "48%"
+    },
+    {
+     "id": 1058013187,
+     "name": "FILTER",
+     "kind": "knob",
+     "raw": 0.4688,
+     "display": "47%"
+    },
+    {
+     "id": 1058013188,
+     "name": "TREBLE",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013189,
+     "name": "OUTPUT",
+     "kind": "knob",
+     "raw": 0.2524,
+     "display": "25%"
+    }
+   ]
+  },
+  {
+   "fx": 4,
+   "slot": 7,
+   "model_id": 34144260,
+   "empty": false,
+   "name": "Bass Octaver",
+   "category": "Pitch",
+   "category_key": "pitch",
+   "enabled": true,
+   "zone": "a_pre",
+   "order": 2,
+   "footswitch": "FS4",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "TONE",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013186,
+     "name": "NORMAL",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013187,
+     "name": "OCTAVE",
+     "kind": "knob",
+     "raw": 0.5035,
+     "display": "50%",
+     "controller": "EXP-3",
+     "heel": 0.0,
+     "toe": 1.0
+    }
+   ]
+  },
+  {
+   "fx": 5,
+   "slot": 8,
+   "model_id": 33751111,
+   "empty": false,
+   "name": "AC Flanger",
+   "category": "Modulation",
+   "category_key": "modulation",
+   "enabled": true,
+   "zone": "a_pre",
+   "order": 4,
+   "footswitch": "FS5",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "SPEED",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0.1 Hz"
+    },
+    {
+     "id": 1058013185,
+     "name": "WIDTH",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013186,
+     "name": "REGEN",
+     "kind": "knob",
+     "raw": 0.88,
+     "display": "88%"
+    },
+    {
+     "id": 1058013187,
+     "name": "MANUAL",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    }
+   ]
+  },
+  {
+   "fx": 6,
+   "slot": 9,
+   "model_id": 33554446,
+   "empty": false,
+   "name": "Tube Comp",
+   "category": "Dynamics",
+   "category_key": "dynamics",
+   "enabled": true,
+   "zone": "b_pre",
+   "order": 6,
+   "footswitch": "FS6",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "THRESH",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013186,
+     "name": "LEVEL",
+     "kind": "knob",
+     "raw": 0.4,
+     "display": "40%"
+    }
+   ]
+  },
+  {
+   "fx": 7,
+   "slot": 10,
+   "model_id": 33685523,
+   "empty": false,
+   "name": "Stereo Delay",
+   "category": "Delay",
+   "category_key": "delay",
+   "enabled": true,
+   "zone": "a_post",
+   "order": 5,
+   "footswitch": "FS7",
+   "tempo_sync": 5,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "L TIME",
+     "kind": "knob",
+     "raw": 0.4268,
+     "display": "865 ms"
+    },
+    {
+     "id": 1058013185,
+     "name": "L FDBK",
+     "kind": "knob",
+     "raw": 0.55,
+     "display": "55%"
+    },
+    {
+     "id": 1058013186,
+     "name": "R TIME",
+     "kind": "knob",
+     "raw": 0.4813,
+     "display": "973 ms"
+    },
+    {
+     "id": 1058013187,
+     "name": "R FDBK",
+     "kind": "knob",
+     "raw": 0.54,
+     "display": "54%"
+    },
+    {
+     "id": 1058013188,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.65,
+     "display": "65%"
+    }
+   ],
+   "tempo_sync_label": "1/2 (3)"
+  },
+  {
+   "fx": 8,
+   "slot": 11,
+   "model_id": 34144259,
+   "empty": false,
+   "name": "Smart Harmony",
+   "category": "Pitch",
+   "category_key": "pitch",
+   "enabled": true,
+   "zone": "b_pre",
+   "order": 7,
+   "footswitch": "FS8",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1056970753,
+     "name": "KEY",
+     "kind": "menu",
+     "raw": 5,
+     "display": "D"
+    },
+    {
+     "id": 1056970754,
+     "name": "SHIFT",
+     "kind": "menu",
+     "raw": 2,
+     "display": "2"
+    },
+    {
+     "id": 1056970755,
+     "name": "SCALE",
+     "kind": "menu",
+     "raw": 2,
+     "display": "Maj Pent"
+    },
+    {
+     "id": 1057030145,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.5035,
+     "display": "50%"
+    }
+   ]
+  }
+ ],
+ "path": {
+  "pre": [],
+  "a_pre": [
+   3,
+   2,
+   4,
+   1,
+   5
+  ],
+  "b_pre": [
+   6,
+   8
+  ],
+  "a_post": [
+   7
+  ],
+  "b_post": [],
+  "post": []
+ },
+ "path_text": "{ A: Classic Distortion > Echo > Bass Octaver > Smart Harmony > AC Flanger > Stereo Delay | B: Tube Comp > Smart Harmony } > Mixer"
+}

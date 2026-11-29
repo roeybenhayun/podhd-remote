@@ -1,0 +1,533 @@
+{
+ "setlist": 2,
+ "setlist_name": "Songs / Style",
+ "preset": 1,
+ "slot": "01B",
+ "name": "Big Hall",
+ "tempo_bpm": 81.08,
+ "inputs": {
+  "input1": {
+   "value": 7,
+   "label": "Guit+Aux+Varx"
+  },
+  "input2": {
+   "value": 0,
+   "label": "Same"
+  },
+  "guitar_in_z": {
+   "value": 7,
+   "label": "1M"
+  }
+ },
+ "mixer": {
+  "a": {
+   "level_db": 0.0,
+   "pan": 0.01
+  },
+  "b": {
+   "level_db": 0.0,
+   "pan": 0.0
+  }
+ },
+ "amps": [
+  {
+   "path": "A",
+   "slot": 0,
+   "model_id": 458762,
+   "empty": false,
+   "name": "Brit J-45 Brt",
+   "enabled": true,
+   "params": [
+    {
+     "id": 1058013187,
+     "name": "DRIVE",
+     "raw": 0.3476,
+     "display": "35%"
+    },
+    {
+     "id": 1058013184,
+     "name": "BASS",
+     "raw": 0.3744,
+     "display": "37%"
+    },
+    {
+     "id": 1058013185,
+     "name": "MID",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013186,
+     "name": "TREBLE",
+     "raw": 0.6524,
+     "display": "65%"
+    },
+    {
+     "id": 1058013188,
+     "name": "PRESENCE",
+     "raw": 0.6882,
+     "display": "69%"
+    },
+    {
+     "id": 1058013189,
+     "name": "CH VOL",
+     "raw": 0.59,
+     "display": "59%"
+    },
+    {
+     "id": 1058013195,
+     "name": "MASTER",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013192,
+     "name": "SAG",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013191,
+     "name": "HUM",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013193,
+     "name": "BIAS",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013194,
+     "name": "BIAS X",
+     "raw": 0.5,
+     "display": "50%"
+    }
+   ],
+   "cab": {
+    "slot": 1,
+    "model_id": 17235968,
+    "name": "2x12 PhD Ported",
+    "mic": {
+     "value": 2,
+     "label": "409 Dynamic"
+    },
+    "er": 0.15,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 87,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 89,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 91,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 93,
+      "raw": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "path": "B",
+   "slot": 2,
+   "model_id": 524287,
+   "empty": true,
+   "name": "(none)",
+   "enabled": false,
+   "params": [],
+   "cab": {
+    "slot": 3,
+    "model_id": 17235973,
+    "name": "1x12 Blue Bell",
+    "mic": {
+     "value": 0,
+     "label": "57 On Axis"
+    },
+    "er": 0.4,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 88,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 90,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 92,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 94,
+      "raw": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "amp_position": "post",
+ "fx": [
+  {
+   "fx": 1,
+   "slot": 4,
+   "model_id": 33554446,
+   "empty": false,
+   "name": "Tube Comp",
+   "category": "Dynamics",
+   "category_key": "dynamics",
+   "enabled": true,
+   "zone": "b_pre",
+   "order": 2,
+   "footswitch": "FS1",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "THRESH",
+     "kind": "knob",
+     "raw": 0.4,
+     "display": "40%"
+    },
+    {
+     "id": 1058013186,
+     "name": "LEVEL",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    }
+   ]
+  },
+  {
+   "fx": 2,
+   "slot": 5,
+   "model_id": 34013189,
+   "empty": false,
+   "name": "Pan",
+   "category": "Volume / Pan",
+   "category_key": "volume",
+   "enabled": true,
+   "zone": "pre",
+   "order": 0,
+   "footswitch": null,
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "PAN",
+     "kind": "knob",
+     "raw": 0.0983,
+     "display": "80%L"
+    }
+   ]
+  },
+  {
+   "fx": 3,
+   "slot": 6,
+   "model_id": 33685523,
+   "empty": false,
+   "name": "Stereo Delay",
+   "category": "Delay",
+   "category_key": "delay",
+   "enabled": true,
+   "zone": "post",
+   "order": 6,
+   "footswitch": "FS3",
+   "tempo_sync": 9,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "L TIME",
+     "kind": "knob",
+     "raw": 0.2354,
+     "display": "486 ms"
+    },
+    {
+     "id": 1058013185,
+     "name": "L FDBK",
+     "kind": "knob",
+     "raw": 0.48,
+     "display": "48%"
+    },
+    {
+     "id": 1058013186,
+     "name": "R TIME",
+     "kind": "knob",
+     "raw": 0.3177,
+     "display": "649 ms"
+    },
+    {
+     "id": 1058013187,
+     "name": "R FDBK",
+     "kind": "knob",
+     "raw": 0.4,
+     "display": "40%"
+    },
+    {
+     "id": 1058013188,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    }
+   ],
+   "tempo_sync_label": "8th (dot)"
+  },
+  {
+   "fx": 4,
+   "slot": 7,
+   "model_id": 33554443,
+   "empty": false,
+   "name": "Red Comp",
+   "category": "Dynamics",
+   "category_key": "dynamics",
+   "enabled": true,
+   "zone": "b_pre",
+   "order": 3,
+   "footswitch": "FS1",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "SUSTAIN",
+     "kind": "knob",
+     "raw": 0.4,
+     "display": "40%"
+    },
+    {
+     "id": 1058013186,
+     "name": "LEVEL",
+     "kind": "knob",
+     "raw": 0.7007,
+     "display": "70%"
+    }
+   ]
+  },
+  {
+   "fx": 5,
+   "slot": 8,
+   "model_id": 34340877,
+   "empty": false,
+   "name": "Mid Focus EQ",
+   "category": "Preamp + EQ",
+   "category_key": "eq",
+   "enabled": true,
+   "zone": "b_pre",
+   "order": 1,
+   "footswitch": "FS5",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "HP FREQ",
+     "kind": "knob",
+     "raw": 0.04,
+     "display": "4%"
+    },
+    {
+     "id": 1058013186,
+     "name": "HP Q",
+     "kind": "knob",
+     "raw": 0.55,
+     "display": "55%"
+    },
+    {
+     "id": 1058013187,
+     "name": "LP FREQ",
+     "kind": "knob",
+     "raw": 0.8,
+     "display": "80%"
+    },
+    {
+     "id": 1058013188,
+     "name": "LP Q",
+     "kind": "knob",
+     "raw": 0.55,
+     "display": "55%"
+    },
+    {
+     "id": 1058013189,
+     "name": "GAIN",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    }
+   ]
+  },
+  {
+   "fx": 6,
+   "slot": 9,
+   "model_id": 33751085,
+   "empty": false,
+   "name": "Pitch Vibrato",
+   "category": "Modulation",
+   "category_key": "modulation",
+   "enabled": true,
+   "zone": "post",
+   "order": 4,
+   "footswitch": "FS2",
+   "tempo_sync": 2,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "SPEED",
+     "kind": "knob",
+     "raw": 0.0191,
+     "display": "0.4 Hz"
+    },
+    {
+     "id": 1058013185,
+     "name": "DEPTH",
+     "kind": "knob",
+     "raw": 0.77,
+     "display": "77%"
+    },
+    {
+     "id": 1058013186,
+     "name": "RISE",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013187,
+     "name": "VOLSNS",
+     "kind": "knob",
+     "raw": 0.1,
+     "display": "10%"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    }
+   ],
+   "tempo_sync_label": "Whole"
+  },
+  {
+   "fx": 7,
+   "slot": 10,
+   "model_id": 33751111,
+   "empty": false,
+   "name": "AC Flanger",
+   "category": "Modulation",
+   "category_key": "modulation",
+   "enabled": false,
+   "zone": "post",
+   "order": 5,
+   "footswitch": "FS7",
+   "tempo_sync": 13,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "SPEED",
+     "kind": "knob",
+     "raw": 0.4069,
+     "display": "6.2 Hz"
+    },
+    {
+     "id": 1058013185,
+     "name": "WIDTH",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013186,
+     "name": "REGEN",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013187,
+     "name": "MANUAL",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    }
+   ],
+   "tempo_sync_label": "16"
+  },
+  {
+   "fx": 8,
+   "slot": 11,
+   "model_id": 33816609,
+   "empty": false,
+   "name": "Hall",
+   "category": "Reverb",
+   "category_key": "reverb",
+   "enabled": true,
+   "zone": "post",
+   "order": 7,
+   "footswitch": "FS4",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "DECAY",
+     "kind": "knob",
+     "raw": 0.77,
+     "display": "77%"
+    },
+    {
+     "id": 1058013186,
+     "name": "PRE DELAY",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "100 ms"
+    },
+    {
+     "id": 1058013187,
+     "name": "TONE",
+     "kind": "knob",
+     "raw": 0.4,
+     "display": "40%"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.3515,
+     "display": "35%"
+    }
+   ]
+  }
+ ],
+ "path": {
+  "pre": [
+   2
+  ],
+  "a_pre": [],
+  "b_pre": [
+   5,
+   1,
+   4
+  ],
+  "a_post": [],
+  "b_post": [],
+  "post": [
+   6,
+   7,
+   3,
+   8
+  ]
+ },
+ "path_text": "Pan > { A: - | B: Mid Focus EQ > Tube Comp > Red Comp } > Mixer > [Amp A: Brit J-45 Brt + 2x12 PhD Ported] > Pitch Vibrato > AC Flanger (off) > Stereo Delay > Hall"
+}

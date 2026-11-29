@@ -1,0 +1,12 @@
+typedef struct { double x, y, w, h; } $R;
+void *(*$m)(void *, void *) = (void *(*)(void *, void *))objc_msgSend;
+void *$app = $m((void *)objc_getClass("NSApplication"), (void *)sel_registerName("sharedApplication"));
+void *$wins = $m($app, (void *)sel_registerName("windows"));
+void *$win = ((void *(*)(void *, void *, unsigned long))objc_msgSend)($wins, (void *)sel_registerName("objectAtIndex:"), WINDEX);
+void *$cv = $m($win, (void *)sel_registerName("contentView"));
+$R $r; ((void (*)($R *, void *, void *))objc_msgSend_stret)(&$r, $cv, (void *)sel_registerName("bounds"));
+void *$rep = ((void *(*)(void *, void *, $R))objc_msgSend)($cv, (void *)sel_registerName("bitmapImageRepForCachingDisplayInRect:"), $r);
+((void (*)(void *, void *, $R, void *))objc_msgSend)($cv, (void *)sel_registerName("cacheDisplayInRect:toBitmapImageRep:"), $r, $rep);
+void *$data = ((void *(*)(void *, void *, unsigned long, void *))objc_msgSend)($rep, (void *)sel_registerName("representationUsingType:properties:"), 4, (void *)0);
+void *$path = ((void *(*)(void *, void *, const char *))objc_msgSend)((void *)objc_getClass("NSString"), (void *)sel_registerName("stringWithUTF8String:"), "OUTPATH");
+(int)((char (*)(void *, void *, void *, char))objc_msgSend)($data, (void *)sel_registerName("writeToFile:atomically:"), $path, 1) + 1000 * (int)$r.w + 1000000 * (int)$r.h

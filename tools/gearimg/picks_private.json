@@ -1,0 +1,490 @@
+{
+ "ampeg_810": {
+  "mode": "white",
+  "page": "https://reverb.com/item/100208347",
+  "site": "reverb.com",
+  "url": "https://rvb-img.reverb.com/i/s--P7fbC7Ig--/quality=medium-low,height=800,width=800,fit=contain/1d478d66-6ca4-446f-87e7-6e11e42b8828.jpg"
+ },
+ "api550": {
+  "mode": "white",
+  "page": "https://apiaudio.com/product/550b-4-band-eq/",
+  "site": "apiaudio.com",
+  "url": "https://apiaudio.com/wp-content/uploads/2024/08/api_550b_front.jpg"
+ },
+ "bassman_tweed": {
+  "mode": "white",
+  "note": "current reissue ('59 Bassman LTD)",
+  "page": "https://reverb.com/item/62916101",
+  "site": "reverb.com",
+  "url": "https://rvb-img.reverb.com/i/s--hOq_gIeJ--/quality=medium-low,height=800,width=800,fit=contain/qvz4yvkkgisa2gy74efd.jpg"
+ },
+ "bogner_412": {
+  "mode": "white",
+  "page": "https://www.musamaailma.fi/en/bogner-412stu-uberkab-x-pattern-straight-4x12-guitar-cabinet",
+  "site": "musamaailma.fi",
+  "url": "https://www.musamaailma.fi/media/catalog/product/cache/f3020b7489dcfc4d1d147cf4dad07b7f/b/o/bogner_412uberkab_1_1000px.jpg"
+ },
+ "bogner_uberschall": {
+  "mode": "white",
+  "page": "https://reverb.com/p/bogner-uberschall-head",
+  "site": "reverb.com",
+  "url": "https://rvb-img.reverb.com/i/s--lJsuMmMu--/quality=medium-low,height=800,width=800,fit=contain/yvbg7vyhsdpzej9ntdc4.jpg"
+ },
+ "boomerang": {
+  "crop": [
+   0.12,
+   0.0,
+   0.88,
+   1.0
+  ],
+  "mode": "white",
+  "note": "BG-2",
+  "page": "https://musicgoround.com/locations/colorado-springs-co/product/S000056972/Maestro-BG-2-BOOMERANG",
+  "site": "musicgoround.com",
+  "tol": 40,
+  "url": "https://cdn11.bigcommerce.com/s-c3f06q9uvc/images/stencil/1280x1280/products/297862/1112231/b47db16e-8f0e-43a0-9623-28936bee6ad7__84308.1748023774.JPG?c=1"
+ },
+ "coles4038": {
+  "crop": [
+   0.3,
+   0.08,
+   0.75,
+   0.85
+  ],
+  "mode": "white",
+  "page": "https://www.coleselectroacoustics.com/microphones/4038-studio-ribbon-microphone",
+  "site": "coleselectroacoustics.com",
+  "tol": 9,
+  "url": "https://coleselectroacoustics.com/wp-content/uploads/2021/11/4038-600x600-1.png"
+ },
+ "colorsound_wah": {
+  "mode": "white",
+  "note": "Wah-Fuzz-Straight",
+  "page": "https://reverb.com/item/18786699-vintage-colorsound-wah-fuzz-straight-original-sola-sound-guitar-effects-pedal",
+  "site": "reverb.com",
+  "url": "https://rvb-img.reverb.com/i/s--QyoWk2LV--/quality=medium-low,height=800,width=800,fit=contain/dnl8sye7qm4lsgnf4bsk.jpg"
+ },
+ "dimension_d": {
+  "crop": [
+   0,
+   0.1,
+   0.97,
+   0.9
+  ],
+  "mode": "white",
+  "page": "https://www.vintageandrare.com/product/Roland-Dimension-D-SDD-320-51805",
+  "site": "vintageandrare.com",
+  "url": "https://images.vintageandrare.com/legacy/product/51805/2003250/original.jpg"
+ },
+ "divided13": {
+  "mode": "white",
+  "page": "https://reverb.com/item/86969071",
+  "site": "reverb.com",
+  "tol": 7,
+  "url": "https://rvb-img.reverb.com/i/s--cLRZkQse--/quality=medium-low,height=800,width=800,fit=contain/rbwxg9lzgz7maabeepyq.jpg"
+ },
+ "dm2": {
+  "mode": "white",
+  "note": "DM-2W Waza Craft reissue",
+  "page": "https://www.boss.info/us/products/dm-2w/",
+  "site": "boss.info",
+  "url": "https://static.roland.com/assets/images/products/gallery/dm-2w_top_gal.jpg"
+ },
+ "dod250": {
+  "mode": "white",
+  "note": "yellow reissue",
+  "page": "https://www.creamcitymusic.com/used-dod-overdrive-preamp-250-overdrive-pedal/",
+  "site": "creamcitymusic.com",
+  "url": "https://cdn11.bigcommerce.com/s-dks6ju/images/stencil/1280x1280/products/29189/579226/6d98835b-1bac-5ba7-8813-39cc4b2245dc__58556.1731017839.jpg?c=2"
+ },
+ "drz_cab": {
+  "mode": "white",
+  "page": "https://drzamps.com/product/z-best/",
+  "site": "drzamps.com",
+  "url": "https://drzamps.com/wp-content/uploads/2015/03/Z-Best-blk-zw-vert-WEB.jpg"
+ },
+ "drz_route66": {
+  "mode": "white",
+  "note": "Legacy Edition",
+  "page": "https://drzamps.com/?p=3631",
+  "site": "drzamps.com",
+  "url": "https://drzamps.com/wp-content/uploads/2015/06/rt66-hd-blk-sp-LEGACY.jpg"
+ },
+ "engl_412": {
+  "mode": "white",
+  "note": "slanted version (E412VS)",
+  "page": "https://www.andertons.co.uk/engl-amplification-pro-cabinet-4x12-slanted-celestion-v30-equipped",
+  "site": "andertons.co.uk",
+  "url": "https://cdn11.bigcommerce.com/s-4hc0jwsnnq/images/stencil/original/products/13019/47352/11000041-ENGL-Pro-Cab-4x12-Slanted-Front__09851.1715105079.jpg?c=1"
+ },
+ "engl_fireball": {
+  "crop": [
+   0,
+   0.3,
+   1,
+   0.672
+  ],
+  "mode": "white",
+  "page": "https://www.engl-amps.com/shop/heads/fireball-100-e635/",
+  "site": "engl-amps.com",
+  "url": "https://www.engl-amps.com/wp-content/uploads/2023/08/Fireball-100-E635-front.jpg"
+ },
+ "fender_6g15": {
+  "mode": "white",
+  "note": "'63 Tube Reverb reissue",
+  "page": "https://creamcitymusic.com/2004-fender-63-tube-reverb-reissue-standalone-brown-wheat",
+  "site": "creamcitymusic.com",
+  "url": "https://cdn11.bigcommerce.com/s-dks6ju/images/stencil/1280x1280/products/4832/408718/01__65966.1716016907.jpg?c=2"
+ },
+ "filter_factory": {
+  "crop": [
+   0,
+   0,
+   1,
+   0.8
+  ],
+  "mode": "white",
+  "note": "dealer watermark on the photo",
+  "page": "https://retrogearshop.com/products/electrix-filter-factory",
+  "site": "retrogearshop.com",
+  "url": "https://retrogearshop.com/cdn/shop/products/1.-Electrix-Filter-Factory-Front.jpg?v=1604069600"
+ },
+ "flying_pan": {
+  "mode": "grab",
+  "note": "2007 reissue; dealer watermark on the photo",
+  "page": "https://www.vintageandrare.com/product/Ibanez-FP-777-Flying-Pan-49945",
+  "site": "vintageandrare.com",
+  "url": "https://images.vintageandrare.com/legacy/product/49945/1915901/original.jpg"
+ },
+ "gibson_eh185": {
+  "crop": [
+   0.04,
+   0.03,
+   0.97,
+   0.99
+  ],
+  "mode": "grab",
+  "page": "https://cartervintage.com/shop/gibson-eh-185-1x12-combo-1940s-tweed/2n1mVoxxowcmIawNi8ep3qpviHd",
+  "site": "cartervintage.com",
+  "url": "https://backend.cartervintage.com/sized-images/2BA6HRjgtWtExGwfsgBD6nYtxhV/2nAimi3sD9bqsXrJtCxyTXmT3uh/original.jpeg"
+ },
+ "gk_800rb": {
+  "mode": "white",
+  "page": "https://reverb.com/p/gallien-krueger-800rb",
+  "site": "reverb.com",
+  "url": "https://rvb-img.reverb.com/i/s--CB-RCz4u--/quality=medium-low,height=800,width=800,fit=contain/tcw0wtz9rmfdcondylpg.jpg"
+ },
+ "goatkeeper": {
+  "mode": "white",
+  "note": "GK3",
+  "page": "https://www.premierguitar.com/gear/lightfoot-labs-goatkeeper-gk3-pedal-review",
+  "site": "premierguitar.com",
+  "tol": 8,
+  "url": "https://www.premierguitar.com/media-library/image.jpg?id=25760425&width=2000&quality=90"
+ },
+ "gr700": {
+  "mode": "white",
+  "page": "https://reverb.com/item/58239494-roland-gr-700-1980s-guitar-synthesizer-board-x2757-used",
+  "site": "reverb.com",
+  "tol": 6,
+  "url": "https://rvb-img.reverb.com/i/s--Eq1IvSdd--/quality=medium-low,height=800,width=800,fit=contain/qcxhkjqtyhokpw70zzwk.jpg"
+ },
+ "hiwatt_412": {
+  "mode": "white",
+  "note": "current production SE4123F",
+  "page": "https://www.sonovente.com/en-gb/hiwatt-se4123f-fane-f75-p112456.html",
+  "site": "sonovente.com",
+  "url": "https://static.sonovente.com/img/library/zoom/112/optim/112456_2.jpg"
+ },
+ "hiwatt_dr103": {
+  "mode": "alpha",
+  "note": "current production",
+  "page": "https://britampco.co.uk/hiwatt/shop/details/dr103-head/",
+  "site": "britampco.co.uk",
+  "url": "https://britampco.co.uk/wp-content/uploads/2026/04/HW-DR103-HD-BLACK-FRONT.png"
+ },
+ "korg_x911": {
+  "mode": "white",
+  "page": "https://www.themusiczoo.com/products/korg-x-911-guitar-synthesizer",
+  "site": "themusiczoo.com",
+  "url": "https://www.themusiczoo.com/cdn/shop/products/53907_Korg_X_911_Vintage_analog_monophonic_guitar_synthesizer_1.jpg?v=1598024242"
+ },
+ "leslie": {
+  "mode": "white",
+  "note": "Leslie 147A - same family as the 145",
+  "page": "https://equipboard.com/items/leslie-speaker-147",
+  "site": "equipboard.com",
+  "url": "https://images.equipboard.com/uploads/item/image/9931/hammond-leslie-speaker-147a-xl.webp?v=1795003278"
+ },
+ "marshall_412": {
+  "crop": [
+   0.247,
+   0.315,
+   0.745,
+   0.8
+  ],
+  "mode": "rect",
+  "page": "https://www.marshall.com/us/en/product/1960a-4x12-angled-cabinet",
+  "site": "marshall.com",
+  "url": "https://images.ctfassets.net/javen7msabdh/6iX88yrclLsDyz3yNAocQO/089b581382c7be7ac6e2ce744795ca8c/1960a-PLP-desktop.jpg"
+ },
+ "marshall_412_basket": {
+  "crop": [
+   0.2294,
+   0.3344,
+   0.7531,
+   0.824
+  ],
+  "mode": "rect",
+  "note": "1960AX reissue",
+  "page": "https://www.marshall.com/us/en/product/1960ax-4x12-angled-cabinet",
+  "site": "marshall.com",
+  "url": "https://images.ctfassets.net/javen7msabdh/74lcQsabbHnKRSP8TeTlX0/5a0f8ab0ba906e5301bd43c50aa0d431/1960ax-PLP-desktop.jpg"
+ },
+ "md409": {
+  "crop": [
+   0.08,
+   0.0,
+   0.92,
+   1.0
+  ],
+  "mode": "white",
+  "page": "https://reverb.com/item/96872380-vintage-sennheiser-md-409-u3-made-in-germany-black",
+  "site": "reverb.com",
+  "tol": 52,
+  "url": "https://rvb-img.reverb.com/i/s--hCBO1F0c--/quality=medium-low,height=800,width=800,fit=contain/3a63b15c-1ee7-4249-bdab-056f861b7ac9.jpeg"
+ },
+ "mesa_412": {
+  "mode": "alpha",
+  "page": "https://www.gibson.com/products/mesa-boogie-4x12-rectifier-standard-slant-cabinet-black-bronco",
+  "site": "gibson.com",
+  "url": "https://cdn.shopify.com/s/files/1/0659/3966/9171/files/0.412R.SL.AB.F_1_Front.png?v=1748461036&width=1600"
+ },
+ "micro_amp": {
+  "crop": [
+   0.24,
+   0.07,
+   0.737,
+   0.93
+  ],
+  "mode": "white",
+  "note": "current M133",
+  "page": "https://www.jimdunlop.com/mxr-micro-amp/",
+  "site": "jimdunlop.com",
+  "tol": 6,
+  "url": "https://cdn11.bigcommerce.com/s-n26aknlnlm/products/603/images/6275/11133000001.MAIN__67570.1663874794.1280.1280.jpg?c=2"
+ },
+ "mutron3": {
+  "mode": "grab",
+  "note": "dealer watermark on the photo",
+  "page": "https://www.vintageandrare.com/product/Musitronics-Mu-Tron-III-Mutron-47581",
+  "site": "vintageandrare.com",
+  "url": "https://images.vintageandrare.com/legacy/product/47581/1837495/original.jpg"
+ },
+ "mxr_10band": {
+  "crop": [
+   0.06,
+   0.15,
+   0.922,
+   0.84
+  ],
+  "mode": "white",
+  "note": "M108S",
+  "page": "https://www.jimdunlop.com/mxr-ten-band-eq/",
+  "site": "jimdunlop.com",
+  "tol": 8,
+  "url": "https://cdn11.bigcommerce.com/s-n26aknlnlm/images/stencil/1280x1280/products/597/6241/11108040001.MAIN__58622.1663874793.jpg?c=2"
+ },
+ "mxr_flanger": {
+  "crop": [
+   0.07,
+   0.18,
+   0.89,
+   0.82
+  ],
+  "mode": "white",
+  "note": "M117R reissue",
+  "page": "https://www.jimdunlop.com/mxr-flanger/",
+  "site": "jimdunlop.com",
+  "url": "https://cdn11.bigcommerce.com/s-n26aknlnlm/products/601/images/6263/11117000101.MAIN__57059.1663874794.1280.1280.jpg?c=2"
+ },
+ "oberheim_vcf": {
+  "mode": "white",
+  "page": "https://reverb.com/item/43962714-oberheim-vcf-200-voltage-controlled-filter",
+  "site": "reverb.com",
+  "tol": 8,
+  "url": "https://rvb-img.reverb.com/i/s--spx1ViFM--/quality=medium-low,height=800,width=800,fit=contain/ajtn4gdmdubxwk9k9n2m.jpg"
+ },
+ "octabass": {
+  "mode": "white",
+  "page": "https://www.pitbullaudio.com/ebs-octabass-octave-divider-pedal.html",
+  "site": "pitbullaudio.com",
+  "url": "https://www.pitbullaudio.com/media/catalog/product/e/b/ebs-oc-1.jpg"
+ },
+ "octavia": {
+  "crop": [
+   0.2,
+   0.03,
+   0.8,
+   0.99
+  ],
+  "mode": "grab",
+  "page": "https://vintageandrare.com/product/Tycobrahe-Octavia-95220",
+  "site": "vintageandrare.com",
+  "url": "https://images.vintageandrare.com/legacy/product/95220/9271070/original.jpg"
+ },
+ "orange_or80": {
+  "crop": [
+   0.02,
+   0.25,
+   0.98,
+   0.83
+  ],
+  "mode": "grab",
+  "note": "1974 OR120 - the OR80 looks the same",
+  "page": "https://reverb.com/item/101572636",
+  "site": "reverb.com",
+  "url": "https://rvb-img.reverb.com/i/s--N9Zvt2hh--/quality=medium-low,height=800,width=800,fit=contain/2476f241-94d6-48e2-8b7c-7e0e30fa6753.jpeg"
+ },
+ "park75": {
+  "mode": "white",
+  "note": "modern Park P75 reissue",
+  "page": "https://reverb.com/item/100520048",
+  "site": "reverb.com",
+  "url": "https://rvb-img.reverb.com/i/s---FFzRpJT--/quality=medium-low,height=800,width=800,fit=contain/c1c39a75-42ce-4996-a5c2-f19a9348c7ca.jpg"
+ },
+ "peavey_5150": {
+  "crop": [
+   0,
+   0.2,
+   1,
+   0.8
+  ],
+  "mode": "white",
+  "page": "https://reverb.com/p/peavey-5150-block-letter-2-channel-120-watt-guitar-amp-head",
+  "site": "reverb.com",
+  "tol": 42,
+  "url": "https://rvb-img.reverb.com/i/s--ZRZExK4m--/quality=medium-low,height=800,width=800,fit=contain/egtp9v2ogqvubwciorxt.png"
+ },
+ "real_mccoy": {
+  "crop": [
+   0.12,
+   0.08,
+   0.92,
+   0.95
+  ],
+  "mode": "white",
+  "page": "https://en.audiofanzine.com/guitar-wah-wah-auto-wah-filter/real-mccoy-custom/RMC-1/",
+  "site": "audiofanzine.com",
+  "tol": 42,
+  "url": "https://medias.audiofanzine.com/images/normal/real-mccoy-custom-rmc-1-5911039.jpg"
+ },
+ "requisite_y7": {
+  "crop": [
+   0,
+   0.14,
+   1,
+   0.8
+  ],
+  "mode": "rect",
+  "page": "https://reverb.com/item/85443059-requisite-y7-tube-microphone-preamp-di-rare",
+  "site": "reverb.com",
+  "url": "https://rvb-img.reverb.com/i/s--t-B7PjRY--/quality=medium-low,height=800,width=800,fit=contain/kpcvjohfljvu9923qssf.jpg"
+ },
+ "roctave": {
+  "mode": "grab",
+  "page": "https://reverb.com/item/93067552-paia-roctave-divider-octave-crazy-pedal-1988",
+  "site": "reverb.com",
+  "url": "https://rvb-img.reverb.com/i/s--LcuIyFkk--/quality=medium-low,height=800,width=800,fit=contain/d77669e9-5a12-40ca-94b8-23e53f86c4ef.jpg"
+ },
+ "royer121": {
+  "mode": "alpha",
+  "page": "https://royerlabs.com/r-121/",
+  "site": "royerlabs.com",
+  "url": "https://www.royerlabs.com/hs-fs/hubfs/royer-library/opt-r-121.webp?width=1000&name=opt-r-121.webp"
+ },
+ "seek_wah": {
+  "mode": "white",
+  "page": "https://equipboard.com/items/z-vex-seek-wah",
+  "site": "equipboard.com",
+  "url": "https://images.equipboard.com/uploads/item/image/19401/z-vex-seek-wah-xl.webp?v=1795003370"
+ },
+ "soldano_slo100": {
+  "mode": "white",
+  "note": "current SLO-100 Classic",
+  "page": "https://www.soldano.com/products/classic/amplifiers/slo-100-classic/",
+  "site": "soldano.com",
+  "url": "https://www.soldano.com/wp-content/uploads/2020/03/SLO100_Classic-Featured.jpg"
+ },
+ "supro": {
+  "crop": [
+   0.1,
+   0.02,
+   0.9,
+   0.98
+  ],
+  "mode": "grab",
+  "page": "https://reverb.com/item/98720702",
+  "site": "reverb.com",
+  "url": "https://rvb-img.reverb.com/i/s--XdcIv_5W--/quality=medium-low,height=800,width=800,fit=contain/acvufioxgujhx7mlz3rc.jpg"
+ },
+ "tri_stereo_chorus": {
+  "crop": [
+   0.0225,
+   0.6645,
+   0.9655,
+   0.858
+  ],
+  "mode": "rect",
+  "note": "DyTronics CS-5",
+  "page": "https://uk.pinterest.com/pin/dytronics-cs5-tri-stereo-chorus-splitter--637822365952913424/",
+  "site": "pinterest.com",
+  "url": "https://i.pinimg.com/originals/11/3c/30/113c30b5f5e414c549019ae97bb0c894.jpg"
+ },
+ "tube_driver": {
+  "mode": "white",
+  "page": "https://www.creamcitymusic.com/vintage-chandler-tube-driver-overdrive-pedal",
+  "site": "creamcitymusic.com",
+  "tol": 6,
+  "url": "https://cdn11.bigcommerce.com/s-dks6ju/images/stencil/1280x1280/products/7907/422649/1__84600.1715978022.jpg?c=2"
+ },
+ "u87": {
+  "mode": "alpha",
+  "note": "U 87 Ai",
+  "page": "https://www.neumann.com/en-us/products/microphones/u-87-ai/",
+  "site": "neumann.com",
+  "url": "https://assets.sennheiser.com/assets/U-87-Ai_Neumann-Studio-Microphone_M.png/Zz0wMzc0NjcyY2U3YWMxMWYwOTQ2OWNlM2Q3NWM0MGYwNw==?height=1600&format=png"
+ },
+ "vb2": {
+  "mode": "white",
+  "note": "VB-2W Waza Craft reissue",
+  "page": "https://www.boss.info/us/products/vb-2w/",
+  "site": "boss.info",
+  "url": "https://static.roland.com/assets/images/products/gallery/vb_2w_top_gal.jpg"
+ },
+ "vibratone": {
+  "crop": [
+   0.175,
+   0.03,
+   0.865,
+   0.945
+  ],
+  "mode": "rect",
+  "page": "https://cartervintage.com/shop/fender-vibratone-1x10-rotary-speaker-cabinet-1969-black/2ujIFX8hVjxc6XPo4nnsJ0TZTHD",
+  "site": "cartervintage.com",
+  "url": "https://backend.cartervintage.com/sized-images/2BA6HRjgtWtExGwfsgBD6nYtxhV/2uu6VlPxCUfP1KQKhyAEUL3E9U2/original.jpeg"
+ },
+ "vox_ac30_fawn": {
+  "crop": [
+   0.108,
+   0.19,
+   0.924,
+   0.763
+  ],
+  "mode": "rect",
+  "note": "1961 original",
+  "page": "https://reverb.com/item/94247719-vox-ac30-fawn-1961",
+  "site": "reverb.com",
+  "url": "https://rvb-img.reverb.com/i/s--w2Pl0tim--/quality=medium-low,height=800,width=800,fit=contain/a60045cb-caf1-4d20-9470-9187b371d3e6.jpg"
+ }
+}

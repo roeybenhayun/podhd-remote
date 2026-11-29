@@ -1,0 +1,114 @@
+DynamicsModels	0x02000011	GATE	Noise Gate
+DynamicsModels	0x02000013	HDGT	Hard Gate
+DynamicsModels	0x0200000e	TCMP	Tube Comp
+DynamicsModels	0x0200000b	REDC	Red Comp
+DynamicsModels	0x0200000c	BCMP	Blue Comp
+DynamicsModels	0x0200000d	BCTR	Blue Comp Treb
+DynamicsModels	0x0200000f	L6VC	Vetta Comp
+DynamicsModels	0x02000010	L6VJ	Vetta Juice
+DynamicsModels	0x02000012	BSCP	Boost Comp
+DistortionModels	0x0205000d	TBDR	Tube Drive
+DistortionModels	0x0205000e	SCMR	Screamer
+DistortionModels	0x02050010	OVER	Overdrive
+DistortionModels	0x0205000b	CDST	Classic Distortion
+DistortionModels	0x02050016	HDIS	Heavy Distortion
+DistortionModels	0x02050018	CDRV	Color Drive
+DistortionModels	0x02050015	BUZZ	Buzz Saw
+DistortionModels	0x02050011	FFZZ	Facial Fuzz
+DistortionModels	0x02050017	JUMB	Jumbo Fuzz
+DistortionModels	0x0205000f	FUZZ	Fuzz Pi
+DistortionModels	0x0205000a	JFUZ	Jet Fuzz
+DistortionModels	0x02050013	L6DR	Line 6 Drive
+DistortionModels	0x02050012	L6DI	Line 6 Distortion
+DistortionModels	0x02050014	SFUZ	Sub Octave Fuzz
+DistortionModels	0x0205000c	OCFZ	Octave Fuzz
+ModulationModels	0x02030043	PTRM	Pattern Tremolo
+ModulationModels	0x0203002f	PANN	Panner
+ModulationModels	0x02030021	BIAS	Bias Tremolo
+ModulationModels	0x02030020	OPTO	Opto Tremolo
+ModulationModels	0x02030045	SPHS	Script Phase
+ModulationModels	0x02030024	PPHS	Panned Phaser
+ModulationModels	0x02030040	BARB	Barberpole Phaser
+ModulationModels	0x02030023	DPHS	Dual Phaser
+ModulationModels	0x02030025	UVIB	U-Vibe
+ModulationModels	0x02030022	PHSR	Phaser
+ModulationModels	0x0203002d	PVIB	Pitch Vibrato
+ModulationModels	0x0203002b	DIMN	Dimension
+ModulationModels	0x0203002a	ACHR	Analog Chorus
+ModulationModels	0x0203002c	TCHR	Tri Chorus
+ModulationModels	0x02030028	AFLG	Analog Flanger
+ModulationModels	0x02030029	JFLG	Jet FLanger
+ModulationModels	0x02030047	ACFG	AC Flanger
+ModulationModels	0x02030049	80FG	80A Flanger
+ModulationModels	0x02030042	FSHF	Frequency Shifter
+ModulationModels	0x0203002e	RING	Ring Modulator
+ModulationModels	0x02030026	ROTD	Rotary Drum
+ModulationModels	0x02030027	RTDH	Rotary Drum & Horn
+FilterModels	0x020a001d	VOIC	Voice Box
+FilterModels	0x020a001e	VTRN	V-Tron
+FilterModels	0x020a0014	QFIL	Q Filter
+FilterModels	0x020a0026	VOCO	Vocoder
+FilterModels	0x020a0011	SEKR	Seeker
+FilterModels	0x020a0012	OWAH	Obi Wah
+FilterModels	0x020a000f	TRNU	Tron Up
+FilterModels	0x020a0010	TRND	Tron Down
+FilterModels	0x020a0015	THRB	Throbber
+FilterModels	0x020a0013	SLOW	Slow Filter
+FilterModels	0x020a0016	SPNC	Spin Cycle
+FilterModels	0x020a0017	COMT	Comet Trails
+FilterModels	0x020a0018	OSYN	Octisynth
+FilterModels	0x020a001a	SYNM	Synth-O-Matic
+FilterModels	0x020a001b	ASYN	Attack Synth
+FilterModels	0x020a001c	SYNS	Synth String
+FilterModels	0x020a0019	GRWL	Growler
+PitchModels	0x02090004	BOCT	Bass Octaver
+PitchModels	0x02090002	L6PG	Pitch Glide
+PitchModels	0x02090003	L6SH	Smart Harmony
+EQModels	0x020c0009	GREQ	Graphic EQ
+EQModels	0x020c000b	PREQ	Parametric EQ
+EQModels	0x020c000a	STEQ	Studio EQ
+EQModels	0x020c000c	4BEQ	4 Band Shift EQ
+EQModels	0x020c000d	MDEQ	Mid Focus EQ
+EQModels	0x020c000e	MPRE	Vintage Pre
+DelayModels	0x02020020	PONG	Ping Pong
+DelayModels	0x02020022	DYND	Dynamic Delay
+DelayModels	0x02020013	SDLY	Stereo Delay
+DelayModels	0x02020011	DDLY	Digital Delay
+DelayModels	0x02020012	DMOD	Digital Dly w/Mod
+DelayModels	0x02020021	RVRS	Reverse Delay
+DelayModels	0x0202001d	LORS	Lo Res Delay
+DelayModels	0x0202002a	TUBE	Tube Echo
+DelayModels	0x0202002b	TUST	Tube Echo Dry
+DelayModels	0x0202002c	TEKO	Tape Echo
+DelayModels	0x0202002d	TEST	Tape Echo Dry
+DelayModels	0x0202002e	SWEP	Sweep Echo
+DelayModels	0x0202002f	SWST	Sweep Echo Dry
+DelayModels	0x02020030	EPLT	Echo Platter
+DelayModels	0x02020031	EPST	Echo Platter Dry
+DelayModels	0x02020015	ADLY	Analog Dly w/Mod
+DelayModels	0x02020014	ANEC	Analog Echo
+DelayModels	0x02020023	AVEC	Auto-Volume
+DelayModels	0x0202001a	MHED	Multi-Head Delay
+ReverbModels	0x0204001e	PLAT	Plate
+ReverbModels	0x0204001f	ROOM	Room
+ReverbModels	0x02040020	CHMB	Chamber
+ReverbModels	0x02040021	HALL	Hall
+ReverbModels	0x02040026	ECHO	Echo
+ReverbModels	0x02040025	TILE	Tile
+ReverbModels	0x02040024	CAVE	Cave
+ReverbModels	0x02040022	DUCK	Ducking
+ReverbModels	0x02040023	OCTO	Octo
+ReverbModels	0x0204001d	SPRG	Spring
+ReverbModels	0x0204001c	63SP	'63 Spring
+ReverbModels	0x02040027	PVRB	Particle Verb
+VolumeModels	0x02070004	VOL_	Volume Pedal
+VolumeModels	0x02070005	PAN_	Pan
+WahModels	0x0206000c	FASL	Fassel
+WahModels	0x02060011	CNWH	Conductor
+WahModels	0x02060010	TWAH	Throaty
+WahModels	0x02060012	CLWH	Colorful
+WahModels	0x0206000b	VWAH	Vetta Wah
+WahModels	0x0206000e	CWAH	Chrome
+WahModels	0x0206000f	CCWH	Chrome Custom
+WahModels	0x0206000d	WWAH	Weeper
+FXLoopModels	0x02080000	FXLP	FX Loop

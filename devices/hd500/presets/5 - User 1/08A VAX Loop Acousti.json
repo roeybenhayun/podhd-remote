@@ -1,0 +1,552 @@
+{
+ "setlist": 4,
+ "setlist_name": "User 1",
+ "preset": 28,
+ "slot": "08A",
+ "name": "VAX Loop Acousti",
+ "tempo_bpm": 86.96,
+ "inputs": {
+  "input1": {
+   "value": 7,
+   "label": "Guit+Aux+Varx"
+  },
+  "input2": {
+   "value": 9,
+   "label": "Variax Mags"
+  },
+  "guitar_in_z": {
+   "value": 7,
+   "label": "1M"
+  }
+ },
+ "mixer": {
+  "a": {
+   "level_db": 0.0,
+   "pan": 0.0
+  },
+  "b": {
+   "level_db": 0.0,
+   "pan": 0.0
+  }
+ },
+ "amps": [
+  {
+   "path": "A",
+   "slot": 0,
+   "model_id": 458782,
+   "empty": false,
+   "name": "Blackface 'Lux Nrm Pre",
+   "enabled": true,
+   "params": [
+    {
+     "id": 1058013187,
+     "name": "DRIVE",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013184,
+     "name": "BASS",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013185,
+     "name": "MID",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013186,
+     "name": "TREBLE",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013188,
+     "name": "PRESENCE",
+     "raw": 0.0,
+     "display": "0%"
+    },
+    {
+     "id": 1058013189,
+     "name": "CH VOL",
+     "raw": 0.0,
+     "display": "0%"
+    }
+   ],
+   "cab": {
+    "slot": 1,
+    "model_id": 17301503,
+    "name": "(none)",
+    "mic": {
+     "value": 0,
+     "label": "57 On Axis"
+    },
+    "er": 0.12,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 87,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 89,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 91,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 93,
+      "raw": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "path": "B",
+   "slot": 2,
+   "model_id": 458782,
+   "empty": false,
+   "name": "Blackface 'Lux Nrm Pre",
+   "enabled": true,
+   "params": [
+    {
+     "id": 1058013187,
+     "name": "DRIVE",
+     "raw": 0.6643,
+     "display": "66%"
+    },
+    {
+     "id": 1058013184,
+     "name": "BASS",
+     "raw": 1.0,
+     "display": "100%"
+    },
+    {
+     "id": 1058013185,
+     "name": "MID",
+     "raw": 0.5074,
+     "display": "51%"
+    },
+    {
+     "id": 1058013186,
+     "name": "TREBLE",
+     "raw": 0.29,
+     "display": "29%"
+    },
+    {
+     "id": 1058013188,
+     "name": "PRESENCE",
+     "raw": 0.3565,
+     "display": "36%"
+    },
+    {
+     "id": 1058013189,
+     "name": "CH VOL",
+     "raw": 1.0,
+     "display": "100%"
+    }
+   ],
+   "cab": {
+    "slot": 3,
+    "model_id": 17301503,
+    "name": "(none)",
+    "mic": {
+     "value": 0,
+     "label": "57 On Axis"
+    },
+    "er": 0.12,
+    "params": [
+     {
+      "name": "LOW CUT",
+      "sys_id": 88,
+      "raw": 0.0
+     },
+     {
+      "name": "RES LEVEL",
+      "sys_id": 90,
+      "raw": 0.5
+     },
+     {
+      "name": "THUMP",
+      "sys_id": 92,
+      "raw": 0.5
+     },
+     {
+      "name": "DECAY",
+      "sys_id": 94,
+      "raw": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "amp_position": "paths",
+ "fx": [
+  {
+   "fx": 1,
+   "slot": 4,
+   "model_id": 34340874,
+   "empty": false,
+   "name": "Studio EQ",
+   "category": "Preamp + EQ",
+   "category_key": "eq",
+   "enabled": true,
+   "zone": "a_pre",
+   "order": 4,
+   "footswitch": "FS5",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "LO FREQ",
+     "kind": "menu",
+     "raw": 0.375,
+     "display": "240Hz"
+    },
+    {
+     "id": 1058013186,
+     "name": "LO GAIN",
+     "kind": "knob",
+     "raw": 0.1318,
+     "display": "-8.1 dB"
+    },
+    {
+     "id": 1058013187,
+     "name": "HI FREQ",
+     "kind": "menu",
+     "raw": 0.375,
+     "display": "800Hz"
+    },
+    {
+     "id": 1058013188,
+     "name": "HI GAIN",
+     "kind": "knob",
+     "raw": 0.3136,
+     "display": "-4.1 dB"
+    },
+    {
+     "id": 1058013189,
+     "name": "GAIN",
+     "kind": "knob",
+     "raw": 0.8333,
+     "display": "12.0 dB"
+    }
+   ]
+  },
+  {
+   "fx": 2,
+   "slot": 5,
+   "model_id": 33882125,
+   "empty": false,
+   "name": "Tube Drive",
+   "category": "Distortion",
+   "category_key": "distortion",
+   "enabled": false,
+   "zone": "b_pre",
+   "order": 3,
+   "footswitch": "FS2",
+   "tempo_sync": 7,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "DRIVE",
+     "kind": "knob",
+     "raw": 0.6037,
+     "display": "60%"
+    },
+    {
+     "id": 1058013186,
+     "name": "BASS",
+     "kind": "knob",
+     "raw": 0.5312,
+     "display": "53%"
+    },
+    {
+     "id": 1058013187,
+     "name": "MID",
+     "kind": "knob",
+     "raw": 0.7,
+     "display": "70%"
+    },
+    {
+     "id": 1058013188,
+     "name": "TREBLE",
+     "kind": "knob",
+     "raw": 0.67,
+     "display": "67%"
+    },
+    {
+     "id": 1058013189,
+     "name": "OUTPUT",
+     "kind": "knob",
+     "raw": 0.7438,
+     "display": "74%"
+    }
+   ],
+   "tempo_sync_label": "1/4"
+  },
+  {
+   "fx": 3,
+   "slot": 6,
+   "model_id": 34013188,
+   "empty": false,
+   "name": "Volume Pedal",
+   "category": "Volume / Pan",
+   "category_key": "volume",
+   "enabled": true,
+   "zone": "b_pre",
+   "order": 1,
+   "footswitch": "EXP toe switch",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "VOLUME",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%",
+     "controller": "EXP-2",
+     "heel": 0.0,
+     "toe": 1.0
+    }
+   ]
+  },
+  {
+   "fx": 4,
+   "slot": 7,
+   "model_id": 34078720,
+   "empty": false,
+   "name": "FX Loop",
+   "category": "FX Loop",
+   "category_key": "fxloop",
+   "enabled": false,
+   "zone": "a_pre",
+   "order": 6,
+   "footswitch": "FS1",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "SEND",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "0 dB"
+    },
+    {
+     "id": 1058013186,
+     "name": "RETURN",
+     "kind": "knob",
+     "raw": 0.0,
+     "display": "0 dB"
+    },
+    {
+     "id": 1058013188,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%"
+    }
+   ]
+  },
+  {
+   "fx": 5,
+   "slot": 8,
+   "model_id": 34013188,
+   "empty": false,
+   "name": "Volume Pedal",
+   "category": "Volume / Pan",
+   "category_key": "volume",
+   "enabled": true,
+   "zone": "a_pre",
+   "order": 0,
+   "footswitch": null,
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "VOLUME",
+     "kind": "knob",
+     "raw": 1.0,
+     "display": "100%",
+     "controller": "EXP-2",
+     "heel": 0.0,
+     "toe": 1.0
+    }
+   ]
+  },
+  {
+   "fx": 6,
+   "slot": 9,
+   "model_id": 34340873,
+   "empty": false,
+   "name": "Graphic EQ",
+   "category": "Preamp + EQ",
+   "category_key": "eq",
+   "enabled": true,
+   "zone": "b_pre",
+   "order": 2,
+   "footswitch": "FS6",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "80Hz",
+     "kind": "knob",
+     "raw": 0.4583,
+     "display": "-1.0 dB"
+    },
+    {
+     "id": 1058013186,
+     "name": "220Hz",
+     "kind": "knob",
+     "raw": 0.3792,
+     "display": "-2.9 dB"
+    },
+    {
+     "id": 1058013187,
+     "name": "440Hz",
+     "kind": "knob",
+     "raw": 0.3167,
+     "display": "-4.4 dB"
+    },
+    {
+     "id": 1058013188,
+     "name": "1.1kHz",
+     "kind": "knob",
+     "raw": 0.5333,
+     "display": "0.8 dB"
+    },
+    {
+     "id": 1058013189,
+     "name": "2.2kHz",
+     "kind": "knob",
+     "raw": 0.5417,
+     "display": "1.0 dB"
+    }
+   ]
+  },
+  {
+   "fx": 7,
+   "slot": 10,
+   "model_id": 33685521,
+   "empty": false,
+   "name": "Digital Delay",
+   "category": "Delay",
+   "category_key": "delay",
+   "enabled": true,
+   "zone": "b_post",
+   "order": 7,
+   "footswitch": "FS4",
+   "tempo_sync": 7,
+   "params": [
+    {
+     "id": 1058013184,
+     "name": "TIME",
+     "kind": "knob",
+     "raw": 0.3384,
+     "display": "690 ms"
+    },
+    {
+     "id": 1058013185,
+     "name": "FDBACK",
+     "kind": "knob",
+     "raw": 0.45,
+     "display": "45%"
+    },
+    {
+     "id": 1058013186,
+     "name": "BASS",
+     "kind": "knob",
+     "raw": 0.5,
+     "display": "50%"
+    },
+    {
+     "id": 1058013187,
+     "name": "TREBLE",
+     "kind": "knob",
+     "raw": 0.3,
+     "display": "30%"
+    },
+    {
+     "id": 1058013188,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.31,
+     "display": "31%"
+    }
+   ],
+   "tempo_sync_label": "1/4"
+  },
+  {
+   "fx": 8,
+   "slot": 11,
+   "model_id": 33816606,
+   "empty": false,
+   "name": "Plate",
+   "category": "Reverb",
+   "category_key": "reverb",
+   "enabled": true,
+   "zone": "a_pre",
+   "order": 5,
+   "footswitch": "FS3",
+   "tempo_sync": 0,
+   "params": [
+    {
+     "id": 1058013185,
+     "name": "DECAY",
+     "kind": "knob",
+     "raw": 0.4,
+     "display": "40%"
+    },
+    {
+     "id": 1058013186,
+     "name": "PRE DELAY",
+     "kind": "knob",
+     "raw": 0.25,
+     "display": "50 ms"
+    },
+    {
+     "id": 1058013187,
+     "name": "TONE",
+     "kind": "knob",
+     "raw": 0.24,
+     "display": "24%"
+    },
+    {
+     "id": 1058013189,
+     "name": "MIX",
+     "kind": "knob",
+     "raw": 0.07,
+     "display": "7%"
+    }
+   ]
+  }
+ ],
+ "path": {
+  "pre": [],
+  "a_pre": [
+   5,
+   1,
+   8,
+   4
+  ],
+  "b_pre": [
+   3,
+   6,
+   2
+  ],
+  "a_post": [],
+  "b_post": [
+   7
+  ],
+  "post": []
+ },
+ "path_text": "{ A: Volume Pedal > Studio EQ > Plate > FX Loop (off) > [Amp A: Blackface 'Lux Nrm Pre + (none)] | B: Volume Pedal > Graphic EQ > Tube Drive (off) > [Amp B: Blackface 'Lux Nrm Pre + (none)] > Digital Delay } > Mixer"
+}

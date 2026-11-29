@@ -1,0 +1,27 @@
+code	range	param_curve	param_lo	param_hi	display_curve	display_lo	display_hi	format
+3	0..127				LinearCurve	0	100	Percent
+4	30000..240000	LinearCurve	30	240	LinearCurve	30	240	BPM
+5	0..240	LinearCurve	0	1	LinearCurve	-12	12	dB_10ths
+6	0..220	LinearCurve	0	1	LinearCurve	-11	11	dB_10ths
+7	0..360	LinearCurve	0	1	LinearCurve	-18	18	dB_10ths
+8	-96..0	LinearCurve	0	1	LinearCurve	-96	0	dB_10ths
+9	-80..0	LinearCurve	0	1	LinearCurve	-80	0	dB
+10	0..24	LinearCurve	0	1	LinearCurve	0	24	dB
+11	0..10000	LinearCurve	0	1	LinearCurve	75	1400	Hz
+12	0..100	LinearCurve	0	1	LinearCurve	0	100	Percent
+13	0..1400	LinearCurve	0	1	LinearCurve	0.1	15	Hz_10ths
+14	0..1400	LinearCurve	0	1	LinearCurve	0.1	15	Hz_10ths_NS
+15	0..3520	LinearCurve	0	1	LinearCurve	0	3520	Hz
+16	20..2000	DelayTimeCurve	0	1	DelayTimeCurve	20	2000	ms
+17	0..200	LinearCurve	0	1	LinearCurve	0	200	ms
+18	0..800	LinearCurve	0	1	LinearCurve	0	800	ms
+19	0..4000	LinearCurve	0	1	LinearCurve	0	4000	ms
+20	-240..240	LinearCurve	0	1	LinearCurve	-24	24	HeelToe
+21	-100..100	MixerPanCurve	-1	1	MixerPanCurve	-100	100	Pan
+22	0..200	LinearCurve	0	1	LinearCurve	-100	100	FXPan
+23	0..11	BasicFloatIntCurve	0	11				Key
+24	0..7	BasicFloatIntCurve	0	7				Scale
+25	-8..8	BasicFloatIntCurve	-8	8				SmartHarmonyShift
+26	20..500	LinearCurve	0	1	LinearCurve	20	500	Hz
+27	0..15000	LinearCurve	0	1	LinearCurve	5000	20000	kHz_10ths_Off
+default	0..100	LinearCurve	0	1	LinearCurve	0	100	Percent

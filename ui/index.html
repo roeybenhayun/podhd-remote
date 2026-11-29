@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#0b0c0e">
+<title>POD HD500</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <button class="title" id="preset-title" aria-label="Choose preset">
+      <span class="slot" id="slot"></span><span class="name" id="pname"></span>
+      <svg class="caret" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <span class="edited" id="edited" hidden>edited</span>
+    <span class="spacer"></span>
+    <div class="status" id="status"><span class="dot"></span><span id="status-text">Connecting…</span></div>
+    <div class="status pod unknown" id="pod"><span class="dot"></span><span id="pod-text">POD</span></div>
+    <button class="iconbtn" id="more" aria-label="More">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg>
+    </button>
+  </header>
+
+  <!-- Save / Revert: always there while the bridge listens, greyed until the preset has unsaved changes.
+       app.js moves it into the header on a tablet. -->
+  <div class="editbar" id="editbar" hidden>
+    <span id="edit-text">No changes</span>
+    <button id="revert-btn" data-act="revert" disabled>Revert</button>
+    <button id="save-btn" data-act="save" class="go" disabled>Save</button>
+  </div>
+
+  <div class="offline-note" id="offline-note" hidden></div>
+
+  <main id="content"></main>
+
+  <div class="floaters">
+    <button class="pill" id="tempo-pill" aria-label="Tempo"><span class="beat"></span><span><b id="bpm-text">120</b> BPM</span></button>
+    <span class="spacer"></span>
+    <button class="pill round" id="prev" aria-label="Previous preset">‹</button>
+    <button class="pill round" id="next" aria-label="Next preset">›</button>
+  </div>
+
+  <nav class="tabs" id="tabs">
+    <button data-view="tone"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8V6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" fill="none" stroke="currentColor" stroke-width="2"/><path fill-rule="evenodd" d="M5 8h14a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2zm3 3.9a1.6 1.6 0 1 0 0 3.2 1.6 1.6 0 0 0 0-3.2zm4 0a1.6 1.6 0 1 0 0 3.2 1.6 1.6 0 0 0 0-3.2zm4 0a1.6 1.6 0 1 0 0 3.2 1.6 1.6 0 0 0 0-3.2z"/></svg><span>Tone</span></button>
+    <button data-view="presets"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="3.4" rx="1.2"/><rect x="4" y="10.3" width="16" height="3.4" rx="1.2"/><rect x="4" y="16.6" width="16" height="3.4" rx="1.2"/></svg><span>Presets</span></button>
+    <button data-view="controllers"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M10 5h4a2 2 0 0 1 2 1.6L19 20H5L8 6.6A2 2 0 0 1 10 5zm2 3.3a1.7 1.7 0 1 0 0 3.4 1.7 1.7 0 0 0 0-3.4z"/></svg><span>Controllers</span></button>
+    <button data-view="setup"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h8M18 7h2M4 12h2M12 12h8M4 17h10M20 17h0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="15" cy="7" r="2.4"/><circle cx="9" cy="12" r="2.4"/><circle cx="17" cy="17" r="2.4"/></svg><span>Setup</span></button>
+  </nav>
+</div>
+
+<div id="sheet-root"></div>
+<div class="toast" id="toast" hidden></div>
+<script src="gear.js"></script>
+<script src="transport.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
